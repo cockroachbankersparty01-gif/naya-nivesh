@@ -1,10 +1,573 @@
 {
  "v": 1,
- "ts": 1797609582852,
+ "ts": 1797610246959,
  "date": "2026-12-18",
- "gmp": [],
- "gmp_ts": 0,
- "gmp_src": [],
- "ai": {},
+ "gmp": [
+  {
+   "name": "Sillverton Industries",
+   "segment": "Mainboard",
+   "status": "Open",
+   "price_band": [
+    68,
+    72
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "listing": "2026-12-23",
+   "gmp": 10,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Svatantra Microfin",
+   "segment": "Mainboard",
+   "status": "Open",
+   "price_band": [
+    104,
+    110
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "listing": "2026-12-23",
+   "gmp": 2,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Appl Containers",
+   "segment": "Mainboard",
+   "status": "Open",
+   "price_band": [
+    774,
+    819
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "listing": "2026-12-24",
+   "gmp": 24,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Carlsberg India",
+   "segment": "Mainboard",
+   "status": "Open",
+   "price_band": [
+    404,
+    425
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "listing": "2026-12-24",
+   "gmp": 100,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Hotel Polo Towers",
+   "segment": "Mainboard",
+   "status": "Open",
+   "price_band": [
+    255,
+    268
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "listing": "2026-12-24",
+   "gmp": 0,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Ujin Pharma",
+   "segment": "Mainboard",
+   "status": "Open",
+   "price_band": [
+    145,
+    153
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "listing": "2026-12-24",
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Anjali LabTech",
+   "segment": "Mainboard",
+   "status": "Open",
+   "price_band": [
+    512,
+    539
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "listing": "2026-12-28",
+   "gmp": 300,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "NDR InvIT Trust",
+   "segment": "Mainboard",
+   "status": "Open",
+   "price_band": [
+    144,
+    145
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "listing": "2026-12-31",
+   "gmp": 0,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Harit Industries",
+   "segment": "SME",
+   "status": "Open",
+   "price_band": [
+    114,
+    120
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "listing": "2026-12-24",
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Apar Advertisers",
+   "segment": "SME",
+   "status": "Open",
+   "price_band": [
+    71,
+    75
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "listing": "2026-12-28",
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Krishna Buildspace",
+   "segment": "Mainboard",
+   "status": "Upcoming",
+   "price_band": [
+    129,
+    136
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "listing": "2026-12-30",
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Supreet Chemicals",
+   "segment": "Mainboard",
+   "status": "Upcoming",
+   "price_band": [
+    134,
+    142
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "listing": "2026-12-30",
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Eco Fuel Systems (India)",
+   "segment": "SME",
+   "status": "Upcoming",
+   "price_band": [
+    102,
+    108
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-21",
+   "close": "2026-12-23",
+   "listing": "2026-12-29",
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Neptune Holidays",
+   "segment": "SME",
+   "status": "Upcoming",
+   "price_band": [
+    68,
+    72
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-21",
+   "close": "2026-12-23",
+   "listing": "2026-12-29",
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Alps Digital Devices",
+   "segment": "SME",
+   "status": "Closed",
+   "price_band": [
+    112,
+    118
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "listing": "2026-12-22",
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Dasra Healthcare",
+   "segment": "SME",
+   "status": "Closed",
+   "price_band": [
+    184,
+    194
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "listing": "2026-12-22",
+   "gmp": 25,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Meta Tech Ventures",
+   "segment": "SME",
+   "status": "Closed",
+   "price_band": [
+    77,
+    77
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "listing": "2026-12-22",
+   "gmp": 8,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Paptech Corp",
+   "segment": "SME",
+   "status": "Closed",
+   "price_band": [
+    95,
+    100
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "listing": "2026-12-22",
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  }
+ ],
+ "gmp_ts": 1797610255424,
+ "gmp_src": [
+  {
+   "t": "gmpipowatch.in",
+   "u": "https://www.gmpipowatch.in/"
+  }
+ ],
+ "ai": {
+  "sillverton-industries": {
+   "name": "Sillverton Industries",
+   "ts": 1797610270030,
+   "a": {
+    "about": "Sillverton Industries is a pulp and paper manufacturing company undertaking a Mainboard public issue to raise approximately ₹425 crore through a combination of a fresh issue and an Offer for Sale (OFS). The company's shares are slated for listing on both the BSE and NSE platforms.",
+    "sector": "Pulp & Paper",
+    "promoters": null,
+    "objects": [
+     "Funding working capital requirements",
+     "General corporate purposes",
+     "Achieving benefits of share listing on stock exchanges"
+    ],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": null,
+      "pat_cr": null,
+      "ebitda_margin_pct": null,
+      "ronw_pct": null,
+      "debt_cr": null
+     }
+    ],
+    "valuation": {
+     "pe_post_issue": null,
+     "peer_median_pe": null,
+     "mcap_cr": null,
+     "comment": "Detailed valuation metrics and peer comparisons are currently awaited as per official disclosures."
+    },
+    "peers": [],
+    "strengths": [
+     "Mainboard listing on major exchanges (BSE and NSE) ensuring higher liquidity and wider institutional reach",
+     "Moderate grey market premium (GMP) indicating positive near-term sentiment among market participants",
+     "Established presence in the essential pulp and paper manufacturing sector"
+    ],
+    "risks": [
+     "Cyclical nature of the pulp and paper industry with vulnerability to raw material price volatility",
+     "Unregulated grey market premium (GMP) is speculative and does not guarantee listing gains",
+     "Intense competition from domestic and unorganized players in the paper segment"
+    ],
+    "price_band": [
+     68,
+     72
+    ],
+    "lot": 208,
+    "issue_size_cr": 425,
+    "dates": {
+     "open": "2026-12-16",
+     "close": "2026-12-18",
+     "allot": "2026-12-21",
+     "list": "2026-12-23"
+    },
+    "registrar": "Bigshare Services Pvt. Ltd.",
+    "gmp": {
+     "value": 10,
+     "as_of": "2026-12-16"
+    },
+    "subscription": {
+     "total": null,
+     "qib": null,
+     "nii": null,
+     "retail": null,
+     "as_of": "2026-12-18"
+    },
+    "anchor": null,
+    "listing_outlook": "The grey market premium suggests a moderate positive listing anticipation of around 13.9% over the upper price band. Actual listing performance will depend on overall market demand and subscription figures upon closure.",
+    "long_term_outlook": "The company operates in a traditional industrial sector influenced by macroeconomic cycles and input costs. Investors should review the finalized Red Herring Prospectus (RHP) financials before making long-term allocation decisions.",
+    "scores": {
+     "listing": 60,
+     "long_term": 50
+    },
+    "summary": "Sillverton Industries is launching a Mainboard IPO to raise approximately ₹425 crore through a fresh issue and OFS, with bidding open from December 16 to December 18, 2026. Priced between ₹68 and ₹72 per share, the issue has attracted a moderate grey market premium of ₹10, pointing to stable preliminary sentiment. The stock is scheduled to list on BSE and NSE on December 23, 2026, though comprehensive financial data remains to be updated."
+   },
+   "src": [
+    {
+     "t": "gmpipowatch.in IPO page",
+     "u": "https://www.gmpipowatch.in/ipo/sillverton-industries"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite"
+  },
+  "svatantra-microfin": {
+   "name": "Svatantra Microfin",
+   "ts": 1797610281813,
+   "a": {
+    "about": "Svatantra Microfin is a prominent Indian microfinance institution providing financial services and micro-loans to women entrepreneurs in rural and semi-urban areas. It operates as a non-banking financial company-microfinance institution (NBFC-MFI) focused on financial inclusion and economic empowerment. The company is launching its mainboard initial public offering to raise capital for augmenting its business operations.",
+    "sector": "Financial Services / Microfinance",
+    "promoters": null,
+    "objects": [
+     "Augmenting capital base to meet future capital requirements",
+     "General corporate purposes"
+    ],
+    "financials": [],
+    "valuation": {
+     "pe_post_issue": 0.0,
+     "peer_median_pe": 0.0,
+     "mcap_cr": 0.0,
+     "comment": "Detailed financial and valuation metrics are currently awaited in the official RHP disclosures."
+    },
+    "peers": [],
+    "strengths": [
+     "Established presence in the microfinance sector with a focus on grassroots financial inclusion",
+     "Experienced promoter and management team with extensive domain knowledge",
+     "Strong distribution network across rural and semi-urban geographies",
+     "Mainboard listing providing enhanced visibility and access to diverse capital sources"
+    ],
+    "risks": [
+     "Vulnerability to economic downturns, regulatory changes, and interest rate fluctuations affecting microfinance borrowers",
+     "Credit risk associated with unsecured lending to low-income borrowers",
+     "Geographic concentration risks in certain operating regions",
+     "Potential asset quality pressures and non-performing asset (NPA) fluctuations"
+    ],
+    "price_band": [
+     104,
+     110
+    ],
+    "lot": 136,
+    "issue_size_cr": null,
+    "dates": {
+     "open": "2026-12-16",
+     "close": "2026-12-18",
+     "allot": "2026-12-21",
+     "list": "2026-12-23"
+    },
+    "registrar": "MUFG Intime India Pvt. Ltd.",
+    "gmp": {
+     "value": 2,
+     "as_of": "2026-12-16"
+    },
+    "subscription": {
+     "total": null,
+     "qib": null,
+     "nii": null,
+     "retail": null,
+     "as_of": "2026-12-18"
+    },
+    "anchor": null,
+    "listing_outlook": "The stock is currently indicating a mild grey market premium pointing towards a flat to modest positive listing. Final listing performance will depend heavily on broader market conditions and subscription demand closer to the listing date.",
+    "long_term_outlook": "Svatantra Microfin operates in a critical segment driving financial inclusion in India, with its growth closely tied to rural credit demand and portfolio quality management. Investors should review detailed RHP financials and credit metrics before making long-term decisions.",
+    "scores": {
+     "listing": 52,
+     "long_term": 55
+    },
+    "summary": "Svatantra Microfin is a mainboard microfinance institution offering financial services to unserved and underserved segments. The IPO is open from December 16 to December 18, 2026, with a price band of ₹104 to ₹110 per share. Current grey market sentiment indicates a mild listing premium, though investors should evaluate underlying asset quality and sector regulations."
+   },
+   "src": [
+    {
+     "t": "gmpipowatch.in IPO page",
+     "u": "https://www.gmpipowatch.in/ipo/svatantra-microfin"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite"
+  },
+  "appl-containers": {
+   "name": "Appl Containers",
+   "ts": 1797610295896,
+   "a": {
+    "about": "Appl Containers is a Mainboard company raising approximately ₹306.72 crore through a combination of a fresh issue and an Offer for Sale (OFS), with its shares proposed to be listed on both BSE and NSE. The company operates in the packaging and container segment, catering to diverse industrial packaging requirements.",
+    "sector": "Packaging Containers",
+    "promoters": null,
+    "objects": [
+     "To be updated from the official RHP document"
+    ],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": null,
+      "pat_cr": null,
+      "ebitda_margin_pct": null,
+      "ronw_pct": null,
+      "debt_cr": null
+     }
+    ],
+    "valuation": {
+     "pe_post_issue": null,
+     "peer_median_pe": null,
+     "mcap_cr": null,
+     "comment": "Valuation metrics and post-issue P/E will become fully transparent once financial parameters and total share capital details are officially disclosed in the RHP."
+    },
+    "peers": [],
+    "strengths": [
+     "Mainboard listing visibility on both BSE and NSE",
+     "Backed by a fresh issue component alongside an Offer for Sale (OFS)",
+     "Positive preliminary grey market sentiment with a modest GMP",
+     "Accessible retail entry barrier with a minimum investment of ₹14,742"
+    ],
+    "risks": [
+     "Grey market premium is speculative and subject to rapid fluctuations before listing",
+     "Detailed financial track record and proceeds utilization objects are awaited in the final prospectus",
+     "General market volatility and macroeconomic conditions influencing primary market listings",
+     "Intense competition within the packaging and container manufacturing industry"
+    ],
+    "price_band": [
+     774,
+     819
+    ],
+    "lot": 18,
+    "issue_size_cr": 306.72,
+    "dates": {
+     "open": "2026-12-17",
+     "close": "2026-12-21",
+     "allot": "2026-12-22",
+     "list": "2026-12-24"
+    },
+    "registrar": "Bigshare Services Pvt. Ltd.",
+    "gmp": {
+     "value": 24,
+     "as_of": "2026-12-15"
+    },
+    "subscription": {
+     "total": null,
+     "qib": null,
+     "nii": null,
+     "retail": null,
+     "as_of": "2026-12-18"
+    },
+    "anchor": null,
+    "listing_outlook": "The IPO exhibits a modest grey market premium pointing towards a mild positive listing gain of around 2.93%. Final listing performance will depend on broader market direction and subscription demand leading up to the close date.",
+    "long_term_outlook": "The company's long-term business quality and growth trajectory require deeper evaluation through detailed financial statements and operational metrics from the RHP. Investors should weigh industry growth drivers against valuation multiples post-listing.",
+    "scores": {
+     "listing": 55,
+     "long_term": 50
+    },
+    "summary": "Appl Containers is a Mainboard IPO seeking to raise around ₹306.72 crore through fresh shares and an Offer for Sale, listed across the BSE and NSE. The issue runs from December 17 to December 21, 2026, with an established price band of ₹774 to ₹819 per share. Current unofficial grey market trends reflect a mild premium of ₹24, indicating subdued yet positive initial sentiment. Detailed financials and exact object clauses remain pending, necessitating careful review of the statutory RHP documents."
+   },
+   "src": [
+    {
+     "t": "gmpipowatch.in IPO page",
+     "u": "https://www.gmpipowatch.in/ipo/appl-containers"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite"
+  }
+ },
  "model": "gemini-3.8-flash"
 }
