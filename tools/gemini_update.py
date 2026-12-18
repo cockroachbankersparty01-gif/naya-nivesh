@@ -19,7 +19,13 @@ def req(path, body=None):
         with urllib.request.urlopen(r, timeout=180) as f:
             return json.load(f)
     except urllib.error.HTTPError as e:
-        msg = e.read().decode(errors="replace")[:400]
+        msg = e.read().decode(errors="replace")
+        try:
+            j = json.loads(msg)["error"]
+            det = [d.get("violations") or d.get("retryDelay") for d in j.get("details", []) if d.get("violations") or d.get("retryDelay")]
+            msg = j.get("message", "")[:160] + " " + json.dumps(det)[:400]
+        except Exception:
+            msg = msg[:400]
         raise RuntimeError(f"HTTP {e.code}: {msg}")
 
 
@@ -106,17 +112,21 @@ def main():
     out["model"] = model
     print("Model:", model)
 
+    dead = set()
+    print("Models available:", ", ".join(models[:8]))
+
     def ask_any(prompt):
         last = None
-        for m in models[:3]:
+        for m in models[:6]:
+            if m in dead:
+                continue
             try:
                 return ask(m, prompt) + (m,)
             except RuntimeError as e:
                 last = e
                 print("  ", m, "failed:", e)
-                if "HTTP 429" in str(e):
-                    break
-        raise last
+                dead.add(m)
+        raise last or RuntimeError("all models out of quota")
 
     try:
         text, src, m = ask_any(GMP_PROMPT.format(d=today))
@@ -153,7 +163,7 @@ def main():
                 print("Analysed:", x["name"])
         except Exception as e:
             print("Analysis failed for", x["name"], e)
-            if "HTTP 429" in str(e):
+            if len(dead) >= min(6, len(models)):
                 break
         time.sleep(4)
     os.makedirs("data", exist_ok=True)
