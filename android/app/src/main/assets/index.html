@@ -632,7 +632,7 @@ function viewGmp(){
       return '<tr data-href="#ipo-'+esc(i.id)+'"><td><a href="#ipo-'+esc(i.id)+'">'+esc(i.name)+'</a><div class="gd">'+esc(offerTxt(i).replace(/, \d{4}$/,''))+'</div><div class="gst">'+(st==='open'?'<span class="sp2 live"><i></i>Live</span>':st==='closed'?'<span class="sp2 wait"><i></i>Allotment awaited</span>':'<span class="sp2 soon"><i></i>Upcoming</span>')+'</div></td>'+
       '<td class="n"><b class="'+(g?cls(g.v):'')+'">'+(g?rs(g.v):'—')+'</b>'+(ch!=null&&ch!==0?'<div class="gch '+cls(ch)+'">'+(ch>0?'▲ ':'▼ ')+num(Math.abs(ch))+'</div>':'')+'</td>'+
       '<td class="n">'+(g&&u?rs(u+g.v)+'<div class="gch '+cls(g.v)+'">'+pc(g.v/u*100,2)+'</div>':'—')+'</td></tr>'}).join('')+'</tbody></table></div>':'<p class="note">No live or upcoming '+seg+' IPOs right now.</p>')+'</section>'};
-  return '<section class="gsec top"><div class="gh"><span class="gic blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></span><h2>Live IPO GMP status</h2></div><p class="sub">Grey market premium for mainboard and SME IPOs, with the change since the previous quote.</p>'+discNote('gmp')+
+  return '<section class="gsec top"><div class="gh"><span class="gic blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></span><h2>Live IPO GMP status</h2></div><p class="sub">Grey market premium for mainboard and SME IPOs, with the change since the previous quote.</p>'+discNote('gmp')+(window.NayaNivesh?'<div class="row" style="gap:8px;margin:10px 0;align-items:center">'+(GEM.key?'<button class="btn ghost" data-gemgmp>✨ Update GMP with Gemini</button>':'<a class="btn ghost" href="#ai">✨ Set up Gemini AI for live GMP</a>')+'<span class="note" id="gemgmpmsg"></span></div>':'')+
    '<button class="gref" id="gref">Refresh <span aria-hidden="true">↻</span></button><div class="glast"><i></i>Last updated: '+esc(SEED.asOf)+'</div></section>'+
    tbl('Mainboard','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 17l6-6 4 4 8-8"/></svg>','mb')+
    tbl('SME','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10h16l-1-5H5zM5 10v10h14V10M9 20v-5h6v5"/></svg>','sm')+
@@ -671,7 +671,8 @@ function viewIpo(id){
     ['Price band',bandTxt(i)+(i.tentative&&i.band&&i.band[1]?' (tentative)':'')],['Lot / min. application',(i.lot?num(i.lot,0)+' sh · ':'')+(lotV?rs(lotV,0):'—')],['Issue size',rs(i.issueCr)+' Cr'],['Fresh / OFS',rs(i.freshCr,0)+' / '+rs(i.ofsCr,0)+' Cr'],
     ['Market cap (upper band)',i.mcapCr?rs(i.mcapCr,0)+' Cr':'—'],['P/E (upper band)',i.pe?num(i.pe)+'x':'—'],['Latest GMP',g?rs(g.v)+' ('+pc(g.v/u*100)+')':'—'],['GMP-implied listing',est?rs(est):'—']
   ].map(k=>'<div><span>'+k[0]+'</span><b>'+esc(k[1])+'</b></div>').join('')+'</div></div>';
-  h+='<div class="jump">'+[['tl','Timeline'],['gmp','GMP'],['sub','Subscription'],['fun','Fundamentals'],['peer','Peers'],['lst','Listing'],['sc','Scorecard'],['src','Sources']].map(x=>'<a href="#ipo-'+esc(i.id)+'" data-jump="sec-'+x[0]+'">'+x[1]+'</a>').join('')+'</div>';
+  h+='<div class="jump">'+[['ai','✨ AI'],['tl','Timeline'],['gmp','GMP'],['sub','Subscription'],['fun','Fundamentals'],['peer','Peers'],['lst','Listing'],['sc','Scorecard'],['src','Sources']].map(x=>'<a href="#ipo-'+esc(i.id)+'" data-jump="sec-'+x[0]+'">'+x[1]+'</a>').join('')+'</div>';
+  h+=aiSection(i);
   const d=i.dates||{},nowT=Date.now(),Dt=s=>s?new Date(s+'T00:00:00+05:30').getTime():null;
   const stp=[['Opens',d.open,10],['Closes',d.close,17],['Allotment',d.allot,18],['Refund',d.refund,12],['Listing',d.list,10]];
   const doneN=stp.filter(s=>s[1]&&nowT>=Dt(s[1])+s[2]*3600e3).length;
@@ -875,7 +876,7 @@ function viewMethod(){
   '<p><b>Penalties</b>: debt/equity above 2 (−5), ROCE under 10% (−5), short track record (−5), a loss year (−5), 100% OFS (−3), SME platform (−3).</p></div><div class="mcard">'+
   '<h3>Verdicts</h3><table><tbody>'+[['Apply: listing gains and long term','Listing ≥ 60 and long term ≥ 60'],['Apply for listing gains only','Listing ≥ 60'],['Apply for the long term','Long term ≥ 60, listing ≥ 35'],['May apply: moderate case','Both ≥ 45'],['Skip for listing gains','Listing < 35'],['Avoid','Listing < 35 and long term < 45']].map(r=>'<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>').join('')+'</tbody></table><p class="note">SME issues need 5 extra listing points for the listing-led calls. Before bidding starts the call is provisional.</p>'+
   '<h3>What “technical analysis” means before listing</h3><p>An unlisted share has no price chart, so the pre-listing technicals are the order book (who is bidding and how hard), the GMP path, and how similar issues listed. After listing, the app records the open and close against the issue price.</p>'+
-  '<h3>Limits</h3><p class="note">Data refreshes automatically several times a day: new IPOs, daily GMP, subscription, allotment dates and listing-day results are collected from RHP summaries, exchange data and IPO trackers. Last refresh: '+esc(SEED.asOf)+'. Missing values stay blank rather than guessed. GMP is unofficial and has often been wrong.</p><p style="margin-top:10px"><a class="btn ghost" href="#legal">Disclaimer, privacy and terms →</a></p></div></div>';
+  '<h3>Limits</h3><p class="note">Data refreshes automatically several times a day: new IPOs, daily GMP, subscription, allotment dates and listing-day results are collected from RHP summaries, exchange data and IPO trackers. Last refresh: '+esc(SEED.asOf)+'. Missing values stay blank rather than guessed. GMP is unofficial and has often been wrong.</p><p style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="#ai">✨ Gemini AI settings →</a><a class="btn ghost" href="#legal">Disclaimer, privacy and terms →</a></p></div></div>';
 }
 
 /* ---------- legal, disclaimers & policies ---------- */
@@ -908,6 +909,7 @@ function legalSecs(){
    li(['Information is compiled from public sources: the issuer’s DRHP / RHP and price-band advertisement, NSE and BSE issue data and notices, registrar notices, and public IPO tracker websites.',
     'Data is refreshed automatically but can be delayed, incomplete or wrong (for example a changed price band, revised dates, or an error at the source). <b>The RHP, the exchanges and the registrar are the only authoritative sources</b>; where they differ from this app, they prevail.',
     'Financial figures are summarised and may be rounded; peer comparisons depend on the peer list chosen and on stated period ends. Read the “Risk Factors” section of the RHP in full.',
+    'Some data, analyses and scores marked “AI” or “Gemini” are generated by Google’s Gemini AI from web search results. AI output can be inaccurate, incomplete or out of date and is not reviewed by a human; it is not investment advice.',
     'Content is provided “as is” and “as available”, without any warranty of accuracy, completeness, timeliness or fitness for a purpose.'])],
   ['sme','SME IPOs: additional risks',
    li(['SME IPOs list on the separate SME platforms (NSE Emerge and BSE SME). They carry higher risk: smaller companies, lighter disclosure history, lower liquidity, larger minimum applications and possibly wide price swings after listing.',
@@ -932,6 +934,7 @@ function legalSecs(){
     '<b>No account, no sign-up.</b> Naya Nivesh does not collect your name, phone, e-mail, PAN, bank or demat details, contacts, location or files, and has no servers that receive your data.',
     '<b>Stored only on your device:</b> your alert preferences, muted IPOs, the optional “My applications” log (IPO, category and lots only), saved tab choices and cached public IPO data and logos. This stays in the app’s private storage and is never uploaded.',
     '<b>Network use:</b> the app only downloads public IPO pages (data and company logos) from public websites. Those websites can see your IP address as with any web request, under their own privacy policies.',
+    '<b>Optional Gemini AI:</b> if you add your own Google Gemini API key, the key is stored only on your phone, and IPO names and public IPO data are sent from your phone directly to Google’s Gemini API to fetch GMP and write analyses. This is governed by Google’s terms and privacy policy; on the free tier Google may use these requests to improve its products. No personal data is included. Remove the key any time in AI settings.',
     '<b>Notifications</b> are scheduled locally on your phone; you can turn them off in the Upcoming tab or in Android settings at any time.',
     'No analytics, advertising SDKs, tracking or sale of data. If this ever changes, this notice will be updated and your consent asked first.',
     '<b>Your rights:</b> you can erase everything at any time from Android Settings → Apps → Naya Nivesh → Storage → Clear data, or by uninstalling. Questions or complaints: '+ownerTxt()+'; you may also approach the Data Protection Board of India.',
@@ -978,8 +981,8 @@ function termsGate(){
 /* ---------- router & events ---------- */
 const V=document.getElementById('view');let ro=null;
 function render(){
-  const h=(location.hash||'#ipos').slice(1);if(ro){ro.disconnect();ro=null}pulse();document.body.classList.toggle('compact',h!=='ipos');document.querySelectorAll('#nav a').forEach(a=>{if(h==='legal'&&a.dataset.v==='method')a.classList.add('on')});
-  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===h||((h.startsWith('ipo-')||h==='listings')&&a.dataset.v==='ipos')));
+  const h=(location.hash||'#ipos').slice(1);if(ro){ro.disconnect();ro=null}pulse();document.body.classList.toggle('compact',h!=='ipos');
+  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===h||((h.startsWith('ipo-')||h==='listings')&&a.dataset.v==='ipos')||((h==='legal'||h==='ai')&&a.dataset.v==='method')));
   if(h.startsWith('ipo-')){V.innerHTML=viewIpo(h.slice(4));const s=document.getElementById('gmpsvg'),i=DB.ipos.find(x=>x.id===h.slice(4));if(s){ro=new ResizeObserver(()=>gmpChart(s,i));ro.observe(s)}aiInit()}
   else if(h==='listings'){V.innerHTML=viewListings();const s=document.getElementById('scsvg');ro=new ResizeObserver(()=>scatter(s));ro.observe(s)}
   else if(h==='allotment')V.innerHTML=viewAllot();
@@ -987,6 +990,7 @@ function render(){
   else if(h==='gmp')V.innerHTML=viewGmp();
   else if(h==='method')V.innerHTML=viewMethod();
   else if(h==='legal')V.innerHTML=viewLegal();
+  else if(h==='ai')V.innerHTML=viewAI();
   else V.innerHTML=viewList();
 }
 window.addEventListener('hashchange',()=>{render();window.scrollTo(0,0)});
@@ -1010,7 +1014,7 @@ V.addEventListener('keydown',e=>{const cd=e.target.closest&&e.target.closest('.c
 V.addEventListener('input',e=>{if(e.target.id==='q'){viewList.q=e.target.value;document.getElementById('grid').innerHTML=gridHtml()}});
 V.addEventListener('change',e=>{if(e.target.id==='segsel'){viewList.f=e.target.value;document.getElementById('grid').innerHTML=gridHtml();return}if(e.target.dataset.pref){AL.prefs[e.target.dataset.pref]=e.target.checked;saveAL();const y=window.scrollY;render();window.scrollTo(0,y);return}if(e.target.dataset.app!=null){DB.apps[+e.target.dataset.app].status=e.target.value;save();render();toast('Status updated')}});
 V.addEventListener('submit',e=>{
-  e.preventDefault();const f=e.target,fd2=Object.fromEntries(new FormData(f));
+  if(e.target.id==='gemform')return;e.preventDefault();const f=e.target,fd2=Object.fromEntries(new FormData(f));
   if(f.id==='fa'){DB.apps.push({id:fd2.ipo,cat:fd2.cat,lots:+fd2.lots||1,price:fnum(fd2.price),via:fd2.via||'',status:'Applied',d:new Date().toISOString().slice(0,10)});toast('Application added')}
   save();render();
 });
@@ -1026,6 +1030,175 @@ async function aiRun(b){
   catch(err){out.textContent=err&&err.code==='not_granted'?'Permission was not given.':err&&err.code==='rate_limited'?'Busy right now; try again in a minute.':'Could not write a note right now.'}
   b.disabled=false;
 }
+/* ---------- Gemini AI (user's own API key; works in the Android app) ---------- */
+const GK='nn-gem',AIK='nn-ai';
+let GEM={key:'',model:'',models:[],mt:0,autoGmp:true,autoAi:true,lastGmp:0,aiDay:'',aiN:0};
+try{Object.assign(GEM,JSON.parse(localStorage.getItem(GK)||'{}'))}catch(e){}
+let AIC={};try{AIC=JSON.parse(localStorage.getItem(AIK)||'{}')}catch(e){}
+const saveGEM=()=>{try{localStorage.setItem(GK,JSON.stringify(GEM))}catch(e){}};
+const saveAIC=()=>{try{localStorage.setItem(AIK,JSON.stringify(AIC))}catch(e){}};
+const gemOn=()=>!!(window.NayaNivesh&&typeof NayaNivesh.gemini==='function'&&GEM.key);
+let gN=0;
+function gemReq(path,body){
+  return new Promise(res=>{const id='g'+(++gN);const t=setTimeout(()=>{if(cbs[id]){delete cbs[id];res({status:0,err:'Timed out'})}},170000);
+    cbs[id]=txt=>{clearTimeout(t);txt=txt||'0\n';const nl=txt.indexOf('\n'),status=+txt.slice(0,nl)||0,raw=txt.slice(nl+1);let json=null;try{json=JSON.parse(raw)}catch(e){}
+      const err=status>=200&&status<300?null:((json&&json.error&&json.error.message)||raw||'Network error').slice(0,300);res({status,json,err})};
+    try{NayaNivesh.gemini(id,path,body?JSON.stringify(body):'',GEM.key)}catch(e){delete cbs[id];clearTimeout(t);res({status:0,err:String(e)})}});
+}
+const gemVer=n=>{const m=n.match(/gemini-(\d+(?:\.\d+)?)/);return m?+m[1]:0};
+async function gemModels(){
+  const r=await gemReq('models?pageSize=200');if(r.err)return{err:r.err};
+  const ms=((r.json||{}).models||[]).filter(m=>(m.supportedGenerationMethods||[]).includes('generateContent')).map(m=>m.name.replace(/^models\//,''))
+    .filter(n=>/^gemini-/.test(n)&&!/(tts|image|audio|live|embed|vision|robotics|computer|thinking-exp|learnlm|nano|cyber)/.test(n));
+  const rank=n=>gemVer(n)*10+(/flash/.test(n)?3:0)+(/lite/.test(n)?-2:0)+(/(preview|exp)/.test(n)?-5:0)+(/latest/.test(n)?-1:0)+(/pro/.test(n)?-1:0);
+  ms.sort((a,b)=>rank(b)-rank(a));GEM.models=ms;GEM.mt=Date.now();if(!GEM.pin||!ms.includes(GEM.model))GEM.model=ms[0]||'gemini-flash-latest';saveGEM();return{models:ms};
+}
+async function gemAsk(prompt,search=true,retry=true){
+  if(!gemOn())return{err:'Add your Gemini API key in AI settings first.'};
+  if(!GEM.model||Date.now()-GEM.mt>7*864e5){const m=await gemModels();if(m.err&&!GEM.model)return m}
+  const body={contents:[{role:'user',parts:[{text:prompt}]}]};if(search)body.tools=[{google_search:{}}];
+  const r=await gemReq('models/'+encodeURIComponent(GEM.model)+':generateContent',body);
+  if(r.err){if(retry&&(r.status===404||r.status===400&&/model/i.test(r.err))){GEM.mt=0;GEM.pin=false;saveGEM();await gemModels();return gemAsk(prompt,search,false)}
+    return{err:r.status===429?'Gemini quota reached for now. Try again later, or check your key’s limits in Google AI Studio.':r.status===400&&/api key/i.test(r.err)?'Your Gemini API key was rejected. Check it in AI settings.':r.err}}
+  const c=((r.json||{}).candidates||[])[0]||{};const text=((c.content||{}).parts||[]).map(p=>p.text||'').join('');
+  const src=(((c.groundingMetadata||{}).groundingChunks)||[]).map(g=>g.web).filter(Boolean).map(w=>({t:w.title||w.domain||'',u:w.uri}));
+  if(!text)return{err:'Gemini returned no answer'+(c.finishReason?' ('+c.finishReason+')':'')+'. Try again.'};
+  return{text,src,model:GEM.model};
+}
+function jsonFrom(t){t=String(t||'').replace(/```(?:json)?/gi,'');const a=Math.min(...['{','['].map(ch=>{const k=t.indexOf(ch);return k<0?1e9:k}));if(a>=1e9)return null;const close=t[a]==='{'?'}':']',b=t.lastIndexOf(close);if(b<a)return null;try{return JSON.parse(t.slice(a,b+1))}catch(e){try{return JSON.parse(t.slice(a,b+1).replace(/,\s*([}\]])/g,'$1'))}catch(x){return null}}}
+const nn=v=>{if(v==null||v==='')return null;if(typeof v==='number')return isFinite(v)?v:null;const m=String(v).replace(/[,₹]/g,'').match(/-?\d+(?:\.\d+)?/);return m?parseFloat(m[0]):null};
+const okDate=s=>{const d=pdate(s);return d&&/^\d{4}-\d{2}-\d{2}$/.test(d)?d:null};
+/* ---- AI analysis of one IPO ---- */
+function aiFacts(i){const g=lastG(i);return JSON.stringify({name:i.name,segment:i.seg,exchange:i.exch,sector:i.sector,price_band:i.band,lot:i.lot,issue_size_cr:i.issueCr,fresh_cr:i.freshCr,ofs_cr:i.ofsCr,dates:i.dates,registrar:i.registrar,pe:i.pe,mcap_cr:i.mcapCr,financials:i.fin,peers:i.peers,subscription:i.sub?{total:i.sub.total,qib:i.sub.qib,nii:i.sub.nii,retail:i.sub.rii,as_of:i.sub.asOf}:null,latest_gmp:g?{value:g.v,date:g.d}:null})}
+async function aiAnalyze(i){
+  const prompt='Today is '+todayIST()+' (India). You are an equity research assistant writing a neutral, educational analysis of the Indian IPO "'+i.name+'" ('+i.seg+'). Use Google Search: the company’s RHP/DRHP on SEBI/NSE/BSE, the price-band announcement, exchange subscription data, reputable financial news, and IPO GMP trackers. Facts already known (may be incomplete or outdated): '+aiFacts(i)+
+  '\n\nReturn ONLY one JSON object, no other text, with this shape (use null when unknown; never invent numbers; amounts in ₹ crore):\n'+
+  '{"about":"2-3 sentences on what the company does","sector":"","promoters":"","objects":["use of IPO proceeds"],"financials":[{"fy":"FY25","revenue_cr":0,"pat_cr":0,"ebitda_margin_pct":0,"ronw_pct":0,"debt_cr":0}],'+
+  '"valuation":{"pe_post_issue":0,"peer_median_pe":0,"mcap_cr":0,"comment":"one sentence"},"peers":[{"name":"","pe":0,"ronw":0}],"strengths":["3-5 points"],"risks":["3-5 points incl. RHP risk factors"],'+
+  '"price_band":[0,0],"lot":0,"issue_size_cr":0,"dates":{"open":"YYYY-MM-DD","close":"YYYY-MM-DD","allot":"YYYY-MM-DD","list":"YYYY-MM-DD"},"registrar":"",'+
+  '"gmp":{"value":0,"as_of":"YYYY-MM-DD"},"subscription":{"total":0,"qib":0,"nii":0,"retail":0,"as_of":"YYYY-MM-DD"},"anchor":"one line or null",'+
+  '"listing_outlook":"2 sentences on likely listing based on GMP and demand","long_term_outlook":"2 sentences on business quality and valuation","scores":{"listing":0,"long_term":0},"summary":"3-4 sentence neutral summary"}\n'+
+  'Scores are 0-100 (higher = stronger). Do NOT tell the reader to apply, buy, sell or avoid; describe facts, positives and risks only.';
+  const r=await gemAsk(prompt,true);if(r.err)return r;
+  const a=jsonFrom(r.text);if(!a||typeof a!=='object'||Array.isArray(a))return{err:'Gemini’s answer could not be read. Try again.'};
+  AIC[i.id]={ts:Date.now(),a,src:(r.src||[]).slice(0,8),model:r.model};saveAIC();
+  aiApply(i,a);aiPersist(i);return{ok:true};
+}
+function aiApply(i,a){
+  if(!a)return;const t=todayIST();
+  if(a.about&&!i.about)i.about=String(a.about);if(a.sector&&!i.sector)i.sector=String(a.sector);
+  if(Array.isArray(a.strengths)&&!(i.strengths||[]).length)i.strengths=a.strengths.map(String).slice(0,6);
+  if(Array.isArray(a.risks)&&!(i.risks||[]).length)i.risks=a.risks.map(String).slice(0,6);
+  if(Array.isArray(a.objects)&&!(i.objects||[]).length)i.objects=a.objects.map(String).slice(0,6);
+  const b=Array.isArray(a.price_band)?a.price_band.map(nn).filter(x=>x>0):[];if(b.length&&!(i.band&&i.band[1])){i.band=[Math.min(...b),Math.max(...b)]}
+  if(!i.lot&&nn(a.lot)>0){i.lot=Math.round(nn(a.lot));if(i.band&&i.band[1])i.minShares=i.lot*(i.seg==='SME'&&i.lot*i.band[1]<2e5?2:1)}
+  if(i.issueCr==null&&nn(a.issue_size_cr)>0)i.issueCr=nn(a.issue_size_cr);
+  if(a.registrar&&!i.registrar){const R=REGS.find(r=>String(a.registrar).toLowerCase().includes(r.split(' ')[0].toLowerCase()));if(R)i.registrar=R}
+  if(a.dates){i.dates=i.dates||{};for(const k of['open','close','allot','list']){const d=okDate(a.dates[k]);if(d&&!i.dates[k])i.dates[k]=d}}
+  const v=a.valuation||{};if(i.pe==null&&nn(v.pe_post_issue)>0)i.pe=nn(v.pe_post_issue);if(i.mcapCr==null&&nn(v.mcap_cr)>0)i.mcapCr=nn(v.mcap_cr);
+  if(Array.isArray(a.peers)&&!(i.peers||[]).length)i.peers=a.peers.filter(p=>p&&p.name).map(p=>({n:String(p.name),pe:nn(p.pe),ronw:nn(p.ronw)})).slice(0,6);
+  if(Array.isArray(a.financials)&&!(i.fin||[]).length){const f=a.financials.map(r=>{const y=fyLabel(r.fy||'')||String(r.fy||'');return{y,rev:nn(r.revenue_cr),pat:nn(r.pat_cr)}}).filter(r=>r.y&&(r.rev!=null||r.pat!=null));if(f.length){i.fin=f;i.finNote='Financials gathered by Gemini AI from public sources; verify in the RHP.'}}
+  const lf=(i.fin||[])[(i.fin||[]).length-1];if(lf&&Array.isArray(a.financials)){const z=a.financials[a.financials.length-1]||{};if(i.ronw==null&&nn(z.ronw_pct)!=null)i.ronw=nn(z.ronw_pct);if(i.ebitdaM==null&&nn(z.ebitda_margin_pct)!=null)i.ebitdaM=nn(z.ebitda_margin_pct)}
+  const g=a.gmp||{},gd=okDate(g.as_of),gv=nn(g.value);if(gv!=null&&gd&&gd<=t&&gd>=addDays(t,-2)&&!(i.gmp||[]).some(p=>p.d===gd))mergeGmp(i,[{d:gd,v:gv}]);
+  const s=a.subscription||{},sd=okDate(s.as_of);if(nn(s.total)!=null&&sd&&(!i.sub||!i.sub.asOf||sd>i.sub.asOf)){applyDetail(i,{sub:{total:nn(s.total),qib:nn(s.qib),nii:nn(s.nii),rii:nn(s.retail)}})}
+  if(!(i.sources||[]).includes('Gemini AI (Google Search)'))(i.sources=i.sources||[]).push('Gemini AI (Google Search)');
+}
+function aiPersist(i){
+  const k=x=>x.gp||x.id;const s=SEED.ipos.find(x=>k(x)===k(i));if(s&&s!==i)Object.assign(s,clone(i));
+  try{localStorage.setItem(LKEY,JSON.stringify(SEED))}catch(e){}
+}
+/* ---- GMP + new IPOs via Gemini ---- */
+async function gemGmp(){
+  const t=todayIST();
+  const prompt='Today is '+t+' (India). Use Google Search (IPO GMP trackers such as investorgain, ipocentral, ipowatch, chittorgarh, gmpipowatch, and NSE/BSE) to list EVERY Indian mainboard and SME IPO that is currently open for bidding, opens in the next 10 days, or has closed but not yet listed. Give the latest grey market premium (GMP) reported today or yesterday.\n'+
+  'Return ONLY a JSON array, no other text. Each item: {"name":"company name","segment":"Mainboard" or "SME","status":"Open"|"Upcoming"|"Closed","price_band":[low,high],"lot":0,"issue_size_cr":0,"open":"YYYY-MM-DD","close":"YYYY-MM-DD","listing":"YYYY-MM-DD","gmp":number or null,"gmp_date":"YYYY-MM-DD","subscription_total":number or null,"registrar":""}. Use null when unknown; never guess numbers. Exclude InvITs, REITs, rights issues and debt issues.';
+  const r=await gemAsk(prompt,true);if(r.err)return r;
+  const arr=jsonFrom(r.text);if(!Array.isArray(arr))return{err:'Gemini’s GMP answer could not be read.'};
+  const data=SEED,by={};for(const i of data.ipos)by[slg(i.name)]=i;
+  const find=n=>{const s=slg(n);if(by[s])return by[s];const k=Object.keys(by).find(x=>x&&s&&(x.startsWith(s)||s.startsWith(x)));return k?by[k]:null};
+  let upd=0,add=0;
+  for(const x of arr){if(!x||!x.name)continue;
+    let i=find(x.name);const gd=okDate(x.gmp_date)||t,gv=nn(x.gmp);
+    if(!i){const b=Array.isArray(x.price_band)?x.price_band.map(nn).filter(v=>v>0):[],op=okDate(x.open),cl=okDate(x.close);
+      if(!b.length||!op||(cl&&cl<addDays(t,-4))||op>addDays(t,10)||(data.dropped||[]).includes(slg(x.name)))continue;
+      i=newIpo({name:cname(x.name),slug:slg(x.name)},x.segment==='SME'?'SME':'Mainboard');i.band=[Math.min(...b),Math.max(...b)];i.added=t;
+      i.dates={open:op};if(cl)i.dates.close=cl;const ls=okDate(x.listing);if(ls)i.dates.list=ls;
+      if(nn(x.lot)>0){i.lot=Math.round(nn(x.lot));i.minShares=i.lot*(i.seg==='SME'&&i.lot*i.band[1]<2e5?2:1)}if(nn(x.issue_size_cr)>0)i.issueCr=nn(x.issue_size_cr);
+      if(x.registrar){const R=REGS.find(q=>String(x.registrar).toLowerCase().includes(q.split(' ')[0].toLowerCase()));if(R)i.registrar=R}
+      i.sources=['Gemini AI (Google Search)'];i.finNote='Added automatically by Gemini AI; tap “Run AI analysis” for details and verify in the RHP.';
+      if(data.ipos.some(q=>q.id===i.id))continue;data.ipos.push(i);by[slg(i.name)]=i;add++;
+      if(AL.prefs.new&&BR&&BR.notify){try{BR.notify('New IPO: '+i.name,i.seg+' IPO · '+bandTxt(i)+' · opens '+fd(op),'#ipo-'+i.id)}catch(e){}}
+      if(BR&&BR.markKnown){try{BR.markKnown(i.gp)}catch(e){}}
+    }
+    if(gv!=null&&gd<=t&&gd>=addDays(t,-2)&&Math.abs(gv)<1e5){const had=(i.gmp||[]).find(p=>p.d===gd);if(!had||had.ai){mergeGmp(i,[{d:gd,v:gv}]);const p=(i.gmp||[]).find(q=>q.d===gd);if(p&&!had)p.ai=1;upd++}}
+    const st=nn(x.subscription_total);if(st!=null&&(!i.sub||i.sub.asOf!==t)&&(i.dates||{}).open&&i.dates.open<=t){applyDetail(i,{sub:{total:st}})}
+    if(!(i.sources||[]).includes('Gemini AI (Google Search)'))(i.sources=i.sources||[]).push('Gemini AI (Google Search)');
+  }
+  GEM.lastGmp=Date.now();saveGEM();
+  const n=new Date(Date.now()+5.5*3600e3);data.asOf=n.getUTCDate()+' '+MON[n.getUTCMonth()]+' '+n.getUTCFullYear()+', '+p2(n.getUTCHours())+':'+p2(n.getUTCMinutes())+' IST';
+  const ap=DB.apps;DB=clone(SEED);DB.apps=ap;try{localStorage.setItem(LKEY,JSON.stringify(SEED))}catch(e){}
+  setAsof();pushAlerts();return{ok:true,upd,add,src:r.src};
+}
+/* automatic: after each live refresh */
+async function gemAuto(scrapeOk){
+  if(!gemOn())return;const t=todayIST();
+  const live=DB.ipos.filter(i=>{const d=i.dates||{};return d.open&&d.open<=addDays(t,10)&&(!d.list||d.list>=t)});
+  const missing=live.some(i=>i.dates.open<=t&&!(i.gmp||[]).some(p=>p.d===t));
+  if(GEM.autoGmp&&(!scrapeOk||missing)&&Date.now()-(GEM.lastGmp||0)>2*3600e3){setLive('Updating GMP with Gemini AI…');const r=await gemGmp();setLive(r.err?'':'');if(!r.err&&!document.activeElement.matches('input,select,textarea'))render()}
+  if(GEM.autoAi){if(GEM.aiDay!==t){GEM.aiDay=t;GEM.aiN=0}
+    for(const i of DB.ipos.filter(i=>{const d=i.dates||{};return(!d.list||d.list>=t)&&!AIC[i.id]&&(!(i.fin||[]).length||!(i.peers||[]).length||!i.about)})){
+      if(GEM.aiN>=4)break;GEM.aiN++;saveGEM();setLive('Gemini is analysing '+i.name+'…');const s=SEED.ipos.find(x=>x.id===i.id)||i;await aiAnalyze(s);}
+    setLive('');const ap=DB.apps;DB=clone(SEED);DB.apps=ap;if(!document.activeElement.matches('input,select,textarea'))render()}
+}
+/* ---- UI ---- */
+function aiSection(i){
+  const c=AIC[i.id],a=c&&c.a;
+  let h='<section class="blk" id="sec-ai"><div class="row sp" style="align-items:center"><h2 style="margin:0">✨ AI analysis <span class="note" style="font-weight:500">by Gemini</span></h2>'+
+   (gemOn()?'<button class="btn ghost" data-airun="'+esc(i.id)+'">'+(a?'Refresh':'Run AI analysis')+'</button>':'')+'</div>';
+  if(!window.NayaNivesh)return h+'<p class="note">AI analysis runs inside the Naya Nivesh Android app with your own free Gemini API key.</p></section>';
+  if(!GEM.key)return h+'<p class="note">Add your free Gemini API key to get an AI analysis of this IPO from its RHP, news and live GMP.</p><a class="btn" href="#ai">Set up Gemini AI</a></section>';
+  if(!a)return h+'<p class="note" id="aimsg">No AI analysis yet for this IPO. Tap “Run AI analysis” (takes 20–60 seconds).</p></section>';
+  const li=x=>(x||[]).filter(Boolean).map(s=>'<li>'+esc(s)+'</li>').join('');const v=a.valuation||{},sc=a.scores||{};
+  h+='<p class="note" id="aimsg"></p>'+(a.summary?'<p style="font-size:16px;line-height:1.55">'+esc(a.summary)+'</p>':'')+
+   ((nn(sc.listing)!=null||nn(sc.long_term)!=null)?'<div class="gauges" style="justify-content:flex-start">'+ring(Math.max(0,Math.min(100,nn(sc.listing)||0)),'AI: listing')+ring(Math.max(0,Math.min(100,nn(sc.long_term)||0)),'AI: long term')+'</div>':'')+
+   (a.about?'<h3>Business</h3><p>'+esc(a.about)+(a.promoters?' <span class="note">Promoters: '+esc(a.promoters)+'</span>':'')+'</p>':'')+
+   ((a.strengths||[]).length?'<h3>Strengths</h3><ul class="flags">'+li(a.strengths)+'</ul>':'')+((a.risks||[]).length?'<h3>Risks</h3><ul class="flags bad">'+li(a.risks)+'</ul>':'')+
+   (v.comment||nn(v.pe_post_issue)!=null?'<h3>Valuation</h3><p>'+(nn(v.pe_post_issue)!=null?'P/E '+num(nn(v.pe_post_issue))+'x':'')+(nn(v.peer_median_pe)!=null?' vs peer median '+num(nn(v.peer_median_pe))+'x':'')+(nn(v.mcap_cr)!=null?' · M-cap '+rs(nn(v.mcap_cr),0)+' Cr':'')+(v.comment?'. '+esc(v.comment):'')+'</p>':'')+
+   ((a.peers||[]).length?'<div class="tw"><table><thead><tr><th>Peer</th><th>P/E</th><th>RoNW %</th></tr></thead><tbody>'+a.peers.filter(p=>p&&p.name).map(p=>'<tr><td>'+esc(p.name)+'</td><td>'+(nn(p.pe)!=null?num(nn(p.pe)):'—')+'</td><td>'+(nn(p.ronw)!=null?num(nn(p.ronw)):'—')+'</td></tr>').join('')+'</tbody></table></div>':'')+
+   (a.anchor?'<p><b>Anchor book:</b> '+esc(a.anchor)+'</p>':'')+
+   (a.listing_outlook?'<h3>Listing outlook</h3><p>'+esc(a.listing_outlook)+'</p>':'')+(a.long_term_outlook?'<h3>Long-term view</h3><p>'+esc(a.long_term_outlook)+'</p>':'')+
+   ((c.src||[]).length?'<h3>Sources Gemini used</h3><ul class="flags note">'+c.src.map(s=>'<li><a href="'+esc(s.u)+'" rel="noopener">'+esc(s.t||'source')+'</a></li>').join('')+'</ul>':'')+
+   '<p class="dnote">AI-generated on '+esc(new Date(c.ts).toLocaleString('en-IN',{dateStyle:'medium',timeStyle:'short'}))+' by '+esc(c.model||'Gemini')+'. AI can be wrong or out of date: verify with the RHP. Not investment advice. <a href="#legal">Disclaimer</a></p></section>';
+  return h;
+}
+function viewAI(){
+  const has=!!window.NayaNivesh&&typeof NayaNivesh.gemini==='function';
+  const k=GEM.key?GEM.key.slice(0,4)+'••••••'+GEM.key.slice(-4):'';
+  return '<a class="back" href="#method">← Method</a><h2>✨ Gemini AI</h2><p class="sub">Use your own Google Gemini API key to fetch live GMP and write a detailed analysis of every IPO, even when the usual data sources fail. The key stays only on this phone.</p>'+
+  (has?'':'<p class="dnote">This works in the Naya Nivesh Android app only.</p>')+
+  '<section class="mcard"><h3>1. Get a free API key</h3><p>Open Google AI Studio, sign in with any Google account and tap “Create API key”. Copy the key (it starts with “AIza…”).</p><a class="btn ghost" href="https://aistudio.google.com/apikey" rel="noopener">Open Google AI Studio ↗</a></section>'+
+  '<section class="mcard"><h3>2. Paste it here</h3>'+(k?'<p>Saved key: <b class="mono">'+esc(k)+'</b></p>':'')+
+   '<form id="gemform" autocomplete="off"><input id="gemkey" type="password" inputmode="text" placeholder="'+(k?'Paste a new key to replace':'Paste your Gemini API key')+'" style="width:100%;padding:12px;border:1px solid #d5dbe3;border-radius:12px;font-size:16px;box-sizing:border-box"><div class="row" style="margin-top:10px;gap:8px"><button class="btn" type="submit"'+(has?'':' disabled')+'>Save and test</button>'+(k?'<button class="btn ghost" type="button" id="gemclear">Remove key</button>':'')+'</div></form><p class="note" id="gemmsg"></p></section>'+
+  (GEM.key?'<section class="mcard"><h3>3. Options</h3>'+
+   '<label class="tchk"><input type="checkbox" id="g-autogmp"'+(GEM.autoGmp?' checked':'')+'><span>Update GMP with Gemini when the live source is missing today’s GMP (at most every 2 hours)</span></label>'+
+   '<label class="tchk"><input type="checkbox" id="g-autoai"'+(GEM.autoAi?' checked':'')+'><span>Automatically analyse new IPOs that have no financials or peers (up to 4 a day)</span></label>'+
+   '<p style="margin-top:12px">Model: <select id="g-model" style="padding:8px;border-radius:10px;border:1px solid #d5dbe3;max-width:100%">'+((GEM.models||[]).length?GEM.models:[GEM.model||'auto']).map(m=>'<option'+(m===GEM.model?' selected':'')+'>'+esc(m)+'</option>').join('')+'</select></p>'+
+   '<div class="row" style="gap:8px;margin-top:10px"><button class="btn" id="g-gmpnow">Update GMP now</button></div><p class="note" id="g-out"></p></section>':'')+
+  '<section class="mcard"><h3>Good to know</h3><ul class="flags"><li>Gemini searches Google for the RHP, exchange data, news and GMP trackers, then summarises. It can make mistakes; always check the RHP.</li><li>Your requests (IPO names and public IPO data) go directly from your phone to Google’s Gemini API under Google’s terms. On the free tier Google may use them to improve its products. No personal data is sent.</li><li>The free tier has daily limits. If you see “quota reached”, try later.</li><li>Nothing here is investment advice. <a href="#legal">Disclaimer</a></li></ul></section>';
+}
+document.addEventListener('submit',async e=>{if(e.target.id!=='gemform')return;e.preventDefault();const v=document.getElementById('gemkey').value.trim(),m=document.getElementById('gemmsg');if(!v){m.textContent='Paste a key first.';return}
+  const old=GEM.key;GEM.key=v;m.textContent='Checking your key…';const r=await gemModels();if(r.err){GEM.key=old;saveGEM();m.textContent='That key did not work: '+r.err;return}
+  saveGEM();toast('Gemini key saved');render();const mm=document.getElementById('gemmsg');if(mm)mm.textContent='Key works. Using '+GEM.model+'.'});
+document.addEventListener('change',e=>{const id=e.target.id;if(id==='g-autogmp'){GEM.autoGmp=e.target.checked;saveGEM()}else if(id==='g-autoai'){GEM.autoAi=e.target.checked;saveGEM()}else if(id==='g-model'){GEM.model=e.target.value;GEM.pin=true;saveGEM();toast('Model: '+GEM.model)}});
+document.addEventListener('click',async e=>{
+  if(e.target.id==='gemclear'){GEM.key='';GEM.models=[];GEM.model='';saveGEM();toast('Key removed');render();return}
+  if(e.target.id==='g-gmpnow'||e.target.closest('[data-gemgmp]')){const b=e.target;b.disabled=true;const o=document.getElementById('g-out')||document.getElementById('gemgmpmsg');if(o)o.textContent='Asking Gemini for the latest GMP (20–60 seconds)…';const r=await gemGmp();b.disabled=false;
+    if(r.err){if(o)o.textContent=r.err;return}toast('GMP updated: '+r.upd+' IPOs'+(r.add?', '+r.add+' new':''));render();return}
+  const ar=e.target.closest('[data-airun]');if(ar){const id=ar.dataset.airun,i=SEED.ipos.find(x=>x.id===id)||DB.ipos.find(x=>x.id===id);if(!i)return;ar.disabled=true;ar.textContent='Analysing…';const m=document.getElementById('aimsg');if(m)m.textContent='Gemini is reading the RHP, news and GMP trackers (20–60 seconds)…';
+    const r=await aiAnalyze(i);const ap=DB.apps;DB=clone(SEED);DB.apps=ap;if(r.err){ar.disabled=false;ar.textContent='Try again';const m2=document.getElementById('aimsg');if(m2)m2.textContent=r.err;return}
+    if(location.hash==='#ipo-'+id){render();setTimeout(()=>{const s=document.getElementById('sec-ai');if(s)s.scrollIntoView({block:'start'})},60)}toast('AI analysis ready')}
+});
+
 render();termsGate();
 /* live data: load the latest data.json published by the GitHub updater, if this copy has one */
 const DSRC=(document.querySelector('meta[name=nn-data]')||{}).content||'data.json';
@@ -1131,7 +1304,7 @@ let busy=false;
 async function pmap(arr,fn,c){let k=0;const run=async()=>{while(k<arr.length){const x=arr[k++];try{await fn(x)}catch(e){}}};await Promise.all(Array.from({length:Math.min(c,arr.length)},run))}
 async function liveUpdate(force){
   if(!BR||busy)return;const last=+(localStorage.getItem(LKEY+'-t')||0);if(!force&&Date.now()-last<20*60e3)return;
-  busy=true;setLive('Refreshing live data…');
+  busy=true;setLive('Refreshing live data…');let scrapeOk=false;
   try{
     const data=clone(SEED),t=todayIST(),byGp={};data.dropped=data.dropped||[];for(const i of data.ipos)byGp[i.gp||i.id]=i;
     let ok=0;
@@ -1154,13 +1327,13 @@ async function liveUpdate(force){
     data.ipos=data.ipos.filter(i=>{const l=(i.dates||{}).list,c=(i.dates||{}).close;const drop=(l&&l<addDays(t,-3)&&(i.listing||{}).open)||(!l&&c&&c<addDays(t,-21));if(drop)data.dropped.push(i.gp||i.id);return!drop});
     data.dropped=data.dropped.slice(-200);
     const cut=addDays(t,-90);data.listed=data.listed.filter(r=>r[2]>=cut).sort((a,b)=>a[2]<b[2]?1:-1);
-    if(!ok){setLive('Offline: showing saved data');return}
+    scrapeOk=ok>1;if(!ok){setLive(gemOn()?'':'Offline: showing saved data');return}
     const n=new Date(Date.now()+5.5*3600e3);data.asOf=n.getUTCDate()+' '+MON[n.getUTCMonth()]+' '+n.getUTCFullYear()+', '+p2(n.getUTCHours())+':'+p2(n.getUTCMinutes())+' IST';
     data.ts=Date.now();data.version='live-'+data.ts;
     SEED=data;const ap=DB.apps;DB=clone(SEED);DB.apps=ap;
     try{localStorage.setItem(LKEY,JSON.stringify(data));localStorage.setItem(LKEY+'-t',String(Date.now()))}catch(e){}
     setAsof();setLive('');pushAlerts();if(!document.activeElement||!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName))render();toast('Live data updated');
-  }catch(e){setLive('Could not refresh; showing saved data')}finally{busy=false}
+  }catch(e){setLive(gemOn()?'':'Could not refresh; showing saved data')}finally{busy=false;gemAuto(scrapeOk).catch(()=>setLive(''))}
 }
 function setLive(msg){const el=document.getElementById('livemsg');if(el)el.textContent=msg}
 if(BR){

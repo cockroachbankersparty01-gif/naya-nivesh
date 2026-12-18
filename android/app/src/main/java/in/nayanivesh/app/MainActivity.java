@@ -35,7 +35,7 @@ import java.util.concurrent.Executors;
 public class MainActivity extends Activity {
     private static final String[] ALLOWED_HOSTS = {"www.gmpipowatch.in", "gmpipowatch.in", "ipowatch.in", "www.ipowatch.in"};
     private WebView web;
-    private final ExecutorService pool = Executors.newFixedThreadPool(3);
+    private final ExecutorService pool = Executors.newFixedThreadPool(4);
     private String pendingHash = null;
 
     @Override
@@ -142,7 +142,50 @@ public class MainActivity extends Activity {
         } finally { c.disconnect(); }
     }
 
+    private static final String GEMINI = "https://generativelanguage.googleapis.com/v1beta/";
+
+    /** Calls the Google Gemini API with the user's own key. Returns "status\nbody" (body may be an error message). */
+    static String gemini(String path, String body, String key) {
+        HttpURLConnection c = null;
+        try {
+            if (path == null || path.contains("..") || path.contains("://")) return "0\nbad path";
+            c = (HttpURLConnection) new URL(GEMINI + path).openConnection();
+            c.setConnectTimeout(20000);
+            c.setReadTimeout(150000);
+            c.setRequestProperty("x-goog-api-key", key == null ? "" : key);
+            c.setRequestProperty("Accept", "application/json");
+            if (body != null && !body.isEmpty()) {
+                c.setRequestMethod("POST");
+                c.setDoOutput(true);
+                c.setRequestProperty("Content-Type", "application/json; charset=utf-8");
+                try (java.io.OutputStream o = c.getOutputStream()) { o.write(body.getBytes(StandardCharsets.UTF_8)); }
+            }
+            int code = c.getResponseCode();
+            InputStream in = code >= 400 ? c.getErrorStream() : c.getInputStream();
+            String txt = "";
+            if (in != null) try (InputStream i2 = in; ByteArrayOutputStream out = new ByteArrayOutputStream()) {
+                byte[] buf = new byte[16384];
+                int n;
+                while ((n = i2.read(buf)) > 0) out.write(buf, 0, n);
+                txt = out.toString(StandardCharsets.UTF_8.name());
+            }
+            return code + "\n" + txt;
+        } catch (Exception e) {
+            return "0\n" + e.getClass().getSimpleName() + ": " + e.getMessage();
+        } finally { if (c != null) c.disconnect(); }
+    }
+
     class Bridge {
+        /** Gemini AI request (analysis / GMP lookup) made with the key the user entered in the app. */
+        @JavascriptInterface
+        public void gemini(final String id, final String path, final String body, final String key) {
+            pool.execute(() -> {
+                String r = MainActivity.gemini(path, body, key);
+                final String js = "window.__nnCb(" + JSONObject.quote(id) + ",true," + JSONObject.quote(r) + ")";
+                web.post(() -> web.evaluateJavascript(js, null));
+            });
+        }
+
         /** Downloads a public IPO page in the background and hands its HTML back to the page. */
         @JavascriptInterface
         public void fetch(final String id, final String url) {
