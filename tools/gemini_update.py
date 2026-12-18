@@ -117,7 +117,8 @@ def main():
 
     def ask_any(prompt):
         last = None
-        for m in models[:6]:
+        order = models[:2] + [x for x in models if 'lite' in x] + models[2:]
+        for m in list(dict.fromkeys(order))[:10]:
             if m in dead:
                 continue
             try:
@@ -170,7 +171,7 @@ def main():
                 print("Analysed:", x["name"])
         except Exception as e:
             print("Analysis failed for", x["name"], e)
-            if len(dead) >= min(6, len(models)):
+            if len(dead) >= min(10, len(models)):
                 break
         time.sleep(4)
     os.makedirs("data", exist_ok=True)
