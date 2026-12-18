@@ -29,6 +29,31 @@ def req(path, body=None):
         raise RuntimeError(f"HTTP {e.code}: {msg}")
 
 
+UA = "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Mobile Safari/537.36"
+GP = "https://www.gmpipowatch.in"
+
+
+def page(url):
+    try:
+        r = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en-IN,en;q=0.9"})
+        with urllib.request.urlopen(r, timeout=40) as f:
+            return f.read().decode("utf-8", errors="replace")
+    except Exception as e:
+        print("  fetch failed", url, e)
+        return ""
+
+
+def text_of(html, limit=24000):
+    html = re.sub(r"(?is)<(script|style|noscript|svg)[^>]*>.*?</\1>", " ", html)
+    html = re.sub(r"(?i)<(br|/p|/div|/tr|/li|/h\d|/td|/th)[^>]*>", "\n", html)
+    html = re.sub(r"(?i)<(td|th)[^>]*>", " | ", html)
+    t = re.sub(r"<[^>]+>", " ", html)
+    t = re.sub(r"&nbsp;", " ", t).replace("&amp;", "&").replace("&#8377;", "₹")
+    t = "\n".join(re.sub(r"[ \t]+", " ", l).strip() for l in t.splitlines())
+    t = re.sub(r"\n{2,}", "\n", t)
+    return t[:limit]
+
+
 def ver(n):
     m = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
     return float(m.group(1)) if m else 0
@@ -43,8 +68,11 @@ def pick_model():
     return ms
 
 
-def ask(model, prompt):
-    j = req(f"models/{model}:generateContent", {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "tools": [{"google_search": {}}]})
+def ask(model, prompt, search=True):
+    body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}]}
+    if search:
+        body["tools"] = [{"google_search": {}}]
+    j = req(f"models/{model}:generateContent", body)
     c = (j.get("candidates") or [{}])[0]
     text = "".join(p.get("text", "") for p in (c.get("content") or {}).get("parts", []))
     src = [{"t": g["web"].get("title", ""), "u": g["web"]["uri"]} for g in (c.get("groundingMetadata") or {}).get("groundingChunks", []) if g.get("web")]
@@ -115,45 +143,64 @@ def main():
     dead = set()
     print("Models available:", ", ".join(models[:8]))
 
-    def ask_any(prompt):
+    def ask_any(prompt, search=True):
         last = None
-        order = models[:2] + [x for x in models if 'lite' in x] + models[2:]
+        order = (models[:2] + [x for x in models if 'lite' in x] + models[2:]) if search else ([x for x in models if 'lite' in x] + models)
         for m in list(dict.fromkeys(order))[:10]:
-            if m in dead:
+            if search and m in dead:
                 continue
             try:
-                return ask(m, prompt) + (m,)
+                return ask(m, prompt, search) + (m,)
             except RuntimeError as e:
                 last = e
                 print("  ", m, "failed:", e)
-                dead.add(m)
+                if search:
+                    dead.add(m)
         raise last or RuntimeError("all models out of quota")
+
+    search_ok = True
+    links = {}
+
+    def tracker_pages():
+        """Public tracker pages, used when Google Search grounding has no quota."""
+        txt = []
+        for path in ("/", "/mainboard", "/sme"):
+            h = page(GP + path)
+            for sl in re.findall(r'href="(?:https://www\.gmpipowatch\.in)?/ipo/([a-z0-9-]+)/?"', h):
+                links.setdefault(slg(sl.replace("-", " ")), sl)
+            if h:
+                txt.append(text_of(h, 9000))
+        return "\n\n".join(txt)
 
     try:
         text, src, m = ask_any(GMP_PROMPT.format(d=today))
-        arr = json_from(text)
-        if isinstance(arr, list) and arr:
-            out["gmp"] = [x for x in arr if isinstance(x, dict) and x.get("name")]
-            out["gmp_ts"] = int(time.time() * 1000)
-            out["gmp_src"] = src
-            print("GMP rows:", len(out["gmp"]))
-        else:
-            print("GMP answer unreadable")
     except Exception as e:
-        print("GMP failed:", e)
-        # diagnose: does the key work at all without Google Search?
-        for m in [x for x in models if "lite" in x][:1] + models[:2]:
+        print("GMP with Google Search failed:", str(e)[:200])
+        search_ok = False
+        body = tracker_pages()
+        text, src = "", []
+        if body:
             try:
-                j = req(f"models/{m}:generateContent", {"contents": [{"role": "user", "parts": [{"text": "Reply with OK"}]}]})
-                print("Diagnostic without search,", m, ": works")
-            except RuntimeError as e2:
-                print("Diagnostic without search,", m, ":", str(e2)[:300])
+                text, src, m = ask_any(GMP_PROMPT.format(d=today).replace("Use Google Search (IPO GMP trackers such as investorgain, ipocentral, ipowatch, chittorgarh, gmpipowatch, and NSE/BSE) to list", "Using ONLY the IPO tracker page text below, list")
+                                       + "\n\nPAGE TEXT (gmpipowatch.in, fetched " + today + "):\n" + body, search=False)
+                src = [{"t": "gmpipowatch.in", "u": GP + "/"}]
+            except Exception as e2:
+                print("GMP from tracker text failed:", str(e2)[:200])
+    arr = json_from(text) if text else None
+    if isinstance(arr, list) and arr:
+        out["gmp"] = [x for x in arr if isinstance(x, dict) and x.get("name")]
+        out["gmp_ts"] = int(time.time() * 1000)
+        out["gmp_src"] = src
+        print("GMP rows:", len(out["gmp"]), "(search)" if search_ok else "(tracker text)")
+    else:
+        print("No GMP list this run")
 
     live = {slg(x["name"]): x for x in out["gmp"]}
-    # keep analyses only for IPOs still current or recently seen (30 days)
     cutoff = int(time.time() * 1000) - 30 * 864e5
     out["ai"] = {k: v for k, v in out["ai"].items() if k in live or v.get("ts", 0) > cutoff}
     todo = sorted(live.items(), key=lambda kv: out["ai"].get(kv[0], {}).get("ts", 0))
+    if not search_ok and not links:
+        tracker_pages()
     done = 0
     for k, x in todo:
         if done >= MAX_ANALYSES:
@@ -162,18 +209,33 @@ def main():
         if prev and time.time() * 1000 - prev.get("ts", 0) < 3 * 864e5:
             continue
         facts = json.dumps({kk: x.get(kk) for kk in ("segment", "status", "price_band", "lot", "issue_size_cr", "open", "close", "listing", "gmp", "subscription_total", "registrar")})
+        prompt = AI_PROMPT.format(d=today, n=cname(x["name"]), seg=x.get("segment") or "", facts=facts)
         try:
-            text, src, m = ask_any(AI_PROMPT.format(d=today, n=cname(x["name"]), seg=x.get("segment") or "", facts=facts))
+            if search_ok:
+                try:
+                    text, src, m = ask_any(prompt)
+                except Exception as e:
+                    print("  search analysis failed:", str(e)[:150])
+                    search_ok = False
+            if not search_ok:
+                sl = links.get(k) or next((v for kk, v in links.items() if kk.startswith(k) or k.startswith(kk)), None) or k
+                body = text_of(page(GP + "/ipo/" + sl), 20000)
+                if not body:
+                    continue
+                text, src, m = ask_any(prompt.replace("Use Google Search: the company's RHP/DRHP on SEBI/NSE/BSE, the price-band announcement, exchange subscription data, reputable financial news, and IPO GMP trackers.",
+                                                      "Use the IPO page text below (from an IPO tracker that summarises the RHP) plus well-established facts you are sure of.")
+                                       + "\n\nPAGE TEXT:\n" + body, search=False)
+                src = [{"t": "gmpipowatch.in IPO page", "u": GP + "/ipo/" + sl}]
             a = json_from(text)
             if isinstance(a, dict):
                 out["ai"][k] = {"name": cname(x["name"]), "ts": int(time.time() * 1000), "a": a, "src": src, "model": m}
                 done += 1
                 print("Analysed:", x["name"])
         except Exception as e:
-            print("Analysis failed for", x["name"], e)
-            if len(dead) >= min(10, len(models)):
-                break
-        time.sleep(4)
+            print("Analysis failed for", x["name"], str(e)[:200])
+            if search_ok is False and "429" in str(e):
+                time.sleep(30)
+        time.sleep(6)
     os.makedirs("data", exist_ok=True)
     json.dump(out, open(OUT, "w"), ensure_ascii=False, indent=1)
     return 0
