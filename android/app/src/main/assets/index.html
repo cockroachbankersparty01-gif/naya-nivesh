@@ -1059,7 +1059,7 @@ async function gemAsk(prompt,search=true,retry=true){
   const body={contents:[{role:'user',parts:[{text:prompt}]}]};if(search)body.tools=[{google_search:{}}];
   const r=await gemReq('models/'+encodeURIComponent(GEM.model)+':generateContent',body);
   if(r.err){if(retry&&(r.status===404||r.status===400&&/model/i.test(r.err))){GEM.mt=0;GEM.pin=false;saveGEM();await gemModels();return gemAsk(prompt,search,false)}
-    return{err:r.status===429?'Gemini quota reached for now. Try again later, or check your key’s limits in Google AI Studio.':r.status===400&&/api key/i.test(r.err)?'Your Gemini API key was rejected. Check it in AI settings.':r.err}}
+    return{status:r.status,err:r.status===429?'Gemini quota reached for now. Try again later, or check your key’s limits in Google AI Studio.':r.status===400&&/api key/i.test(r.err)?'Your Gemini API key was rejected. Check it in AI settings.':r.err}}
   const c=((r.json||{}).candidates||[])[0]||{};const text=((c.content||{}).parts||[]).map(p=>p.text||'').join('');
   const src=(((c.groundingMetadata||{}).groundingChunks)||[]).map(g=>g.web).filter(Boolean).map(w=>({t:w.title||w.domain||'',u:w.uri}));
   if(!text)return{err:'Gemini returned no answer'+(c.finishReason?' ('+c.finishReason+')':'')+'. Try again.'};
@@ -1079,7 +1079,10 @@ async function aiAnalyze(i){
   '"gmp":{"value":0,"as_of":"YYYY-MM-DD"},"subscription":{"total":0,"qib":0,"nii":0,"retail":0,"as_of":"YYYY-MM-DD"},"anchor":"one line or null",'+
   '"listing_outlook":"2 sentences on likely listing based on GMP and demand","long_term_outlook":"2 sentences on business quality and valuation","scores":{"listing":0,"long_term":0},"summary":"3-4 sentence neutral summary"}\n'+
   'Scores are 0-100 (higher = stronger). Do NOT tell the reader to apply, buy, sell or avoid; describe facts, positives and risks only.';
-  const r=await gemAsk(prompt,true);if(r.err)return r;
+  let r=await gemAsk(prompt,true);
+  if(r.err&&r.status===429&&BR){const sl=i.gp||slg(i.name),html=await nfetch(GP+'/ipo/'+sl);if(html){const txt=parseDoc(html).text.slice(0,20000);
+    r=await gemAsk(prompt.replace(/Use Google Search:[^.]*\./,'Use the IPO page text below (from an IPO tracker that summarises the RHP) plus well-established facts you are sure of.')+'\n\nPAGE TEXT:\n'+txt,false);if(!r.err)r.src=[{t:'gmpipowatch.in IPO page',u:GP+'/ipo/'+sl}]}}
+  if(r.err)return r;
   const a=jsonFrom(r.text);if(!a||typeof a!=='object'||Array.isArray(a))return{err:'Gemini’s answer could not be read. Try again.'};
   AIC[i.id]={ts:Date.now(),a,src:(r.src||[]).slice(0,8),model:r.model};saveAIC();
   aiApply(i,a);aiPersist(i);return{ok:true};
@@ -1112,7 +1115,10 @@ async function gemGmp(){
   const t=todayIST();
   const prompt='Today is '+t+' (India). Use Google Search (IPO GMP trackers such as investorgain, ipocentral, ipowatch, chittorgarh, gmpipowatch, and NSE/BSE) to list EVERY Indian mainboard and SME IPO that is currently open for bidding, opens in the next 10 days, or has closed but not yet listed. Give the latest grey market premium (GMP) reported today or yesterday.\n'+
   'Return ONLY a JSON array, no other text. Each item: {"name":"company name","segment":"Mainboard" or "SME","status":"Open"|"Upcoming"|"Closed","price_band":[low,high],"lot":0,"issue_size_cr":0,"open":"YYYY-MM-DD","close":"YYYY-MM-DD","listing":"YYYY-MM-DD","gmp":number or null,"gmp_date":"YYYY-MM-DD","subscription_total":number or null,"registrar":""}. Use null when unknown; never guess numbers. Exclude InvITs, REITs, rights issues and debt issues.';
-  const r=await gemAsk(prompt,true);if(r.err)return r;
+  let r=await gemAsk(prompt,true);
+  if(r.err&&r.status===429&&BR){let txt='';for(const pth of['/','/mainboard','/sme']){const h=await nfetch(GP+pth);if(h)txt+=parseDoc(h).text.slice(0,9000)+'\n\n'}
+    if(txt){r=await gemAsk(prompt.replace(/Use Google Search \([^)]*\) to list/,'Using ONLY the IPO tracker page text below, list')+'\n\nPAGE TEXT (gmpipowatch.in, today):\n'+txt,false);if(!r.err)r.src=[{t:'gmpipowatch.in',u:GP+'/'}]}}
+  if(r.err)return r;
   const arr=jsonFrom(r.text);if(!Array.isArray(arr))return{err:'Gemini’s GMP answer could not be read.'};
   const m=gemMerge(arr);GEM.lastGmp=Date.now();saveGEM();gemDone();return{ok:true,upd:m.upd,add:m.add,src:r.src};
 }
@@ -1120,7 +1126,7 @@ function gemMerge(arr){
   const t=todayIST(),data=SEED,by={};for(const i of data.ipos)by[slg(i.name)]=i;
   const find=n=>{const s=slg(n);if(by[s])return by[s];const k=Object.keys(by).find(x=>x&&s&&(x.startsWith(s)||s.startsWith(x)));return k?by[k]:null};
   let upd=0,add=0;
-  for(const x of arr){if(!x||!x.name)continue;
+  for(const x of arr){if(!x||!x.name||/\b(invit|reit)\b/i.test(x.name))continue;
     let i=find(x.name);const gd=okDate(x.gmp_date)||t,gv=nn(x.gmp);
     if(!i){const b=Array.isArray(x.price_band)?x.price_band.map(nn).filter(v=>v>0):[],op=okDate(x.open),cl=okDate(x.close);
       if(!b.length||!op||(cl&&cl<addDays(t,-4))||op>addDays(t,10)||(data.dropped||[]).includes(slg(x.name)))continue;
