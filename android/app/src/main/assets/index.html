@@ -406,7 +406,7 @@ function score(i){
   add('F','Return on net worth',8,lin(i.ronw,5,25),i.ronw==null?'—':num(i.ronw,1)+'%');
   add('F','Net profit margin',5,lin(fs.pm,2,15),fs.pm==null?'—':num(fs.pm,1)+'%');
   add('F','Debt / equity',6,i.de==null?null:lin(-i.de,-2.5,-0.3),i.de==null?'—':num(i.de)+'x');
-  add('F','Fresh money to company',5,i.issueCr?lin((i.freshCr||0)/i.issueCr,0,1):null,i.issueCr?num((i.freshCr||0)/i.issueCr*100,0)+'% of issue':'—');
+  add('F','Fresh money to company',5,i.issueCr&&i.freshCr!=null?lin((i.freshCr||0)/i.issueCr,0,1):null,i.issueCr&&i.freshCr!=null?num((i.freshCr||0)/i.issueCr*100,0)+'% of issue':'—');
   const med=median((i.peers||[]).map(p=>p.pe));let val=null;
   if(i.pe>0){const abs=lin(-i.pe,-40,-10);val=med?(lin(-(i.pe/med),-1.4,-0.7)+abs)/2:abs}
   add('V','P/E vs peers',15,val,i.pe?num(i.pe)+'x vs '+(med?num(med)+'x peer median':'no peers'):'—');
@@ -417,7 +417,7 @@ function score(i){
   add('D','GMP premium',12,lin(gp,-5,30),g?rs(g.v)+' ('+pc(gp)+')':'—');
   const tr=gmpTrend(i);add('D','GMP momentum (last 4 quotes)',5,lin(tr,-10,5),tr==null?'—':pc(tr)+' of price');
   const grp=k=>{const p=parts.filter(x=>x.grp===k&&x.v!=null);const w=p.reduce((a,x)=>a+x.w,0);return w?p.reduce((a,x)=>a+x.w*x.v,0)/w*100:null};
-  const F=grp('F'),V=grp('V'),D=s?grp('D'):null;
+  const F=parts.filter(x=>x.grp==='F'&&x.v!=null).length>=3?grp('F'):null,V=grp('V'),D=s?grp('D'):null;
   const fl=flags(i,med,tr);const pen=fl.reduce((a,f)=>a+f[1],0);
   const T=F==null?null:Math.max(0,Math.round((V==null?F:.7*F+.3*V)-pen));
   const L=D==null?null:Math.round(V==null?D:.8*D+.2*V);
@@ -1035,6 +1035,7 @@ const GK='nn-gem',AIK='nn-ai';
 let GEM={key:'',model:'',models:[],mt:0,autoGmp:true,autoAi:true,lastGmp:0,aiDay:'',aiN:0};
 try{Object.assign(GEM,JSON.parse(localStorage.getItem(GK)||'{}'))}catch(e){}
 let AIC={};try{AIC=JSON.parse(localStorage.getItem(AIK)||'{}')}catch(e){}
+if(SEED.aiShared)for(const[k,v]of Object.entries(SEED.aiShared))if(!AIC[k]||AIC[k].ts<v.ts)AIC[k]=v;
 const saveGEM=()=>{try{localStorage.setItem(GK,JSON.stringify(GEM))}catch(e){}};
 const saveAIC=()=>{try{localStorage.setItem(AIK,JSON.stringify(AIC))}catch(e){}};
 const gemOn=()=>!!(window.NayaNivesh&&typeof NayaNivesh.gemini==='function'&&GEM.key);
