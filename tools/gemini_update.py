@@ -140,6 +140,13 @@ def main():
             print("GMP answer unreadable")
     except Exception as e:
         print("GMP failed:", e)
+        # diagnose: does the key work at all without Google Search?
+        for m in [x for x in models if "lite" in x][:1] + models[:2]:
+            try:
+                j = req(f"models/{m}:generateContent", {"contents": [{"role": "user", "parts": [{"text": "Reply with OK"}]}]})
+                print("Diagnostic without search,", m, ": works")
+            except RuntimeError as e2:
+                print("Diagnostic without search,", m, ":", str(e2)[:300])
 
     live = {slg(x["name"]): x for x in out["gmp"]}
     # keep analyses only for IPOs still current or recently seen (30 days)
