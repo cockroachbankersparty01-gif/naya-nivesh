@@ -1114,7 +1114,10 @@ async function gemGmp(){
   'Return ONLY a JSON array, no other text. Each item: {"name":"company name","segment":"Mainboard" or "SME","status":"Open"|"Upcoming"|"Closed","price_band":[low,high],"lot":0,"issue_size_cr":0,"open":"YYYY-MM-DD","close":"YYYY-MM-DD","listing":"YYYY-MM-DD","gmp":number or null,"gmp_date":"YYYY-MM-DD","subscription_total":number or null,"registrar":""}. Use null when unknown; never guess numbers. Exclude InvITs, REITs, rights issues and debt issues.';
   const r=await gemAsk(prompt,true);if(r.err)return r;
   const arr=jsonFrom(r.text);if(!Array.isArray(arr))return{err:'Gemini’s GMP answer could not be read.'};
-  const data=SEED,by={};for(const i of data.ipos)by[slg(i.name)]=i;
+  const m=gemMerge(arr);GEM.lastGmp=Date.now();saveGEM();gemDone();return{ok:true,upd:m.upd,add:m.add,src:r.src};
+}
+function gemMerge(arr){
+  const t=todayIST(),data=SEED,by={};for(const i of data.ipos)by[slg(i.name)]=i;
   const find=n=>{const s=slg(n);if(by[s])return by[s];const k=Object.keys(by).find(x=>x&&s&&(x.startsWith(s)||s.startsWith(x)));return k?by[k]:null};
   let upd=0,add=0;
   for(const x of arr){if(!x||!x.name)continue;
@@ -1134,10 +1137,23 @@ async function gemGmp(){
     const st=nn(x.subscription_total);if(st!=null&&(!i.sub||i.sub.asOf!==t)&&(i.dates||{}).open&&i.dates.open<=t){applyDetail(i,{sub:{total:st}})}
     if(!(i.sources||[]).includes('Gemini AI (Google Search)'))(i.sources=i.sources||[]).push('Gemini AI (Google Search)');
   }
-  GEM.lastGmp=Date.now();saveGEM();
-  const n=new Date(Date.now()+5.5*3600e3);data.asOf=n.getUTCDate()+' '+MON[n.getUTCMonth()]+' '+n.getUTCFullYear()+', '+p2(n.getUTCHours())+':'+p2(n.getUTCMinutes())+' IST';
+  return{upd,add};
+}
+function gemDone(){
+  const n=new Date(Date.now()+5.5*3600e3),data=SEED;data.asOf=n.getUTCDate()+' '+MON[n.getUTCMonth()]+' '+n.getUTCFullYear()+', '+p2(n.getUTCHours())+':'+p2(n.getUTCMinutes())+' IST';
   const ap=DB.apps;DB=clone(SEED);DB.apps=ap;try{localStorage.setItem(LKEY,JSON.stringify(SEED))}catch(e){}
-  setAsof();pushAlerts();return{ok:true,upd,add,src:r.src};
+  setAsof();pushAlerts();
+}
+/* shared AI data written every 2 hours by the GitHub updater (uses the key saved as a GitHub secret) */
+const CLOUD='https://raw.githubusercontent.com/cockroachbankersparty01-gif/naya-nivesh/main/data/ai.json';
+async function cloudPull(){
+  if(!BR)return false;const txt=await nfetch(CLOUD+'?t='+Math.floor(Date.now()/3e5));if(!txt)return false;let d;try{d=JSON.parse(txt)}catch(e){return false}if(!d||typeof d!=='object')return false;
+  let ch=false;
+  if(Array.isArray(d.gmp)&&d.gmp.length&&(d.gmp_ts||0)>(GEM.cloudTs||0)){gemMerge(d.gmp);GEM.cloudTs=d.gmp_ts;if((d.gmp_ts||0)>(GEM.lastGmp||0))GEM.lastGmp=d.gmp_ts;ch=true}
+  const by={};for(const i of SEED.ipos)by[slg(i.name)]=i;const keys=Object.keys(by);
+  for(const[k,e]of Object.entries(d.ai||{})){if(!e||!e.a)continue;let i=by[k];if(!i){const kk=keys.find(x=>x&&(x.startsWith(k)||k.startsWith(x)));i=kk?by[kk]:null}if(!i)continue;
+    if(AIC[i.id]&&AIC[i.id].ts>=e.ts)continue;AIC[i.id]={ts:e.ts,a:e.a,src:e.src||[],model:(e.model||'Gemini')+' · shared'};aiApply(i,e.a);ch=true}
+  if(ch){saveAIC();saveGEM();gemDone()}return ch;
 }
 /* automatic: after each live refresh */
 async function gemAuto(scrapeOk){
@@ -1155,9 +1171,9 @@ function aiSection(i){
   const c=AIC[i.id],a=c&&c.a;
   let h='<section class="blk" id="sec-ai"><div class="row sp" style="align-items:center"><h2 style="margin:0">✨ AI analysis <span class="note" style="font-weight:500">by Gemini</span></h2>'+
    (gemOn()?'<button class="btn ghost" data-airun="'+esc(i.id)+'">'+(a?'Refresh':'Run AI analysis')+'</button>':'')+'</div>';
-  if(!window.NayaNivesh)return h+'<p class="note">AI analysis runs inside the Naya Nivesh Android app with your own free Gemini API key.</p></section>';
-  if(!GEM.key)return h+'<p class="note">Add your free Gemini API key to get an AI analysis of this IPO from its RHP, news and live GMP.</p><a class="btn" href="#ai">Set up Gemini AI</a></section>';
-  if(!a)return h+'<p class="note" id="aimsg">No AI analysis yet for this IPO. Tap “Run AI analysis” (takes 20–60 seconds).</p></section>';
+  if(!window.NayaNivesh&&!a)return h+'<p class="note">AI analysis runs inside the Naya Nivesh Android app with your own free Gemini API key.</p></section>';
+  if(!GEM.key&&!a)return h+'<p class="note">Add your free Gemini API key to get an AI analysis of this IPO from its RHP, news and live GMP.</p><a class="btn" href="#ai">Set up Gemini AI</a></section>';
+  if(!a)return h+'<p class="note" id="aimsg">No AI analysis yet for this IPO. The shared AI update adds analyses every 2 hours'+(gemOn()?', or tap “Run AI analysis” (20–60 seconds)':'')+'.</p></section>';
   const li=x=>(x||[]).filter(Boolean).map(s=>'<li>'+esc(s)+'</li>').join('');const v=a.valuation||{},sc=a.scores||{};
   h+='<p class="note" id="aimsg"></p>'+(a.summary?'<p style="font-size:16px;line-height:1.55">'+esc(a.summary)+'</p>':'')+
    ((nn(sc.listing)!=null||nn(sc.long_term)!=null)?'<div class="gauges" style="justify-content:flex-start">'+ring(Math.max(0,Math.min(100,nn(sc.listing)||0)),'AI: listing')+ring(Math.max(0,Math.min(100,nn(sc.long_term)||0)),'AI: long term')+'</div>':'')+
@@ -1333,7 +1349,7 @@ async function liveUpdate(force){
     SEED=data;const ap=DB.apps;DB=clone(SEED);DB.apps=ap;
     try{localStorage.setItem(LKEY,JSON.stringify(data));localStorage.setItem(LKEY+'-t',String(Date.now()))}catch(e){}
     setAsof();setLive('');pushAlerts();if(!document.activeElement||!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName))render();toast('Live data updated');
-  }catch(e){setLive(gemOn()?'':'Could not refresh; showing saved data')}finally{busy=false;gemAuto(scrapeOk).catch(()=>setLive(''))}
+  }catch(e){setLive(gemOn()?'':'Could not refresh; showing saved data')}finally{busy=false;cloudPull().catch(()=>false).then(c=>{if(c&&!document.activeElement.matches('input,select,textarea'))render();return gemAuto(scrapeOk)}).catch(()=>setLive(''))}
 }
 function setLive(msg){const el=document.getElementById('livemsg');if(el)el.textContent=msg}
 if(BR){

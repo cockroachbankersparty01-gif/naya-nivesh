@@ -120,6 +120,8 @@ public class MainActivity extends Activity {
             URL u = new URL(url);
             if (!"https".equals(u.getProtocol())) return false;
             for (String h : ALLOWED_HOSTS) if (h.equalsIgnoreCase(u.getHost())) return true;
+            // the app's own data file, written by the GitHub updater (Gemini AI GMP and analyses)
+            if ("raw.githubusercontent.com".equalsIgnoreCase(u.getHost()) && u.getPath().startsWith("/cockroachbankersparty01-gif/naya-nivesh/")) return true;
         } catch (Exception ignored) { }
         return false;
     }
