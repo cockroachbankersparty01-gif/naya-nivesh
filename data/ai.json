@@ -1,6 +1,6 @@
 {
  "v": 1,
- "ts": 1797652538971,
+ "ts": 1797659399663,
  "date": "2026-12-19",
  "gmp": [
   {
@@ -71,7 +71,7 @@
    "close": "2026-12-21",
    "listing": "2026-12-24",
    "gmp": null,
-   "gmp_date": "2026-12-19",
+   "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   },
@@ -125,7 +125,7 @@
    "close": "2026-12-21",
    "listing": "2026-12-24",
    "gmp": null,
-   "gmp_date": "2026-12-19",
+   "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   },
@@ -143,7 +143,7 @@
    "close": "2026-12-22",
    "listing": "2026-12-28",
    "gmp": null,
-   "gmp_date": "2026-12-19",
+   "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   },
@@ -161,7 +161,7 @@
    "close": "2026-12-24",
    "listing": "2026-12-30",
    "gmp": null,
-   "gmp_date": "2026-12-19",
+   "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   },
@@ -179,7 +179,7 @@
    "close": "2026-12-24",
    "listing": "2026-12-30",
    "gmp": null,
-   "gmp_date": "2026-12-19",
+   "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   },
@@ -197,7 +197,7 @@
    "close": "2026-12-24",
    "listing": "2026-12-30",
    "gmp": null,
-   "gmp_date": "2026-12-19",
+   "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   },
@@ -215,7 +215,7 @@
    "close": "2026-12-23",
    "listing": "2026-12-29",
    "gmp": null,
-   "gmp_date": "2026-12-19",
+   "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   },
@@ -233,7 +233,7 @@
    "close": "2026-12-23",
    "listing": "2026-12-29",
    "gmp": null,
-   "gmp_date": "2026-12-19",
+   "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   },
@@ -251,7 +251,7 @@
    "close": "2026-12-24",
    "listing": "2026-12-30",
    "gmp": null,
-   "gmp_date": "2026-12-19",
+   "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   },
@@ -305,7 +305,7 @@
    "close": "2026-12-17",
    "listing": "2026-12-22",
    "gmp": null,
-   "gmp_date": "2026-12-19",
+   "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   },
@@ -359,12 +359,12 @@
    "close": "2026-12-17",
    "listing": "2026-12-22",
    "gmp": null,
-   "gmp_date": "2026-12-19",
+   "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   }
  ],
- "gmp_ts": 1797652547624,
+ "gmp_ts": 1797659407223,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
@@ -846,6 +846,229 @@
     {
      "t": "gmpipowatch.in IPO page",
      "u": "https://www.gmpipowatch.in/ipo/ujin-pharma"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite"
+  },
+  "anjali-labtech": {
+   "name": "Anjali Labtech",
+   "ts": 1797659409957,
+   "a": {
+    "about": "Anjali Labtech is a Mainboard issue listing on BSE and NSE, aiming to raise approximately ₹1,225 Cr via a fresh issue and an Offer for Sale (OFS). Detailed operational activities, exact financial metrics, and specific objects of the issue are currently awaited from official filings. The company offers public participation through a structured bidding window on major Indian stock exchanges.",
+    "sector": null,
+    "promoters": null,
+    "objects": [],
+    "financials": [],
+    "valuation": {
+     "pe_post_issue": null,
+     "peer_median_pe": null,
+     "mcap_cr": null,
+     "comment": "Valuation metrics and peer comparisons will be updated upon availability of detailed financial statements in the final prospectus."
+    },
+    "peers": [],
+    "strengths": [
+     "Strong grey market premium (GMP) indicating robust initial interest",
+     "Mainboard listing on both BSE and NSE providing high liquidity",
+     "Clear schedule for bidding, allotment, and listing timelines"
+    ],
+    "risks": [
+     "Grey market premium (GMP) is speculative and subject to change before listing",
+     "Financial details and objects of the issue are currently pending update",
+     "Inherent market volatility and risks associated with mainboard public equity issues"
+    ],
+    "price_band": [
+     512,
+     539
+    ],
+    "lot": 27,
+    "issue_size_cr": 1225,
+    "dates": {
+     "open": "2026-12-18",
+     "close": "2026-12-22",
+     "allot": "2023-12-23",
+     "list": "2026-12-28"
+    },
+    "registrar": "MUFG Intime India Pvt. Ltd.",
+    "gmp": {
+     "value": 300,
+     "as_of": "2026-12-16"
+    },
+    "subscription": {
+     "total": null,
+     "qib": null,
+     "nii": null,
+     "retail": null,
+     "as_of": null
+    },
+    "anchor": null,
+    "listing_outlook": "The robust grey market premium of ₹300 points towards an estimated listing gain of over 55% above the upper price band. However, final listing performance will depend heavily on broader market conditions and upcoming subscription figures.",
+    "long_term_outlook": "Evaluating the long-term fundamentals requires complete disclosure of financial metrics, debt levels, and the precise utilisation of proceeds. Investors should review the detailed prospectus once fully published to assess sustainable business quality.",
+    "scores": {
+     "listing": 75,
+     "long_term": 50
+    },
+    "summary": "Anjali Labtech is currently conducting its Mainboard IPO with a price band of ₹512 to ₹539 per share, aiming to raise around ₹1,225 Cr. The issue has attracted strong early attention in the grey market with a premium of ₹300, suggesting favorable initial listing expectations. Bidding remains open until December 22, 2026, ahead of its scheduled market debut on December 28, 2026. Prospective participants should monitor upcoming subscription numbers and official financial disclosures before making decisions."
+   },
+   "src": [
+    {
+     "t": "gmpipowatch.in IPO page",
+     "u": "https://www.gmpipowatch.in/ipo/anjali-labtech"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite"
+  },
+  "ndr-invit-trust": {
+   "name": "NDR InvIT Trust",
+   "ts": 1797659418202,
+   "a": {
+    "about": "NDR InvIT Trust is an infrastructure investment trust (InvIT) focused on owning and operating infrastructure assets, raising capital through a fresh issue and an Offer for Sale (OFS). As an InvIT, it provides investors exposure to income-generating real estate and infrastructure projects with mandated distribution payouts. The trust is structured to list on both the BSE and NSE mainboard platforms.",
+    "sector": "Infrastructure Investment Trust (InvIT) / Real Estate Infrastructure",
+    "promoters": null,
+    "objects": [
+     "Funding infrastructure asset acquisitions and general corporate purposes"
+    ],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": 0,
+      "pat_cr": 0,
+      "ebitda_margin_pct": 0,
+      "ronw_pct": 0,
+      "debt_cr": 0
+     }
+    ],
+    "valuation": {
+     "pe_post_issue": 0,
+     "peer_median_pe": 0,
+     "mcap_cr": 0,
+     "comment": "Valuation metrics and financial details are currently pending formal updates from the RHP."
+    },
+    "peers": [],
+    "strengths": [
+     "Provides regular distribution income typical of InvIT structures",
+     "Listed on both BSE and NSE providing high liquidity",
+     "Diversified portfolio of underlying infrastructure and warehousing assets"
+    ],
+    "risks": [
+     "Cash flows depend heavily on tenant occupancy and rental yields",
+     "Vulnerable to macroeconomic downturns and interest rate fluctuations",
+     "Regulatory and compliance risks associated with InvIT structures in India"
+    ],
+    "price_band": [
+     144,
+     145
+    ],
+    "lot": 103,
+    "issue_size_cr": 750,
+    "dates": {
+     "open": "2026-12-18",
+     "close": "2026-12-22",
+     "allot": "2026-12-28",
+     "list": "2026-12-31"
+    },
+    "registrar": "MUFG Intime India Pvt. Ltd.",
+    "gmp": {
+     "value": 0,
+     "as_of": "2026-12-11"
+    },
+    "subscription": {
+     "total": null,
+     "qib": null,
+     "nii": null,
+     "retail": null,
+     "as_of": "2026-12-19"
+    },
+    "anchor": null,
+    "listing_outlook": "The grey market premium currently stands at ₹0, indicating subdued or flat initial listing expectations. Actual listing performance will depend on broader market sentiment and institutional bidding trends closer to the close date.",
+    "long_term_outlook": "InvITs appeal primarily to income-seeking investors looking for steady dividend-like distributions backed by physical infrastructure assets. Long-term performance depends on asset quality, occupancy rates, and management's ability to acquire accretive properties.",
+    "scores": {
+     "listing": 45,
+     "long_term": 60
+    },
+    "summary": "NDR InvIT Trust is a mainboard infrastructure investment trust seeking to raise approximately ₹50 cr through a combination of a fresh issue and an OFS. The issue is open for bidding from December 18 to December 22, 2026, with a price band set at ₹144 to ₹145 per share. With a current grey market premium of ₹0 and pending detailed financial disclosures, investors should review the official RHP for asset-level metrics."
+   },
+   "src": [
+    {
+     "t": "gmpipowatch.in IPO page",
+     "u": "https://www.gmpipowatch.in/ipo/ndr-invit-trust"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite"
+  },
+  "harit-industries": {
+   "name": "Harit Industries",
+   "ts": 1797659426911,
+   "a": {
+    "about": "Harit Industries is an SME company issuing shares on the NSE and BSE SME platforms. The public issue operates within a price band of ₹114 to ₹120 per share, requiring a minimum retail investment of ₹2,88,000 for 1,200 shares.",
+    "sector": null,
+    "promoters": null,
+    "objects": [
+     "To be updated soon as per RHP details."
+    ],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": null,
+      "pat_cr": null,
+      "ebitda_margin_pct": null,
+      "ronw_pct": null,
+      "debt_cr": null
+     }
+    ],
+    "valuation": {
+     "pe_post_issue": null,
+     "peer_median_pe": null,
+     "mcap_cr": null,
+     "comment": "Valuation metrics will be accessible once comprehensive financial data and issue size specifics are updated."
+    },
+    "peers": [],
+    "strengths": [
+     "Structured timeline with transparent bidding, allotment, and listing milestones on NSE and BSE.",
+     "Participation in the growing SME segment offering smaller-scale growth opportunities.",
+     "Defined retail and HNI application slabs providing clear investment structuring."
+    ],
+    "risks": [
+     "Grey Market Premium (GMP) data and subscription figures are currently awaited, indicating initial informal market uncertainty.",
+     "SME IPOs generally carry lower liquidity and higher volatility compared to mainboard issues.",
+     "Detailed objects of the issue, financials, and peer comparisons are currently pending update from the RHP."
+    ],
+    "price_band": [
+     114,
+     120
+    ],
+    "lot": 1200,
+    "issue_size_cr": null,
+    "dates": {
+     "open": "2026-12-17",
+     "close": "2026-12-21",
+     "allot": "2026-12-22",
+     "list": "2026-12-24"
+    },
+    "registrar": null,
+    "gmp": {
+     "value": null,
+     "as_of": "2026-12-16"
+    },
+    "subscription": {
+     "total": null,
+     "qib": null,
+     "nii": null,
+     "retail": null,
+     "as_of": "2026-12-19"
+    },
+    "anchor": null,
+    "listing_outlook": "Listing expectations remain pending as grey market premium and subscription demand updates are currently awaited. Investors typically monitor final subscription numbers and opening day market sentiment ahead of the December 24 listing.",
+    "long_term_outlook": "Evaluating the business quality and long-term viability requires a thorough review of the company's financial statements, margins, and promoter background once fully disclosed. Prospective investors should consult official RHP documents and certified financial advisors before committing capital.",
+    "scores": {
+     "listing": 40,
+     "long_term": 40
+    },
+    "summary": "Harit Industries is an SME IPO currently open for public bidding until December 21, 2026, with shares priced between ₹114 and ₹120. The issue requires a minimum retail application of ₹2,88,000 for a lot size of 1,200 shares. Key financial data, peer comparisons, and grey market premium updates remain pending. Investors must carefully assess RHP risk factors and official disclosures prior to participation."
+   },
+   "src": [
+    {
+     "t": "gmpipowatch.in IPO page",
+     "u": "https://www.gmpipowatch.in/ipo/harit-industries"
     }
    ],
    "model": "gemini-3.5-flash-lite"
