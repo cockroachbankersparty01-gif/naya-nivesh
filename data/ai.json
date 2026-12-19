@@ -1,44 +1,8 @@
 {
  "v": 1,
- "ts": 1797610246959,
- "date": "2026-12-18",
+ "ts": 1797652538971,
+ "date": "2026-12-19",
  "gmp": [
-  {
-   "name": "Sillverton Industries",
-   "segment": "Mainboard",
-   "status": "Open",
-   "price_band": [
-    68,
-    72
-   ],
-   "lot": null,
-   "issue_size_cr": null,
-   "open": "2026-12-16",
-   "close": "2026-12-18",
-   "listing": "2026-12-23",
-   "gmp": 10,
-   "gmp_date": null,
-   "subscription_total": null,
-   "registrar": ""
-  },
-  {
-   "name": "Svatantra Microfin",
-   "segment": "Mainboard",
-   "status": "Open",
-   "price_band": [
-    104,
-    110
-   ],
-   "lot": null,
-   "issue_size_cr": null,
-   "open": "2026-12-16",
-   "close": "2026-12-18",
-   "listing": "2026-12-23",
-   "gmp": 2,
-   "gmp_date": null,
-   "subscription_total": null,
-   "registrar": ""
-  },
   {
    "name": "Appl Containers",
    "segment": "Mainboard",
@@ -53,7 +17,7 @@
    "close": "2026-12-21",
    "listing": "2026-12-24",
    "gmp": 24,
-   "gmp_date": null,
+   "gmp_date": "2026-12-19",
    "subscription_total": null,
    "registrar": ""
   },
@@ -71,7 +35,7 @@
    "close": "2026-12-21",
    "listing": "2026-12-24",
    "gmp": 100,
-   "gmp_date": null,
+   "gmp_date": "2026-12-19",
    "subscription_total": null,
    "registrar": ""
   },
@@ -89,7 +53,7 @@
    "close": "2026-12-21",
    "listing": "2026-12-24",
    "gmp": 0,
-   "gmp_date": null,
+   "gmp_date": "2026-12-19",
    "subscription_total": null,
    "registrar": ""
   },
@@ -107,12 +71,12 @@
    "close": "2026-12-21",
    "listing": "2026-12-24",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-19",
    "subscription_total": null,
    "registrar": ""
   },
   {
-   "name": "Anjali LabTech",
+   "name": "Anjali Labtech",
    "segment": "Mainboard",
    "status": "Open",
    "price_band": [
@@ -125,7 +89,7 @@
    "close": "2026-12-22",
    "listing": "2026-12-28",
    "gmp": 300,
-   "gmp_date": null,
+   "gmp_date": "2026-12-19",
    "subscription_total": null,
    "registrar": ""
   },
@@ -143,7 +107,7 @@
    "close": "2026-12-22",
    "listing": "2026-12-31",
    "gmp": 0,
-   "gmp_date": null,
+   "gmp_date": "2026-12-19",
    "subscription_total": null,
    "registrar": ""
   },
@@ -161,7 +125,7 @@
    "close": "2026-12-21",
    "listing": "2026-12-24",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-19",
    "subscription_total": null,
    "registrar": ""
   },
@@ -179,7 +143,7 @@
    "close": "2026-12-22",
    "listing": "2026-12-28",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-19",
    "subscription_total": null,
    "registrar": ""
   },
@@ -197,7 +161,25 @@
    "close": "2026-12-24",
    "listing": "2026-12-30",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-19",
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Sagar Defence Engineering",
+   "segment": "Mainboard",
+   "status": "Upcoming",
+   "price_band": [
+    93,
+    98
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "listing": "2026-12-30",
+   "gmp": null,
+   "gmp_date": "2026-12-19",
    "subscription_total": null,
    "registrar": ""
   },
@@ -215,7 +197,7 @@
    "close": "2026-12-24",
    "listing": "2026-12-30",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-19",
    "subscription_total": null,
    "registrar": ""
   },
@@ -233,7 +215,7 @@
    "close": "2026-12-23",
    "listing": "2026-12-29",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-19",
    "subscription_total": null,
    "registrar": ""
   },
@@ -251,7 +233,61 @@
    "close": "2026-12-23",
    "listing": "2026-12-29",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-19",
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Maharaja Polyfab",
+   "segment": "SME",
+   "status": "Upcoming",
+   "price_band": [
+    84,
+    84
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "listing": "2026-12-30",
+   "gmp": null,
+   "gmp_date": "2026-12-19",
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Sillverton Industries",
+   "segment": "Mainboard",
+   "status": "Closed",
+   "price_band": [
+    68,
+    72
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "listing": "2026-12-23",
+   "gmp": 10,
+   "gmp_date": "2026-12-19",
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Svatantra Microfin",
+   "segment": "Mainboard",
+   "status": "Closed",
+   "price_band": [
+    104,
+    110
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "listing": "2026-12-23",
+   "gmp": 2,
+   "gmp_date": "2026-12-19",
    "subscription_total": null,
    "registrar": ""
   },
@@ -269,7 +305,7 @@
    "close": "2026-12-17",
    "listing": "2026-12-22",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-19",
    "subscription_total": null,
    "registrar": ""
   },
@@ -287,7 +323,7 @@
    "close": "2026-12-17",
    "listing": "2026-12-22",
    "gmp": 25,
-   "gmp_date": null,
+   "gmp_date": "2026-12-19",
    "subscription_total": null,
    "registrar": ""
   },
@@ -305,7 +341,7 @@
    "close": "2026-12-17",
    "listing": "2026-12-22",
    "gmp": 8,
-   "gmp_date": null,
+   "gmp_date": "2026-12-19",
    "subscription_total": null,
    "registrar": ""
   },
@@ -323,12 +359,12 @@
    "close": "2026-12-17",
    "listing": "2026-12-22",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-19",
    "subscription_total": null,
    "registrar": ""
   }
  ],
- "gmp_ts": 1797610255424,
+ "gmp_ts": 1797652547624,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
@@ -564,6 +600,252 @@
     {
      "t": "gmpipowatch.in IPO page",
      "u": "https://www.gmpipowatch.in/ipo/appl-containers"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite"
+  },
+  "carlsberg-india": {
+   "name": "Carlsberg India",
+   "ts": 1797652550734,
+   "a": {
+    "about": "Carlsberg India brews and sells beer across India under prominent international brands including Tuborg, Carlsberg, and 1664 Blanc. Operating an extensive network of owned and co-manufactured breweries, the company serves state-owned corporations, private distributors, and retail outlets across multiple states and union territories.",
+    "sector": "Alcoholic Beverages / Brewing",
+    "promoters": "Carlsberg A/S and South Asian Breweries Pte. Ltd.",
+    "objects": [
+     "To be updated from RHP documents"
+    ],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": null,
+      "pat_cr": null,
+      "ebitda_margin_pct": null,
+      "ronw_pct": null,
+      "debt_cr": null
+     }
+    ],
+    "valuation": {
+     "pe_post_issue": null,
+     "peer_median_pe": null,
+     "mcap_cr": null,
+     "comment": "Valuation metrics and peer comparisons will be updated upon finalization of financial disclosures in the RHP."
+    },
+    "peers": [
+     {
+      "name": "United Breweries",
+      "pe": null,
+      "ronw": null
+     },
+     {
+      "name": "Anheuser-Busch InBev India",
+      "pe": null,
+      "ronw": null
+     },
+     {
+      "name": "Inbrew Beverages",
+      "pe": null,
+      "ronw": null
+     }
+    ],
+    "strengths": [
+     "Strong market position with an estimated 19% to 20% all-India market share in the mainstream beer tier and high regional market share across key states.",
+     "Extensive distribution footprint spanning approximately 80,000 retail outlets backed by 7 owned active breweries and 8 co-manufacturers.",
+     "Established brand portfolio featuring globally recognized labels such as Tuborg, Carlsberg, and 1664 Blanc with high consumer recall.",
+     "Backed by longstanding industry heritage and global expertise from promoter Carlsberg A/S."
+    ],
+    "risks": [
+     "Strict and heavily regulated government policies governing the manufacture, distribution, and pricing of alcoholic beverages in India.",
+     "High dependence on state-owned corporations and regional distribution channels for product sales.",
+     "Fluctuations in raw material costs and supply chain constraints impacting brewing margins.",
+     "Inherent execution and regulatory risks associated with running manufacturing operations across multiple states and union territories."
+    ],
+    "price_band": [
+     404,
+     425
+    ],
+    "lot": 35,
+    "issue_size_cr": null,
+    "dates": {
+     "open": "2026-12-17",
+     "close": "2026-12-21",
+     "allot": "2026-12-22",
+     "list": "2026-12-24"
+    },
+    "registrar": null,
+    "gmp": {
+     "value": 100,
+     "as_of": "2026-12-15"
+    },
+    "subscription": {
+     "total": null,
+     "qib": null,
+     "nii": null,
+     "retail": null,
+     "as_of": null
+    },
+    "anchor": null,
+    "listing_outlook": "The current grey market premium of ₹100 indicates an estimated listing gain of around 23.53% over the upper price band of ₹425. Final listing performance will ultimately depend on broader market sentiment and subscription demand leading up to the close date.",
+    "long_term_outlook": "Carlsberg India benefits from strong brand equity, a solid nationwide distribution network, and a substantial market share in the beer segment. Long-term performance will depend on the company's ability to navigate complex state regulations and expand margins amidst competitive pressures.",
+    "scores": {
+     "listing": 75,
+     "long_term": 70
+    },
+    "summary": "Carlsberg India is a leading beer manufacturer in the country, offering popular international brands through a well-established production and distribution network. The mainboard IPO is open for bidding from December 17 to December 21, 2026, with a price band of ₹404 to ₹425 per share. Early grey market indicators show moderate positive sentiment with a GMP of ₹100, though comprehensive financial metrics remain to be detailed."
+   },
+   "src": [
+    {
+     "t": "gmpipowatch.in IPO page",
+     "u": "https://www.gmpipowatch.in/ipo/carlsberg-india"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite"
+  },
+  "hotel-polo-towers": {
+   "name": "Hotel Polo Towers",
+   "ts": 1797652559147,
+   "a": {
+    "about": "Hotel Polo Towers operates in the Indian hospitality sector, developing and managing hotels and resorts. The company is launching a mainboard IPO to raise approximately ₹300 crore through a combination of a fresh issue and an offer for sale (OFS).",
+    "sector": "Hospitality & Tourism",
+    "promoters": null,
+    "objects": [
+     "Funding business growth",
+     "General corporate purposes"
+    ],
+    "financials": [],
+    "valuation": {
+     "pe_post_issue": 0,
+     "peer_median_pe": 0,
+     "mcap_cr": 0,
+     "comment": "Valuation metrics are pending final updates from the company's financial disclosures."
+    },
+    "peers": [],
+    "strengths": [
+     "Positioned in the growing Indian hospitality and tourism market",
+     "Mainboard listing on both BSE and NSE providing high liquidity",
+     "Established brand presence in hotel operations"
+    ],
+    "risks": [
+     "Hospitality sector is cyclical and sensitive to economic downturns and travel disruptions",
+     "Grey market premium is currently nil, indicating muted short-term sentiment",
+     "Detailed financial and valuation metrics are yet to be fully updated in public filings"
+    ],
+    "price_band": [
+     255,
+     268
+    ],
+    "lot": 55,
+    "issue_size_cr": 300,
+    "dates": {
+     "open": "2026-12-17",
+     "close": "2026-12-21",
+     "allot": "2026-12-22",
+     "list": "2026-12-24"
+    },
+    "registrar": "MUFG Intime India Pvt. Ltd.",
+    "gmp": {
+     "value": 0,
+     "as_of": "2026-12-19"
+    },
+    "subscription": {
+     "total": null,
+     "qib": null,
+     "nii": null,
+     "retail": null,
+     "as_of": "2026-12-19"
+    },
+    "anchor": null,
+    "listing_outlook": "The current grey market premium of ₹0 suggests a subdued debut with minimal immediate listing gains expected. Final listing performance will depend on broader market sentiment and subscription momentum closer to the close date.",
+    "long_term_outlook": "The company operates in a sector with structural tailwinds from domestic tourism growth, though investors should closely examine detailed financial performance and debt levels from the RHP. Long-term value creation will depend on efficient property management and sustainable revenue expansion.",
+    "scores": {
+     "listing": 45,
+     "long_term": 50
+    },
+    "summary": "Hotel Polo Towers is a mainboard hospitality issue aiming to raise around ₹300 crore via a fresh issue and OFS. The IPO is open for bidding from December 17 to December 21, 2026, with a price band of ₹255 to ₹268 per share. Current grey market indicators are flat, and comprehensive financial details remain to be updated."
+   },
+   "src": [
+    {
+     "t": "gmpipowatch.in IPO page",
+     "u": "https://www.gmpipowatch.in/ipo/hotel-polo-towers"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite"
+  },
+  "ujin-pharma": {
+   "name": "Ujin Pharma",
+   "ts": 1797652567609,
+   "a": {
+    "about": "Ujin Pharma is a pharmaceutical company that operates in the healthcare and life sciences sector, focusing on the development, manufacturing, or distribution of pharmaceutical products. The company is raising capital via a mainboard initial public offering to support its business operations and corporate initiatives. Detailed operational metrics will be updated as per the official Red Herring Prospectus (RHP).",
+    "sector": "Pharmaceuticals",
+    "promoters": null,
+    "objects": [
+     "Funding working capital requirements",
+     "General corporate purposes",
+     "Enhancing brand visibility and listing benefits"
+    ],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": null,
+      "pat_cr": null,
+      "ebitda_margin_pct": null,
+      "ronw_pct": null,
+      "debt_cr": null
+     }
+    ],
+    "valuation": {
+     "pe_post_issue": null,
+     "peer_median_pe": null,
+     "mcap_cr": null,
+     "comment": "Valuation metrics based on FY26 earnings will become clearer upon full disclosure of financial statements in the final RHP."
+    },
+    "peers": [],
+    "strengths": [
+     "Operates in the resilient and growing pharmaceutical sector",
+     "Mainboard listing providing better liquidity and wider investor participation",
+     "Structured bidding process with clear retail and institutional allocation quotas"
+    ],
+    "risks": [
+     "Grey market premium and subscription data are currently awaited, indicating lack of early sentiment cues",
+     "Regulatory risks inherent to the pharmaceutical manufacturing and compliance sector",
+     "Dependence on key product lines and raw material pricing fluctuations"
+    ],
+    "price_band": [
+     145,
+     153
+    ],
+    "lot": 90,
+    "issue_size_cr": null,
+    "dates": {
+     "open": "2026-12-17",
+     "close": "2026-12-21",
+     "allot": "2022-12-22",
+     "list": "2026-12-24"
+    },
+    "registrar": null,
+    "gmp": {
+     "value": null,
+     "as_of": "2026-12-19"
+    },
+    "subscription": {
+     "total": null,
+     "qib": null,
+     "nii": null,
+     "retail": null,
+     "as_of": "2026-12-19"
+    },
+    "anchor": null,
+    "listing_outlook": "Listing sentiment is currently neutral to awaited as grey market premium data and subscription figures are yet to develop. Investors are closely monitoring broader market trends ahead of the 24 Dec 2026 listing date.",
+    "long_term_outlook": "The company operates in a structurally growing healthcare industry, though long-term value creation depends heavily on margin expansion and financial performance disclosures. Prudent investors should review the final RHP financials thoroughly once available.",
+    "scores": {
+     "listing": 50,
+     "long_term": 50
+    },
+    "summary": "Ujin Pharma is a mainboard pharmaceutical IPO currently open for public subscription between December 17 and December 21, 2026, with a price band of ₹145 to ₹153 per share. The issue offers a retail lot size of 90 shares requiring a minimum investment of ₹13,770, with shares scheduled to list on NSE and BSE on December 24, 2026. Detailed financial numbers and objects of the issue are currently pending update from the official RHP filings. Market participants are advised to observe subscription momentum and review fundamental disclosures before making investment decisions."
+   },
+   "src": [
+    {
+     "t": "gmpipowatch.in IPO page",
+     "u": "https://www.gmpipowatch.in/ipo/ujin-pharma"
     }
    ],
    "model": "gemini-3.5-flash-lite"
