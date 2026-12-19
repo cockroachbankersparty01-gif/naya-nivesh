@@ -1,6 +1,6 @@
 {
  "v": 1,
- "ts": 1797680802608,
+ "ts": 1797688293072,
  "date": "2026-12-19",
  "gmp": [
   {
@@ -364,7 +364,7 @@
    "registrar": ""
   }
  ],
- "gmp_ts": 1797680810140,
+ "gmp_ts": 1797688301343,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
@@ -1747,6 +1747,160 @@
     {
      "t": "gmpipowatch.in IPO page",
      "u": "https://www.gmpipowatch.in/ipo/dasra-healthcare"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite"
+  },
+  "meta-tech-ventures": {
+   "name": "Meta Tech Ventures",
+   "ts": 1797688304137,
+   "a": {
+    "about": "Meta Tech Ventures is an SME-segment company operating in the technology and ventures sector, offering products or services through public capital markets. Detailed operational descriptions from the RHP are currently pending update. Further specifics on exact business verticals will become available upon full prospectus disclosure.",
+    "sector": "Technology / SME",
+    "promoters": null,
+    "objects": [
+     "To be updated soon as per RHP details"
+    ],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": 0,
+      "pat_cr": 0,
+      "ebitda_margin_pct": 0,
+      "ronw_pct": 0,
+      "debt_cr": 0
+     }
+    ],
+    "valuation": {
+     "pe_post_issue": 0,
+     "peer_median_pe": 0,
+     "mcap_cr": 0,
+     "comment": "Valuation metrics and peer comparisons will be updated once comprehensive financial data is released."
+    },
+    "peers": [],
+    "strengths": [
+     "SME issue offering early-stage growth exposure in the technology sector",
+     "Positive grey market sentiment ahead of listing",
+     "Structured timeline with scheduled allotment and exchange listing on BSE and NSE"
+    ],
+    "risks": [
+     "Incomplete financial disclosures and object of issue details in initial filings",
+     "SME segment stocks typically exhibit higher liquidity risks and higher minimum investment thresholds (₹2,46,400 per retail application)",
+     "Grey market premium (GMP) is speculative and not a guarantee of listing performance"
+    ],
+    "price_band": [
+     77,
+     77
+    ],
+    "lot": 1600,
+    "issue_size_cr": null,
+    "dates": {
+     "open": "2026-12-15",
+     "close": "2026-12-17",
+     "allot": "2026-12-18",
+     "list": "2026-12-22"
+    },
+    "registrar": null,
+    "gmp": {
+     "value": 8,
+     "as_of": "2026-12-16"
+    },
+    "subscription": {
+     "total": null,
+     "qib": null,
+     "nii": null,
+     "retail": null,
+     "as_of": "2026-12-16"
+    },
+    "anchor": null,
+    "listing_outlook": "The IPO is poised for a moderate debut, supported by a positive grey market premium of ₹8 (+10.39%). Actual listing performance will ultimately depend on final subscription figures and broader market conditions on the listing date.",
+    "long_term_outlook": "Long-term prospects depend on the company's financial execution, deployment of issue proceeds, and scaling capabilities within the technology sector. Investors should review the finalized RHP financials and peer valuations before forming a long-term view.",
+    "scores": {
+     "listing": 55,
+     "long_term": 45
+    },
+    "summary": "Meta Tech Ventures is an SME IPO with a fixed price band of ₹77 per share, requiring a minimum retail investment of ₹2,46,400 for 1,600 shares. Bidding concluded on December 17, 2026, with the listing scheduled for December 22, 2026 on BSE and NSE. Current grey market sentiment indicates a moderate positive listing gain of around 10.39%, though comprehensive financial and operational disclosures remain pending."
+   },
+   "src": [
+    {
+     "t": "gmpipowatch.in IPO page",
+     "u": "https://www.gmpipowatch.in/ipo/meta-tech-ventures"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite"
+  },
+  "paptech-corp": {
+   "name": "Paptech Corp",
+   "ts": 1797688312694,
+   "a": {
+    "about": "Paptech Corp is a SME-segment enterprise operating in India, with its initial public offering scheduled for listing on NSE and BSE. The company offers shares within a fixed price band, targeting capital raising through an SME public issue. Specific operational details and product portfolios remain subject to formal RHP disclosures.",
+    "sector": null,
+    "promoters": null,
+    "objects": [
+     "To be updated soon as per official RHP disclosures."
+    ],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": null,
+      "pat_cr": null,
+      "ebitda_margin_pct": null,
+      "ronw_pct": null,
+      "debt_cr": null
+     }
+    ],
+    "valuation": {
+     "pe_post_issue": null,
+     "peer_median_pe": null,
+     "mcap_cr": null,
+     "comment": "Valuation metrics will be ascertainable upon full financial disclosures in the final prospectus."
+    },
+    "peers": [],
+    "strengths": [
+     "Structured SME IPO process with scheduled timeline for allotment and listing.",
+     "Participation window provided via established market intermediaries and stock exchanges.",
+     "Clear milestone dates set for public bidding, basis of allotment, and exchange debut."
+    ],
+    "risks": [
+     "SME segment investments carry inherent liquidity risks compared to mainboard equities.  Grey market premium (GMP) trends are speculative and unverified.  Detailed financial performance metrics and peer comparisons are currently awaiting official updates."
+    ],
+    "price_band": [
+     95,
+     100
+    ],
+    "lot": 1200,
+    "issue_size_cr": null,
+    "dates": {
+     "open": "2026-12-15",
+     "close": "2026-12-17",
+     "allot": "2026-12-18",
+     "list": "2026-12-22"
+    },
+    "registrar": null,
+    "gmp": {
+     "value": null,
+     "as_of": "2026-12-19"
+    },
+    "subscription": {
+     "total": null,
+     "qib": null,
+     "nii": null,
+     "retail": null,
+     "as_of": "2026-12-19"
+    },
+    "anchor": null,
+    "listing_outlook": "Listing sentiment remains unquantified due to unavailable grey market quotes over the weekend. Investors await official subscription figures and market opening updates prior to the listing date.",
+    "long_term_outlook": "Evaluating the long-term business quality requires comprehensive review of audited financials, promoter background, and specific utilization of issue proceeds. Prospective stakeholders should consult official RHP documents once fully updated.",
+    "scores": {
+     "listing": 40,
+     "long_term": 40
+    },
+    "summary": "Paptech Corp completed its SME IPO bidding window between December 15 and December 17, 2026, with shares priced in the ₹95 to ₹100 band. The minimum retail investment required was ₹2,40,000 for a lot size of 1,200 shares. Allotment is slated for December 18, 2026, leading up to the stock exchange listing on December 22, 2026. Detailed financial statements and object clauses are pending further disclosures."
+   },
+   "src": [
+    {
+     "t": "gmpipowatch.in IPO page",
+     "u": "https://www.gmpipowatch.in/ipo/paptech-corp"
     }
    ],
    "model": "gemini-3.5-flash-lite"
