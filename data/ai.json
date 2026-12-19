@@ -1,6 +1,6 @@
 {
  "v": 1,
- "ts": 1797673837675,
+ "ts": 1797680802608,
  "date": "2026-12-19",
  "gmp": [
   {
@@ -19,7 +19,7 @@
    "gmp": 24,
    "gmp_date": "2026-12-19",
    "subscription_total": null,
-   "registrar": null
+   "registrar": ""
   },
   {
    "name": "Carlsberg India",
@@ -37,7 +37,7 @@
    "gmp": 100,
    "gmp_date": "2026-12-19",
    "subscription_total": null,
-   "registrar": null
+   "registrar": ""
   },
   {
    "name": "Hotel Polo Towers",
@@ -55,7 +55,7 @@
    "gmp": 0,
    "gmp_date": "2026-12-19",
    "subscription_total": null,
-   "registrar": null
+   "registrar": ""
   },
   {
    "name": "Ujin Pharma",
@@ -73,10 +73,10 @@
    "gmp": null,
    "gmp_date": null,
    "subscription_total": null,
-   "registrar": null
+   "registrar": ""
   },
   {
-   "name": "Anjali LabTech",
+   "name": "Anjali Labtech",
    "segment": "Mainboard",
    "status": "Open",
    "price_band": [
@@ -91,7 +91,25 @@
    "gmp": 300,
    "gmp_date": "2026-12-19",
    "subscription_total": null,
-   "registrar": null
+   "registrar": ""
+  },
+  {
+   "name": "NDR InvIT Trust",
+   "segment": "Mainboard",
+   "status": "Open",
+   "price_band": [
+    144,
+    145
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "listing": "2026-12-31",
+   "gmp": 0,
+   "gmp_date": "2026-12-19",
+   "subscription_total": null,
+   "registrar": ""
   },
   {
    "name": "Harit Industries",
@@ -109,7 +127,7 @@
    "gmp": null,
    "gmp_date": null,
    "subscription_total": null,
-   "registrar": null
+   "registrar": ""
   },
   {
    "name": "Apar Advertisers",
@@ -127,7 +145,7 @@
    "gmp": null,
    "gmp_date": null,
    "subscription_total": null,
-   "registrar": null
+   "registrar": ""
   },
   {
    "name": "Krishna Buildspace",
@@ -145,7 +163,7 @@
    "gmp": null,
    "gmp_date": null,
    "subscription_total": null,
-   "registrar": null
+   "registrar": ""
   },
   {
    "name": "Sagar Defence Engineering",
@@ -163,7 +181,7 @@
    "gmp": null,
    "gmp_date": null,
    "subscription_total": null,
-   "registrar": null
+   "registrar": ""
   },
   {
    "name": "Supreet Chemicals",
@@ -181,7 +199,7 @@
    "gmp": null,
    "gmp_date": null,
    "subscription_total": null,
-   "registrar": null
+   "registrar": ""
   },
   {
    "name": "Eco Fuel Systems (India)",
@@ -199,7 +217,7 @@
    "gmp": null,
    "gmp_date": null,
    "subscription_total": null,
-   "registrar": null
+   "registrar": ""
   },
   {
    "name": "Neptune Holidays",
@@ -217,7 +235,7 @@
    "gmp": null,
    "gmp_date": null,
    "subscription_total": null,
-   "registrar": null
+   "registrar": ""
   },
   {
    "name": "Maharaja Polyfab",
@@ -235,7 +253,7 @@
    "gmp": null,
    "gmp_date": null,
    "subscription_total": null,
-   "registrar": null
+   "registrar": ""
   },
   {
    "name": "Sillverton Industries",
@@ -253,7 +271,7 @@
    "gmp": 10,
    "gmp_date": "2026-12-19",
    "subscription_total": null,
-   "registrar": null
+   "registrar": ""
   },
   {
    "name": "Svatantra Microfin",
@@ -271,7 +289,7 @@
    "gmp": 2,
    "gmp_date": "2026-12-19",
    "subscription_total": null,
-   "registrar": null
+   "registrar": ""
   },
   {
    "name": "Alps Digital Devices",
@@ -289,7 +307,7 @@
    "gmp": null,
    "gmp_date": null,
    "subscription_total": null,
-   "registrar": null
+   "registrar": ""
   },
   {
    "name": "Dasra Healthcare",
@@ -307,7 +325,7 @@
    "gmp": 25,
    "gmp_date": "2026-12-19",
    "subscription_total": null,
-   "registrar": null
+   "registrar": ""
   },
   {
    "name": "Meta Tech Ventures",
@@ -325,7 +343,7 @@
    "gmp": 8,
    "gmp_date": "2026-12-19",
    "subscription_total": null,
-   "registrar": null
+   "registrar": ""
   },
   {
    "name": "Paptech Corp",
@@ -343,10 +361,10 @@
    "gmp": null,
    "gmp_date": null,
    "subscription_total": null,
-   "registrar": null
+   "registrar": ""
   }
  ],
- "gmp_ts": 1797673845900,
+ "gmp_ts": 1797680810140,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
@@ -1506,6 +1524,229 @@
     {
      "t": "gmpipowatch.in IPO page",
      "u": "https://www.gmpipowatch.in/ipo/neptune-holidays"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite"
+  },
+  "maharaja-polyfab": {
+   "name": "Maharaja Polyfab",
+   "ts": 1797680812249,
+   "a": {
+    "about": "Maharaja Polyfab is an upcoming SME IPO set to list on Indian stock exchanges. The company operates in the manufacturing or processing sector, with specific business details pending full RHP updates.",
+    "sector": "Textiles / Polymers / Manufacturing",
+    "promoters": null,
+    "objects": [
+     "To be updated soon as per official RHP disclosures."
+    ],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": null,
+      "pat_cr": null,
+      "ebitda_margin_pct": null,
+      "ronw_pct": null,
+      "debt_cr": null
+     }
+    ],
+    "valuation": {
+     "pe_post_issue": null,
+     "peer_median_pe": null,
+     "mcap_cr": null,
+     "comment": "Detailed valuation metrics and peer comparisons will be available upon release of financial disclosures in the RHP."
+    },
+    "peers": [],
+    "strengths": [
+     "Fixed price band offering at ₹84 provides certainty on entry cost.",
+     "Targeted SME platform listing offering growth potential typical of smaller enterprises.",
+     "Defined timeline with bidding scheduled between December 22 and December 24, 2026."
+    ],
+    "risks": [
+     "SME IPOs generally exhibit lower liquidity compared to mainboard issues.- High minimum retail investment requirement of ₹2,68,800 increases capital concentration risk.- Complete financial and operational details remain pending in the draft documents."
+    ],
+    "price_band": [
+     84,
+     84
+    ],
+    "lot": 1600,
+    "issue_size_cr": null,
+    "dates": {
+     "open": "2026-12-22",
+     "close": "2026-12-24",
+     "allot": "2026-12-28",
+     "list": "2026-12-30"
+    },
+    "registrar": null,
+    "gmp": {
+     "value": null,
+     "as_of": "2026-12-19"
+    },
+    "subscription": {
+     "total": null,
+     "qib": null,
+     "nii": null,
+     "retail": null,
+     "as_of": "2026-12-19"
+    },
+    "anchor": null,
+    "listing_outlook": "Grey market premium data is currently awaited, making immediate listing sentiment neutral or unmeasured. Investors typically monitor subscription numbers closer to the opening date for short-term cues.",
+    "long_term_outlook": "Evaluating the long-term prospects requires thorough analysis of upcoming financial statements and operational metrics. Prospective investors should review official RHP filings once fully updated.",
+    "scores": {
+     "listing": 40,
+     "long_term": 40
+    },
+    "summary": "Maharaja Polyfab is preparing for its SME IPO scheduled to open on December 22, 2026, at a fixed price of ₹84 per share. The issue requires a minimum retail application of ₹2,68,800 for 1,600 shares. Key financial and utilization details remain to be updated from the RHP. Participants should exercise caution and track official disclosures before investing."
+   },
+   "src": [
+    {
+     "t": "gmpipowatch.in IPO page",
+     "u": "https://www.gmpipowatch.in/ipo/maharaja-polyfab"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite"
+  },
+  "alps-digital-devices": {
+   "name": "Alps Digital Devices",
+   "ts": 1797680820960,
+   "a": {
+    "about": "Alps Digital Devices is an SME company operating in the digital and electronic devices sector, offering technology-enabled hardware or device solutions. The company is structured to scale its operations through its public offering on the SME platforms of Indian stock exchanges. Specific operational and product verticals are detailed in the official RHP.",
+    "sector": "Technology / Digital Devices",
+    "promoters": null,
+    "objects": [
+     "To be updated from official RHP documents"
+    ],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": null,
+      "pat_cr": null,
+      "ebitda_margin_pct": null,
+      "ronw_pct": null,
+      "debt_cr": null
+     }
+    ],
+    "valuation": {
+     "pe_post_issue": null,
+     "peer_median_pe": null,
+     "mcap_cr": null,
+     "comment": "Valuation metrics await formal disclosures in the final prospectus."
+    },
+    "peers": [],
+    "strengths": [
+     "SME platform offering growth avenues for emerging enterprises",
+     "Participation in the expanding digital and technology devices market",
+     "Structured timeline providing transparent milestones for investors"
+    ],
+    "risks": [
+     "High minimum investment threshold typical of SME IPOs (₹2,83,200)",
+     "Lack of immediate grey market premium (GMP) and subscription data at close",
+     "Inherent liquidity and volatility risks associated with SME-segment stocks"
+    ],
+    "price_band": [
+     112,
+     118
+    ],
+    "lot": 1200,
+    "issue_size_cr": null,
+    "dates": {
+     "open": "2026-12-15",
+     "close": "2026-12-17",
+     "allot": "2026-12-18",
+     "list": "2026-12-22"
+    },
+    "registrar": null,
+    "gmp": {
+     "value": null,
+     "as_of": "2026-12-19"
+    },
+    "subscription": {
+     "total": null,
+     "qib": null,
+     "nii": null,
+     "retail": null,
+     "as_of": "2026-12-19"
+    },
+    "anchor": null,
+    "listing_outlook": "Listing sentiment is currently neutral to awaited as grey market premium and subscription figures remain unavailable following the close of bidding. Investors will look toward exchange listings on December 22, 2026, for definitive price discovery.",
+    "long_term_outlook": "The company's long-term prospects depend on its ability to scale revenues, maintain profitable margins within the digital devices segment, and efficiently deploy capital. Detailed fundamentals require review of the complete financial statements in the RHP.",
+    "scores": {
+     "listing": 50,
+     "long_term": 50
+    },
+    "summary": "Alps Digital Devices concluded its SME IPO bidding window between December 15 and December 17, 2026, with a price band of ₹112 to ₹118 per share. The issue requires a minimum retail application amount of ₹2,83,200 for 1,200 shares. With allotment scheduled for December 18, 2026, and listing set for December 22, 2026, key financial and subscription data remain pending final publication. Investors should evaluate official RHP documents and monitor post-listing liquidity closely."
+   },
+   "src": [
+    {
+     "t": "gmpipowatch.in IPO page",
+     "u": "https://www.gmpipowatch.in/ipo/alps-digital-devices"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite"
+  },
+  "dasra-healthcare": {
+   "name": "Dasra Healthcare",
+   "ts": 1797680829240,
+   "a": {
+    "about": "Dasra Healthcare is an SME-segment healthcare company that recently offered its shares through an initial public offering. The company operates within the healthcare and medical services sector, though specific operational details are pending official disclosures.",
+    "sector": "Healthcare",
+    "promoters": null,
+    "objects": [
+     "To Be Updated Soon"
+    ],
+    "financials": [],
+    "valuation": {
+     "pe_post_issue": null,
+     "peer_median_pe": null,
+     "mcap_cr": null,
+     "comment": "Valuation metrics will be updated upon official availability of financial statements."
+    },
+    "peers": [],
+    "strengths": [
+     "SME platform listing on NSE and BSE providing broader capital market access",
+     "Moderate positive grey market premium indicating steady initial investor interest",
+     "Clear timeline for allotment and listing execution"
+    ],
+    "risks": [
+     "Grey market premium is speculative and may not reflect actual listing performance",
+     "SME segment stocks typically exhibit lower liquidity compared to mainboard equities",
+     "Detailed financial and operational data are currently awaited in official filings"
+    ],
+    "price_band": [
+     184,
+     194
+    ],
+    "lot": 600,
+    "issue_size_cr": null,
+    "dates": {
+     "open": "2026-12-15",
+     "close": "2026-12-17",
+     "allot": "2026-12-18",
+     "list": "2026-12-22"
+    },
+    "registrar": null,
+    "gmp": {
+     "value": 25,
+     "as_of": "2026-12-16"
+    },
+    "subscription": {
+     "total": null,
+     "qib": null,
+     "nii": null,
+     "retail": null,
+     "as_of": null
+    },
+    "anchor": null,
+    "listing_outlook": "The IPO is tracking a modest positive grey market premium of around 12.9%, suggesting a potential steady debut. Actual listing gains will depend heavily on final demand and broader market conditions on the listing day.",
+    "long_term_outlook": "Evaluating the long-term potential of Dasra Healthcare requires detailed financial and fundamental disclosures from its RHP. Investors should carefully review the company's earnings growth and competitive positioning once comprehensive data becomes available.",
+    "scores": {
+     "listing": 55,
+     "long_term": 45
+    },
+    "summary": "Dasra Healthcare closed its SME IPO bidding on December 17, 2026, within a price band of ₹184 to ₹194 per share. With a lot size of 600 shares, the issue attracted moderate grey market interest pointing towards a potential positive listing. Key financial and utilization details remain to be updated from official filings."
+   },
+   "src": [
+    {
+     "t": "gmpipowatch.in IPO page",
+     "u": "https://www.gmpipowatch.in/ipo/dasra-healthcare"
     }
    ],
    "model": "gemini-3.5-flash-lite"
