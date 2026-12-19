@@ -1,6 +1,6 @@
 {
  "v": 1,
- "ts": 1797667009434,
+ "ts": 1797673837675,
  "date": "2026-12-19",
  "gmp": [
   {
@@ -346,7 +346,7 @@
    "registrar": null
   }
  ],
- "gmp_ts": 1797667017439,
+ "gmp_ts": 1797673845900,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
@@ -1274,6 +1274,238 @@
     {
      "t": "gmpipowatch.in IPO page",
      "u": "https://www.gmpipowatch.in/ipo/sagar-defence-engineering"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite"
+  },
+  "supreet-chemicals": {
+   "name": "Supreet Chemicals",
+   "ts": 1797673848066,
+   "a": {
+    "about": "Supreet Chemicals is an upcoming Mainboard IPO operating in the chemical sector. The company offers specialized chemical products catering to various industrial applications. Specific details regarding its product portfolio and exact business operations will be available upon release of its RHP documents.",
+    "sector": "Chemicals",
+    "promoters": null,
+    "objects": [
+     "To be updated soon as per the RHP."
+    ],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": null,
+      "pat_cr": null,
+      "ebitda_margin_pct": null,
+      "ronw_pct": null,
+      "debt_cr": null
+     }
+    ],
+    "valuation": {
+     "pe_post_issue": null,
+     "peer_median_pe": null,
+     "mcap_cr": null,
+     "comment": "Valuation metrics will be updated once financial details and issue size specifics are disclosed."
+    },
+    "peers": [],
+    "strengths": [
+     "Mainboard listing providing better liquidity and wider market participation.",
+     "Structured timeline with clear bidding and listing schedules."
+    ],
+    "risks": [
+     "Detailed risk factors will be available upon review of the official RHP document.",
+     "Grey market premium (GMP) and subscription data are currently awaited."
+    ],
+    "price_band": [
+     134,
+     142
+    ],
+    "lot": 105,
+    "issue_size_cr": null,
+    "dates": {
+     "open": "2026-12-22",
+     "close": "2026-12-24",
+     "allot": "2026-12-28",
+     "list": "2026-12-30"
+    },
+    "registrar": null,
+    "gmp": {
+     "value": null,
+     "as_of": "2026-12-17"
+    },
+    "subscription": {
+     "total": null,
+     "qib": null,
+     "nii": null,
+     "retail": null,
+     "as_of": "2026-12-17"
+    },
+    "anchor": null,
+    "listing_outlook": "Listing outlook cannot be determined at this stage as grey market premium (GMP) updates are currently awaited. Investor interest will become clearer as the bidding window approaches.",
+    "long_term_outlook": "A detailed long-term assessment requires financial statements and fundamental ratios from the RHP. Investors should review official disclosures carefully before making investment decisions.",
+    "scores": {
+     "listing": 50,
+     "long_term": 50
+    },
+    "summary": "Supreet Chemicals is preparing to launch its Mainboard IPO with a price band set between ₹134 and ₹142 per share. The issue opens for bidding on December 22, 2026, and closes on December 24, 2026, with a minimum retail investment requirement of ₹14,910 for 105 shares. Key financial and valuation metrics are currently awaited pending further disclosures from the company."
+   },
+   "src": [
+    {
+     "t": "gmpipowatch.in IPO page",
+     "u": "https://www.gmpipowatch.in/ipo/supreet-chemicals"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite"
+  },
+  "eco-fuel-systems-india": {
+   "name": "Eco Fuel Systems India",
+   "ts": 1797673856752,
+   "a": {
+    "about": "Eco Fuel Systems (India) Limited is an upcoming SME IPO offering alternative fuel systems and related solutions. Specific operational details regarding its primary product lines are subject to updates from the company's official RHP documentation.",
+    "sector": "Alternative Fuels / Automotive Components",
+    "promoters": null,
+    "objects": [
+     "To be updated soon based on official RHP disclosures"
+    ],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": 0,
+      "pat_cr": 0,
+      "ebitda_margin_pct": 0,
+      "ronw_pct": 0,
+      "debt_cr": 0
+     }
+    ],
+    "valuation": {
+     "pe_post_issue": 0,
+     "peer_median_pe": 0,
+     "mcap_cr": 0,
+     "comment": "Valuation metrics are currently awaiting detailed financial disclosures from the RHP."
+    },
+    "peers": [],
+    "strengths": [
+     "Operates in the growing alternative fuel and green energy ecosystem",
+     "Listed on dedicated SME platforms (NSE and BSE) providing wider market visibility",
+     "Structured bidding timeline with clear allotment and listing milestones"
+    ],
+    "risks": [
+     "SME segment carries inherent liquidity risks and higher minimum investment thresholds (₹2,59,200)",
+     "Lack of immediate public financial data and valuation metrics prior to the opening date",
+     "Grey Market Premium (GMP) is currently unquoted or awaiting updates, reflecting uncertain initial sentiment"
+    ],
+    "price_band": [
+     102,
+     108
+    ],
+    "lot": 1200,
+    "issue_size_cr": null,
+    "dates": {
+     "open": "2026-12-21",
+     "close": "2026-12-23",
+     "allot": "2026-12-24",
+     "list": "2026-12-29"
+    },
+    "registrar": null,
+    "gmp": {
+     "value": 0,
+     "as_of": "2026-12-19"
+    },
+    "subscription": {
+     "total": 0,
+     "qib": 0,
+     "nii": 0,
+     "retail": 0,
+     "as_of": "2026-12-19"
+    },
+    "anchor": null,
+    "listing_outlook": "Listing outlook remains neutral to tentative as grey market premium data is currently unavailable and subscription figures are yet to be reported. Investors typically monitor upcoming demand momentum closer to the opening date.",
+    "long_term_outlook": "Long-term prospects depend heavily on the company's financial performance, sector tailwinds in clean fuel technologies, and disciplined capital allocation. Detailed evaluation requires review of the complete RHP once financials are fully updated.",
+    "scores": {
+     "listing": 45,
+     "long_term": 50
+    },
+    "summary": "Eco Fuel Systems (India) is preparing to launch its SME IPO from December 21 to December 23, 2026, at a price band of ₹102 to ₹108 per share. The minimum retail investment requirement is ₹2,59,200 for a lot size of 1,200 shares. Key financial, valuation, and subscription details are currently awaited as official disclosures are updated."
+   },
+   "src": [
+    {
+     "t": "gmpipowatch.in IPO page",
+     "u": "https://www.gmpipowatch.in/ipo/eco-fuel-systems-india"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite"
+  },
+  "neptune-holidays": {
+   "name": "Neptune Holidays",
+   "ts": 1797673872889,
+   "a": {
+    "about": "Neptune Holidays is an upcoming SME IPO set to open for public bidding on December 21, 2026. The company operates in the travel and holiday segment, offering tour and vacation packages to its customers.",
+    "sector": "Travel and Tourism",
+    "promoters": null,
+    "objects": [
+     "To be updated soon from the official RHP."
+    ],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": null,
+      "pat_cr": null,
+      "ebitda_margin_pct": null,
+      "ronw_pct": null,
+      "debt_cr": null
+     }
+    ],
+    "valuation": {
+     "pe_post_issue": null,
+     "peer_median_pe": null,
+     "mcap_cr": null,
+     "comment": "Valuation metrics will become clearer once financial statements and total issue size details are officially published."
+    },
+    "peers": [],
+    "strengths": [
+     "Structured as an SME IPO providing an opportunity for early-stage participation in the travel sector.",
+     "Defined timeline with bidding scheduled between December 21 and December 23, 2026.",
+     "Clear retail lot allocation framework requiring a minimum investment of ₹2,30,400 for 1,600 shares."
+    ],
+    "risks": [
+     "SME segment stocks generally exhibit higher stock price volatility and lower secondary market liquidity compared to Mainboard equities.",
+     "Financial and operational details are currently awaited in the RHP, limiting fundamental assessment.",
+     "Grey market premium (GMP) and subscription data are currently unavailable, reflecting unconfirmed informal market sentiment."
+    ],
+    "price_band": [
+     68,
+     72
+    ],
+    "lot": 1600,
+    "issue_size_cr": null,
+    "dates": {
+     "open": "2026-12-21",
+     "close": "2026-12-23",
+     "allot": "2026-12-24",
+     "list": "2026-12-29"
+    },
+    "registrar": null,
+    "gmp": {
+     "value": null,
+     "as_of": "2026-12-17"
+    },
+    "subscription": {
+     "total": null,
+     "qib": null,
+     "nii": null,
+     "retail": null,
+     "as_of": "2026-12-17"
+    },
+    "anchor": null,
+    "listing_outlook": "Listing expectations remain neutral as grey market premium and subscription demand figures are currently awaiting updates. Investors typically track live bidding trends closer to the opening date for clearer sentiment indicators.",
+    "long_term_outlook": "The long-term prospects of the company depend on its financial performance, growth in the holiday and travel segment, and execution capabilities. Comprehensive evaluation requires reviewing detailed earnings and balance sheet metrics once available.",
+    "scores": {
+     "listing": 40,
+     "long_term": 40
+    },
+    "summary": "Neptune Holidays is preparing to launch its SME IPO with a price band of ₹68 to ₹72 per share, targeting a listing date of December 29, 2026. Retail investors are required to bid for a minimum lot size of 1,600 shares, amounting to an investment of ₹2,30,400. Detailed financial statements and object clauses are currently awaited for a deeper fundamental review."
+   },
+   "src": [
+    {
+     "t": "gmpipowatch.in IPO page",
+     "u": "https://www.gmpipowatch.in/ipo/neptune-holidays"
     }
    ],
    "model": "gemini-3.5-flash-lite"
