@@ -1,6 +1,6 @@
 {
  "v": 1,
- "ts": 1797738938346,
+ "ts": 1797745795224,
  "date": "2026-12-20",
  "gmp": [
   {
@@ -238,24 +238,6 @@
    "registrar": ""
   },
   {
-   "name": "Svatantra Microfin",
-   "segment": "Mainboard",
-   "status": "Closed",
-   "price_band": [
-    104,
-    110
-   ],
-   "lot": null,
-   "issue_size_cr": null,
-   "open": "2026-12-16",
-   "close": "2026-12-18",
-   "listing": "2026-12-23",
-   "gmp": 2,
-   "gmp_date": "2026-12-20",
-   "subscription_total": null,
-   "registrar": ""
-  },
-  {
    "name": "Sillverton Industries",
    "segment": "Mainboard",
    "status": "Closed",
@@ -269,6 +251,24 @@
    "close": "2026-12-18",
    "listing": "2026-12-23",
    "gmp": 10,
+   "gmp_date": "2026-12-20",
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Svatantra Microfin",
+   "segment": "Mainboard",
+   "status": "Closed",
+   "price_band": [
+    104,
+    110
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "listing": "2026-12-23",
+   "gmp": 2,
    "gmp_date": "2026-12-20",
    "subscription_total": null,
    "registrar": ""
@@ -346,7 +346,7 @@
    "registrar": ""
   }
  ],
- "gmp_ts": 1797738946240,
+ "gmp_ts": 1797745801816,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
