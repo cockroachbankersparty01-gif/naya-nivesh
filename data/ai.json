@@ -1,10 +1,10 @@
 {
  "v": 1,
- "ts": 1797760221798,
+ "ts": 1797767200728,
  "date": "2026-12-20",
  "gmp": [
   {
-   "name": "Appl Containers",
+   "name": "APPL Containers",
    "segment": "Mainboard",
    "status": "Open",
    "price_band": [
@@ -76,7 +76,7 @@
    "registrar": ""
   },
   {
-   "name": "Anjali Labtech",
+   "name": "Anjali LabTech",
    "segment": "Mainboard",
    "status": "Open",
    "price_band": [
@@ -142,6 +142,114 @@
    "open": "2026-12-18",
    "close": "2026-12-22",
    "listing": "2026-12-28",
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Krishna Buildspace",
+   "segment": "Mainboard",
+   "status": "Upcoming",
+   "price_band": [
+    129,
+    136
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "listing": "2026-12-30",
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Sagar Defence Engineering",
+   "segment": "Mainboard",
+   "status": "Upcoming",
+   "price_band": [
+    93,
+    98
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "listing": "2026-12-30",
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Supreet Chemicals",
+   "segment": "Mainboard",
+   "status": "Upcoming",
+   "price_band": [
+    134,
+    142
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "listing": "2026-12-30",
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Eco Fuel Systems (India)",
+   "segment": "SME",
+   "status": "Upcoming",
+   "price_band": [
+    102,
+    108
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-21",
+   "close": "2026-12-23",
+   "listing": "2026-12-29",
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Neptune Holidays",
+   "segment": "SME",
+   "status": "Upcoming",
+   "price_band": [
+    68,
+    72
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-21",
+   "close": "2026-12-23",
+   "listing": "2026-12-29",
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Maharaja Polyfab",
+   "segment": "SME",
+   "status": "Upcoming",
+   "price_band": [
+    84,
+    84
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "listing": "2026-12-30",
    "gmp": null,
    "gmp_date": null,
    "subscription_total": null,
@@ -254,117 +362,9 @@
    "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
-  },
-  {
-   "name": "Eco Fuel Systems (India)",
-   "segment": "SME",
-   "status": "Upcoming",
-   "price_band": [
-    102,
-    108
-   ],
-   "lot": null,
-   "issue_size_cr": null,
-   "open": "2026-12-21",
-   "close": "2026-12-23",
-   "listing": "2026-12-29",
-   "gmp": null,
-   "gmp_date": null,
-   "subscription_total": null,
-   "registrar": ""
-  },
-  {
-   "name": "Neptune Holidays",
-   "segment": "SME",
-   "status": "Upcoming",
-   "price_band": [
-    68,
-    72
-   ],
-   "lot": null,
-   "issue_size_cr": null,
-   "open": "2026-12-21",
-   "close": "2026-12-23",
-   "listing": "2026-12-29",
-   "gmp": null,
-   "gmp_date": null,
-   "subscription_total": null,
-   "registrar": ""
-  },
-  {
-   "name": "Krishna Buildspace",
-   "segment": "Mainboard",
-   "status": "Upcoming",
-   "price_band": [
-    129,
-    136
-   ],
-   "lot": null,
-   "issue_size_cr": null,
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "listing": "2026-12-30",
-   "gmp": null,
-   "gmp_date": null,
-   "subscription_total": null,
-   "registrar": ""
-  },
-  {
-   "name": "Sagar Defence Engineering",
-   "segment": "Mainboard",
-   "status": "Upcoming",
-   "price_band": [
-    93,
-    98
-   ],
-   "lot": null,
-   "issue_size_cr": null,
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "listing": "2026-12-30",
-   "gmp": null,
-   "gmp_date": null,
-   "subscription_total": null,
-   "registrar": ""
-  },
-  {
-   "name": "Supreet Chemicals",
-   "segment": "Mainboard",
-   "status": "Upcoming",
-   "price_band": [
-    134,
-    142
-   ],
-   "lot": null,
-   "issue_size_cr": null,
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "listing": "2026-12-30",
-   "gmp": null,
-   "gmp_date": null,
-   "subscription_total": null,
-   "registrar": ""
-  },
-  {
-   "name": "Maharaja Polyfab",
-   "segment": "SME",
-   "status": "Upcoming",
-   "price_band": [
-    84,
-    84
-   ],
-   "lot": null,
-   "issue_size_cr": null,
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "listing": "2026-12-30",
-   "gmp": null,
-   "gmp_date": null,
-   "subscription_total": null,
-   "registrar": ""
   }
  ],
- "gmp_ts": 1797760234437,
+ "gmp_ts": 1797767208593,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
