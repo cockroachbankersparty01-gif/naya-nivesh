@@ -1,6 +1,6 @@
 {
  "v": 1,
- "ts": 1797745795224,
+ "ts": 1797753527789,
  "date": "2026-12-20",
  "gmp": [
   {
@@ -19,7 +19,7 @@
    "gmp": 24,
    "gmp_date": "2026-12-20",
    "subscription_total": null,
-   "registrar": ""
+   "registrar": null
   },
   {
    "name": "Carlsberg India",
@@ -37,7 +37,7 @@
    "gmp": 100,
    "gmp_date": "2026-12-20",
    "subscription_total": null,
-   "registrar": ""
+   "registrar": null
   },
   {
    "name": "Hotel Polo Towers",
@@ -55,7 +55,7 @@
    "gmp": 0,
    "gmp_date": "2026-12-20",
    "subscription_total": null,
-   "registrar": ""
+   "registrar": null
   },
   {
    "name": "Ujin Pharma",
@@ -73,7 +73,7 @@
    "gmp": null,
    "gmp_date": "2026-12-20",
    "subscription_total": null,
-   "registrar": ""
+   "registrar": null
   },
   {
    "name": "Anjali Labtech",
@@ -91,7 +91,7 @@
    "gmp": 300,
    "gmp_date": "2026-12-20",
    "subscription_total": null,
-   "registrar": ""
+   "registrar": null
   },
   {
    "name": "Harit Industries",
@@ -109,7 +109,7 @@
    "gmp": null,
    "gmp_date": "2026-12-20",
    "subscription_total": null,
-   "registrar": ""
+   "registrar": null
   },
   {
    "name": "Apar Advertisers",
@@ -127,7 +127,7 @@
    "gmp": null,
    "gmp_date": "2026-12-20",
    "subscription_total": null,
-   "registrar": ""
+   "registrar": null
   },
   {
    "name": "Krishna Buildspace",
@@ -145,7 +145,7 @@
    "gmp": null,
    "gmp_date": "2026-12-20",
    "subscription_total": null,
-   "registrar": ""
+   "registrar": null
   },
   {
    "name": "Sagar Defence Engineering",
@@ -163,7 +163,7 @@
    "gmp": null,
    "gmp_date": "2026-12-20",
    "subscription_total": null,
-   "registrar": ""
+   "registrar": null
   },
   {
    "name": "Supreet Chemicals",
@@ -181,7 +181,7 @@
    "gmp": null,
    "gmp_date": "2026-12-20",
    "subscription_total": null,
-   "registrar": ""
+   "registrar": null
   },
   {
    "name": "Eco Fuel Systems (India)",
@@ -199,7 +199,7 @@
    "gmp": null,
    "gmp_date": "2026-12-20",
    "subscription_total": null,
-   "registrar": ""
+   "registrar": null
   },
   {
    "name": "Neptune Holidays",
@@ -217,7 +217,7 @@
    "gmp": null,
    "gmp_date": "2026-12-20",
    "subscription_total": null,
-   "registrar": ""
+   "registrar": null
   },
   {
    "name": "Maharaja Polyfab",
@@ -235,7 +235,7 @@
    "gmp": null,
    "gmp_date": "2026-12-20",
    "subscription_total": null,
-   "registrar": ""
+   "registrar": null
   },
   {
    "name": "Sillverton Industries",
@@ -253,7 +253,7 @@
    "gmp": 10,
    "gmp_date": "2026-12-20",
    "subscription_total": null,
-   "registrar": ""
+   "registrar": null
   },
   {
    "name": "Svatantra Microfin",
@@ -271,7 +271,7 @@
    "gmp": 2,
    "gmp_date": "2026-12-20",
    "subscription_total": null,
-   "registrar": ""
+   "registrar": null
   },
   {
    "name": "Alps Digital Devices",
@@ -289,7 +289,7 @@
    "gmp": null,
    "gmp_date": "2026-12-20",
    "subscription_total": null,
-   "registrar": ""
+   "registrar": null
   },
   {
    "name": "Dasra Healthcare",
@@ -307,7 +307,7 @@
    "gmp": 25,
    "gmp_date": "2026-12-20",
    "subscription_total": null,
-   "registrar": ""
+   "registrar": null
   },
   {
    "name": "Meta Tech Ventures",
@@ -325,7 +325,7 @@
    "gmp": 8,
    "gmp_date": "2026-12-20",
    "subscription_total": null,
-   "registrar": ""
+   "registrar": null
   },
   {
    "name": "Paptech Corp",
@@ -343,10 +343,10 @@
    "gmp": null,
    "gmp_date": "2026-12-20",
    "subscription_total": null,
-   "registrar": ""
+   "registrar": null
   }
  ],
- "gmp_ts": 1797745801816,
+ "gmp_ts": 1797753534044,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
