@@ -1,6 +1,6 @@
 {
  "v": 1,
- "ts": 1797767200728,
+ "ts": 1797775376791,
  "date": "2026-12-20",
  "gmp": [
   {
@@ -71,7 +71,7 @@
    "close": "2026-12-21",
    "listing": "2026-12-24",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-20",
    "subscription_total": null,
    "registrar": ""
   },
@@ -94,24 +94,6 @@
    "registrar": ""
   },
   {
-   "name": "NDR InvIT Trust",
-   "segment": "Mainboard",
-   "status": "Open",
-   "price_band": [
-    144,
-    145
-   ],
-   "lot": null,
-   "issue_size_cr": null,
-   "open": "2026-12-18",
-   "close": "2026-12-22",
-   "listing": "2026-12-31",
-   "gmp": 0,
-   "gmp_date": "2026-12-20",
-   "subscription_total": null,
-   "registrar": ""
-  },
-  {
    "name": "Harit Industries",
    "segment": "SME",
    "status": "Open",
@@ -125,7 +107,7 @@
    "close": "2026-12-21",
    "listing": "2026-12-24",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-20",
    "subscription_total": null,
    "registrar": ""
   },
@@ -143,7 +125,7 @@
    "close": "2026-12-22",
    "listing": "2026-12-28",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-20",
    "subscription_total": null,
    "registrar": ""
   },
@@ -161,7 +143,7 @@
    "close": "2026-12-24",
    "listing": "2026-12-30",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-20",
    "subscription_total": null,
    "registrar": ""
   },
@@ -179,7 +161,7 @@
    "close": "2026-12-24",
    "listing": "2026-12-30",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-20",
    "subscription_total": null,
    "registrar": ""
   },
@@ -197,7 +179,7 @@
    "close": "2026-12-24",
    "listing": "2026-12-30",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-20",
    "subscription_total": null,
    "registrar": ""
   },
@@ -215,7 +197,7 @@
    "close": "2026-12-23",
    "listing": "2026-12-29",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-20",
    "subscription_total": null,
    "registrar": ""
   },
@@ -233,7 +215,7 @@
    "close": "2026-12-23",
    "listing": "2026-12-29",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-20",
    "subscription_total": null,
    "registrar": ""
   },
@@ -251,7 +233,7 @@
    "close": "2026-12-24",
    "listing": "2026-12-30",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-20",
    "subscription_total": null,
    "registrar": ""
   },
@@ -305,7 +287,7 @@
    "close": "2026-12-17",
    "listing": "2026-12-22",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-20",
    "subscription_total": null,
    "registrar": ""
   },
@@ -359,12 +341,12 @@
    "close": "2026-12-17",
    "listing": "2026-12-22",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-20",
    "subscription_total": null,
    "registrar": ""
   }
  ],
- "gmp_ts": 1797767208593,
+ "gmp_ts": 1797775387581,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
