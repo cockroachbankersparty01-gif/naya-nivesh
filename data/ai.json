@@ -1,80 +1,8 @@
 {
  "v": 1,
- "ts": 1797858301092,
- "date": "2026-12-21",
+ "ts": 1797889331659,
+ "date": "2026-12-22",
  "gmp": [
-  {
-   "name": "APPL Containers",
-   "segment": "Mainboard",
-   "status": "Open",
-   "price_band": [
-    774,
-    819
-   ],
-   "lot": 0,
-   "issue_size_cr": null,
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "listing": "2026-12-24",
-   "gmp": 24,
-   "gmp_date": "2026-12-21",
-   "subscription_total": null,
-   "registrar": ""
-  },
-  {
-   "name": "Carlsberg India",
-   "segment": "Mainboard",
-   "status": "Open",
-   "price_band": [
-    404,
-    425
-   ],
-   "lot": 0,
-   "issue_size_cr": null,
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "listing": "2026-12-24",
-   "gmp": 100,
-   "gmp_date": "2026-12-21",
-   "subscription_total": null,
-   "registrar": ""
-  },
-  {
-   "name": "Hotel Polo Towers",
-   "segment": "Mainboard",
-   "status": "Open",
-   "price_band": [
-    255,
-    268
-   ],
-   "lot": 0,
-   "issue_size_cr": null,
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "listing": "2026-12-24",
-   "gmp": 0,
-   "gmp_date": "2026-12-21",
-   "subscription_total": null,
-   "registrar": ""
-  },
-  {
-   "name": "Ujin Pharma",
-   "segment": "Mainboard",
-   "status": "Open",
-   "price_band": [
-    145,
-    153
-   ],
-   "lot": 0,
-   "issue_size_cr": null,
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "listing": "2026-12-24",
-   "gmp": null,
-   "gmp_date": "2026-12-21",
-   "subscription_total": null,
-   "registrar": ""
-  },
   {
    "name": "Anjali LabTech",
    "segment": "Mainboard",
@@ -83,13 +11,13 @@
     512,
     539
    ],
-   "lot": 0,
+   "lot": null,
    "issue_size_cr": null,
    "open": "2026-12-18",
    "close": "2026-12-22",
    "listing": "2026-12-28",
    "gmp": 300,
-   "gmp_date": "2026-12-21",
+   "gmp_date": "2026-12-22",
    "subscription_total": null,
    "registrar": ""
   },
@@ -101,31 +29,13 @@
     144,
     145
    ],
-   "lot": 0,
+   "lot": null,
    "issue_size_cr": null,
    "open": "2026-12-18",
    "close": "2026-12-22",
    "listing": "2026-12-31",
    "gmp": 0,
-   "gmp_date": "2026-12-21",
-   "subscription_total": null,
-   "registrar": ""
-  },
-  {
-   "name": "Harit Industries",
-   "segment": "SME",
-   "status": "Open",
-   "price_band": [
-    114,
-    120
-   ],
-   "lot": 0,
-   "issue_size_cr": null,
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "listing": "2026-12-24",
-   "gmp": null,
-   "gmp_date": "2026-12-21",
+   "gmp_date": "2026-12-22",
    "subscription_total": null,
    "registrar": ""
   },
@@ -137,13 +47,13 @@
     71,
     75
    ],
-   "lot": 0,
+   "lot": null,
    "issue_size_cr": null,
    "open": "2026-12-18",
    "close": "2026-12-22",
    "listing": "2026-12-28",
    "gmp": null,
-   "gmp_date": "2026-12-21",
+   "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   },
@@ -155,13 +65,13 @@
     102,
     108
    ],
-   "lot": 0,
+   "lot": null,
    "issue_size_cr": null,
    "open": "2026-12-21",
    "close": "2026-12-23",
    "listing": "2026-12-29",
    "gmp": null,
-   "gmp_date": "2026-12-21",
+   "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   },
@@ -173,13 +83,13 @@
     68,
     72
    ],
-   "lot": 0,
+   "lot": null,
    "issue_size_cr": null,
    "open": "2026-12-21",
    "close": "2026-12-23",
    "listing": "2026-12-29",
    "gmp": null,
-   "gmp_date": "2026-12-21",
+   "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   },
@@ -191,13 +101,13 @@
     129,
     136
    ],
-   "lot": 0,
+   "lot": null,
    "issue_size_cr": null,
    "open": "2026-12-22",
    "close": "2026-12-24",
    "listing": "2026-12-30",
    "gmp": null,
-   "gmp_date": "2026-12-21",
+   "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   },
@@ -209,13 +119,13 @@
     93,
     98
    ],
-   "lot": 0,
+   "lot": null,
    "issue_size_cr": null,
    "open": "2026-12-22",
    "close": "2026-12-24",
    "listing": "2026-12-30",
    "gmp": null,
-   "gmp_date": "2026-12-21",
+   "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   },
@@ -227,13 +137,13 @@
     134,
     142
    ],
-   "lot": 0,
+   "lot": null,
    "issue_size_cr": null,
    "open": "2026-12-22",
    "close": "2026-12-24",
    "listing": "2026-12-30",
    "gmp": null,
-   "gmp_date": "2026-12-21",
+   "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   },
@@ -245,13 +155,13 @@
     84,
     84
    ],
-   "lot": 0,
+   "lot": null,
    "issue_size_cr": null,
    "open": "2026-12-22",
    "close": "2026-12-24",
    "listing": "2026-12-30",
    "gmp": null,
-   "gmp_date": "2026-12-21",
+   "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   },
@@ -263,13 +173,13 @@
     68,
     72
    ],
-   "lot": 0,
+   "lot": null,
    "issue_size_cr": null,
    "open": "2026-12-16",
    "close": "2026-12-18",
    "listing": "2026-12-23",
    "gmp": 10,
-   "gmp_date": "2026-12-21",
+   "gmp_date": "2026-12-22",
    "subscription_total": null,
    "registrar": ""
   },
@@ -281,13 +191,13 @@
     104,
     110
    ],
-   "lot": 0,
+   "lot": null,
    "issue_size_cr": null,
    "open": "2026-12-16",
    "close": "2026-12-18",
    "listing": "2026-12-23",
    "gmp": 2,
-   "gmp_date": "2026-12-21",
+   "gmp_date": "2026-12-22",
    "subscription_total": null,
    "registrar": ""
   },
@@ -299,13 +209,13 @@
     112,
     118
    ],
-   "lot": 0,
+   "lot": null,
    "issue_size_cr": null,
    "open": "2026-12-15",
    "close": "2026-12-17",
    "listing": "2026-12-22",
    "gmp": null,
-   "gmp_date": "2026-12-21",
+   "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   },
@@ -317,13 +227,13 @@
     184,
     194
    ],
-   "lot": 0,
+   "lot": null,
    "issue_size_cr": null,
    "open": "2026-12-15",
    "close": "2026-12-17",
    "listing": "2026-12-22",
    "gmp": 25,
-   "gmp_date": "2026-12-21",
+   "gmp_date": "2026-12-22",
    "subscription_total": null,
    "registrar": ""
   },
@@ -335,13 +245,13 @@
     77,
     77
    ],
-   "lot": 0,
+   "lot": null,
    "issue_size_cr": null,
    "open": "2026-12-15",
    "close": "2026-12-17",
    "listing": "2026-12-22",
    "gmp": 8,
-   "gmp_date": "2026-12-21",
+   "gmp_date": "2026-12-22",
    "subscription_total": null,
    "registrar": ""
   },
@@ -353,18 +263,18 @@
     95,
     100
    ],
-   "lot": 0,
+   "lot": null,
    "issue_size_cr": null,
    "open": "2026-12-15",
    "close": "2026-12-17",
    "listing": "2026-12-22",
    "gmp": null,
-   "gmp_date": "2026-12-21",
+   "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   }
  ],
- "gmp_ts": 1797858314878,
+ "gmp_ts": 1797889344204,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
@@ -374,15 +284,13 @@
  "ai": {
   "sillverton-industries": {
    "name": "Sillverton Industries",
-   "ts": 1797610270030,
+   "ts": 1797889347558,
    "a": {
-    "about": "Sillverton Industries is a pulp and paper manufacturing company undertaking a Mainboard public issue to raise approximately ₹425 crore through a combination of a fresh issue and an Offer for Sale (OFS). The company's shares are slated for listing on both the BSE and NSE platforms.",
+    "about": "Sillverton Industries is a company engaged in the pulp and paper manufacturing sector. It is raising capital through a combination of a fresh issue and an offer for sale to support its corporate objectives.",
     "sector": "Pulp & Paper",
     "promoters": null,
     "objects": [
-     "Funding working capital requirements",
-     "General corporate purposes",
-     "Achieving benefits of share listing on stock exchanges"
+     "General corporate purposes and capital expenditure"
     ],
     "financials": [
      {
@@ -398,18 +306,24 @@
      "pe_post_issue": null,
      "peer_median_pe": null,
      "mcap_cr": null,
-     "comment": "Detailed valuation metrics and peer comparisons are currently awaited as per official disclosures."
+     "comment": "Valuation details remain unavailable as the company has not disclosed comprehensive financial data in the provided summary."
     },
-    "peers": [],
+    "peers": [
+     {
+      "name": "N/A",
+      "pe": 0,
+      "ronw": 0
+     }
+    ],
     "strengths": [
-     "Mainboard listing on major exchanges (BSE and NSE) ensuring higher liquidity and wider institutional reach",
-     "Moderate grey market premium (GMP) indicating positive near-term sentiment among market participants",
-     "Established presence in the essential pulp and paper manufacturing sector"
+     "Operates in a capital-intensive manufacturing sector",
+     "Mainboard listing providing higher visibility and liquidity",
+     "Positive grey market sentiment at the time of issue"
     ],
     "risks": [
-     "Cyclical nature of the pulp and paper industry with vulnerability to raw material price volatility",
-     "Unregulated grey market premium (GMP) is speculative and does not guarantee listing gains",
-     "Intense competition from domestic and unorganized players in the paper segment"
+     "Grey market premium is speculative and may not reflect final listing performance",
+     "Lack of available detailed financial disclosures",
+     "Exposure to volatility in raw material and pulp prices"
     ],
     "price_band": [
      68,
@@ -433,16 +347,16 @@
      "qib": null,
      "nii": null,
      "retail": null,
-     "as_of": "2026-12-18"
+     "as_of": "2026-12-16"
     },
     "anchor": null,
-    "listing_outlook": "The grey market premium suggests a moderate positive listing anticipation of around 13.9% over the upper price band. Actual listing performance will depend on overall market demand and subscription figures upon closure.",
-    "long_term_outlook": "The company operates in a traditional industrial sector influenced by macroeconomic cycles and input costs. Investors should review the finalized Red Herring Prospectus (RHP) financials before making long-term allocation decisions.",
+    "listing_outlook": "The IPO shows a modest grey market premium of approximately 13.9%, suggesting a positive but cautious expectation for the listing. Final performance will depend on prevailing market sentiment and trading volume on the listing day.",
+    "long_term_outlook": "The company's long-term prospects depend on its ability to scale production and manage the cyclical nature of the pulp and paper industry. Investors would require more detailed fundamental data to assess the company's valuation and growth sustainability.",
     "scores": {
-     "listing": 60,
-     "long_term": 50
+     "listing": 55,
+     "long_term": 40
     },
-    "summary": "Sillverton Industries is launching a Mainboard IPO to raise approximately ₹425 crore through a fresh issue and OFS, with bidding open from December 16 to December 18, 2026. Priced between ₹68 and ₹72 per share, the issue has attracted a moderate grey market premium of ₹10, pointing to stable preliminary sentiment. The stock is scheduled to list on BSE and NSE on December 23, 2026, though comprehensive financial data remains to be updated."
+    "summary": "Sillverton Industries is a Mainboard paper manufacturing company that has concluded its public issue. The IPO, priced between ₹68 and ₹72 per share, saw moderate interest in the grey market with an estimated listing gain of around 13.89%. The company aims to raise ₹425 crore, with allotment scheduled for December 21, 2026. Interested investors should review the full RHP for specific details on financials and risk factors before drawing final conclusions."
    },
    "src": [
     {
@@ -450,37 +364,45 @@
      "u": "https://www.gmpipowatch.in/ipo/sillverton-industries"
     }
    ],
-   "model": "gemini-3.5-flash-lite"
+   "model": "gemini-3.1-flash-lite"
   },
   "svatantra-microfin": {
    "name": "Svatantra Microfin",
-   "ts": 1797610281813,
+   "ts": 1797889357457,
    "a": {
-    "about": "Svatantra Microfin is a prominent Indian microfinance institution providing financial services and micro-loans to women entrepreneurs in rural and semi-urban areas. It operates as a non-banking financial company-microfinance institution (NBFC-MFI) focused on financial inclusion and economic empowerment. The company is launching its mainboard initial public offering to raise capital for augmenting its business operations.",
-    "sector": "Financial Services / Microfinance",
+    "about": "Svatantra Microfin is a microfinance institution providing financial services and micro-credit solutions to women in rural and semi-urban areas across India. The company operates as a Mainboard issuer, aiming to foster financial inclusion and entrepreneurship among underserved segments.",
+    "sector": "Microfinance / Financial Services",
     "promoters": null,
     "objects": [
-     "Augmenting capital base to meet future capital requirements",
-     "General corporate purposes"
+     "To be updated from official RHP documents."
     ],
-    "financials": [],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": 0,
+      "pat_cr": 0,
+      "ebitda_margin_pct": 0,
+      "ronw_pct": 0,
+      "debt_cr": 0
+     }
+    ],
     "valuation": {
-     "pe_post_issue": 0.0,
-     "peer_median_pe": 0.0,
-     "mcap_cr": 0.0,
-     "comment": "Detailed financial and valuation metrics are currently awaited in the official RHP disclosures."
+     "pe_post_issue": 0,
+     "peer_median_pe": 0,
+     "mcap_cr": 0,
+     "comment": "Valuation metrics and detailed financial figures are currently awaited from the final RHP disclosures."
     },
     "peers": [],
     "strengths": [
-     "Established presence in the microfinance sector with a focus on grassroots financial inclusion",
-     "Experienced promoter and management team with extensive domain knowledge",
-     "Strong distribution network across rural and semi-urban geographies",
-     "Mainboard listing providing enhanced visibility and access to diverse capital sources"
+     "Established presence in the microfinance and rural credit sector",
+     "Focus on financial inclusion and empowering women entrepreneurs through joint liability groups",
+     "Mainboard listing on BSE and NSE providing enhanced liquidity and visibility",
+     "Experienced management team with deep understanding of micro-credit operations"
     ],
     "risks": [
-     "Vulnerability to economic downturns, regulatory changes, and interest rate fluctuations affecting microfinance borrowers",
-     "Credit risk associated with unsecured lending to low-income borrowers",
-     "Geographic concentration risks in certain operating regions",
+     "Inherent credit risk and vulnerability of microfinance borrowers to economic downturns or income shocks",
+     "Regulatory changes and interest rate caps governing the microfinance industry in India",
+     "Geographic concentration risks in certain rural or semi-urban operational belts",
      "Potential asset quality pressures and non-performing asset (NPA) fluctuations"
     ],
     "price_band": [
@@ -505,16 +427,16 @@
      "qib": null,
      "nii": null,
      "retail": null,
-     "as_of": "2026-12-18"
+     "as_of": "2026-12-16"
     },
     "anchor": null,
-    "listing_outlook": "The stock is currently indicating a mild grey market premium pointing towards a flat to modest positive listing. Final listing performance will depend heavily on broader market conditions and subscription demand closer to the listing date.",
-    "long_term_outlook": "Svatantra Microfin operates in a critical segment driving financial inclusion in India, with its growth closely tied to rural credit demand and portfolio quality management. Investors should review detailed RHP financials and credit metrics before making long-term decisions.",
+    "listing_outlook": "The grey market premium suggests a mild listing gain of around 1.82% over the upper price band. Actual listing performance will depend on broader market conditions and post-closing demand dynamics upon debut.",
+    "long_term_outlook": "Svatantra Microfin addresses the growing demand for micro-credit in India's underbanked regions, though long-term performance will heavily depend on effective risk management and navigation of regulatory landscapes. Investors should review detailed financial statements and asset quality metrics once fully available.",
     "scores": {
-     "listing": 52,
-     "long_term": 55
+     "listing": 45,
+     "long_term": 50
     },
-    "summary": "Svatantra Microfin is a mainboard microfinance institution offering financial services to unserved and underserved segments. The IPO is open from December 16 to December 18, 2026, with a price band of ₹104 to ₹110 per share. Current grey market sentiment indicates a mild listing premium, though investors should evaluate underlying asset quality and sector regulations."
+    "summary": "Svatantra Microfin is a Mainboard microfinance institution offering credit solutions to underserved communities. With a price band of ₹104 to ₹110 per share and a lot size of 136 shares, the issue closed its bidding window on December 18, 2026. Grey market sentiment points to a modest listing, while thorough evaluation of fundamental financials and risk factors remains essential."
    },
    "src": [
     {
