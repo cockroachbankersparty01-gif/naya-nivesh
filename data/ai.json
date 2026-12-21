@@ -1,6 +1,6 @@
 {
  "v": 1,
- "ts": 1797826198643,
+ "ts": 1797858301092,
  "date": "2026-12-21",
  "gmp": [
   {
@@ -11,7 +11,7 @@
     774,
     819
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-17",
    "close": "2026-12-21",
@@ -29,7 +29,7 @@
     404,
     425
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-17",
    "close": "2026-12-21",
@@ -47,7 +47,7 @@
     255,
     268
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-17",
    "close": "2026-12-21",
@@ -65,13 +65,13 @@
     145,
     153
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-17",
    "close": "2026-12-21",
    "listing": "2026-12-24",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-21",
    "subscription_total": null,
    "registrar": ""
   },
@@ -83,12 +83,30 @@
     512,
     539
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-18",
    "close": "2026-12-22",
    "listing": "2026-12-28",
    "gmp": 300,
+   "gmp_date": "2026-12-21",
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "NDR InvIT Trust",
+   "segment": "Mainboard",
+   "status": "Open",
+   "price_band": [
+    144,
+    145
+   ],
+   "lot": 0,
+   "issue_size_cr": null,
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "listing": "2026-12-31",
+   "gmp": 0,
    "gmp_date": "2026-12-21",
    "subscription_total": null,
    "registrar": ""
@@ -101,13 +119,13 @@
     114,
     120
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-17",
    "close": "2026-12-21",
    "listing": "2026-12-24",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-21",
    "subscription_total": null,
    "registrar": ""
   },
@@ -119,13 +137,13 @@
     71,
     75
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-18",
    "close": "2026-12-22",
    "listing": "2026-12-28",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-21",
    "subscription_total": null,
    "registrar": ""
   },
@@ -137,13 +155,13 @@
     102,
     108
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-21",
    "close": "2026-12-23",
    "listing": "2026-12-29",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-21",
    "subscription_total": null,
    "registrar": ""
   },
@@ -155,13 +173,13 @@
     68,
     72
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-21",
    "close": "2026-12-23",
    "listing": "2026-12-29",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-21",
    "subscription_total": null,
    "registrar": ""
   },
@@ -173,13 +191,13 @@
     129,
     136
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-22",
    "close": "2026-12-24",
    "listing": "2026-12-30",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-21",
    "subscription_total": null,
    "registrar": ""
   },
@@ -191,13 +209,13 @@
     93,
     98
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-22",
    "close": "2026-12-24",
    "listing": "2026-12-30",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-21",
    "subscription_total": null,
    "registrar": ""
   },
@@ -209,13 +227,13 @@
     134,
     142
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-22",
    "close": "2026-12-24",
    "listing": "2026-12-30",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-21",
    "subscription_total": null,
    "registrar": ""
   },
@@ -227,13 +245,13 @@
     84,
     84
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-22",
    "close": "2026-12-24",
    "listing": "2026-12-30",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-21",
    "subscription_total": null,
    "registrar": ""
   },
@@ -245,7 +263,7 @@
     68,
     72
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-16",
    "close": "2026-12-18",
@@ -263,7 +281,7 @@
     104,
     110
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-16",
    "close": "2026-12-18",
@@ -281,13 +299,13 @@
     112,
     118
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-15",
    "close": "2026-12-17",
    "listing": "2026-12-22",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-21",
    "subscription_total": null,
    "registrar": ""
   },
@@ -299,7 +317,7 @@
     184,
     194
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-15",
    "close": "2026-12-17",
@@ -317,7 +335,7 @@
     77,
     77
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-15",
    "close": "2026-12-17",
@@ -335,18 +353,18 @@
     95,
     100
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-15",
    "close": "2026-12-17",
    "listing": "2026-12-22",
    "gmp": null,
-   "gmp_date": null,
+   "gmp_date": "2026-12-21",
    "subscription_total": null,
    "registrar": ""
   }
  ],
- "gmp_ts": 1797826204545,
+ "gmp_ts": 1797858314878,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
