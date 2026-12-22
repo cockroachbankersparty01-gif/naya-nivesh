@@ -1,10 +1,10 @@
 {
  "v": 1,
- "ts": 1797934964565,
+ "ts": 1797962375461,
  "date": "2026-12-22",
  "gmp": [
   {
-   "name": "Anjali LabTech",
+   "name": "Anjali Labtech",
    "segment": "Mainboard",
    "status": "Open",
    "price_band": [
@@ -328,7 +328,7 @@
    "registrar": ""
   }
  ],
- "gmp_ts": 1797934972356,
+ "gmp_ts": 1797962384375,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
@@ -586,58 +586,58 @@
   },
   "carlsberg-india": {
    "name": "Carlsberg India",
-   "ts": 1797652550734,
+   "ts": 1797962395286,
    "a": {
-    "about": "Carlsberg India brews and sells beer across India under prominent international brands including Tuborg, Carlsberg, and 1664 Blanc. Operating an extensive network of owned and co-manufactured breweries, the company serves state-owned corporations, private distributors, and retail outlets across multiple states and union territories.",
+    "about": "Carlsberg India manufactures and distributes mild and strong beers across 21 Indian states and union territories under established international brands such as Tuborg, Carlsberg, and 1664 Blanc. The company operates a network of owned breweries and co-manufacturers, commanding a significant market share in the mainstream beer segment. Its operations are backed by a strong distribution network spanning tens of thousands of retail outlets and deep industry expertise from its global parentage.",
     "sector": "Alcoholic Beverages / Brewing",
     "promoters": "Carlsberg A/S and South Asian Breweries Pte. Ltd.",
     "objects": [
-     "To be updated from RHP documents"
+     "To be updated soon as per RHP details."
     ],
     "financials": [
      {
       "fy": "FY25",
-      "revenue_cr": null,
-      "pat_cr": null,
-      "ebitda_margin_pct": null,
-      "ronw_pct": null,
-      "debt_cr": null
+      "revenue_cr": 0,
+      "pat_cr": 0,
+      "ebitda_margin_pct": 0,
+      "ronw_pct": 0,
+      "debt_cr": 0
      }
     ],
     "valuation": {
-     "pe_post_issue": null,
-     "peer_median_pe": null,
-     "mcap_cr": null,
-     "comment": "Valuation metrics and peer comparisons will be updated upon finalization of financial disclosures in the RHP."
+     "pe_post_issue": 0,
+     "peer_median_pe": 0,
+     "mcap_cr": 0,
+     "comment": "Valuation metrics and peer comparisons will be updated upon full disclosure of financial statements in the final prospectus."
     },
     "peers": [
      {
       "name": "United Breweries",
-      "pe": null,
-      "ronw": null
+      "pe": 0,
+      "ronw": 0
      },
      {
       "name": "Anheuser-Busch InBev India",
-      "pe": null,
-      "ronw": null
+      "pe": 0,
+      "ronw": 0
      },
      {
       "name": "Inbrew Beverages",
-      "pe": null,
-      "ronw": null
+      "pe": 0,
+      "ronw": 0
      }
     ],
     "strengths": [
-     "Strong market position with an estimated 19% to 20% all-India market share in the mainstream beer tier and high regional market share across key states.",
-     "Extensive distribution footprint spanning approximately 80,000 retail outlets backed by 7 owned active breweries and 8 co-manufacturers.",
-     "Established brand portfolio featuring globally recognized labels such as Tuborg, Carlsberg, and 1664 Blanc with high consumer recall.",
-     "Backed by longstanding industry heritage and global expertise from promoter Carlsberg A/S."
+     "Strong portfolio of recognized global brands including Tuborg, Carlsberg, and 1664 Blanc",
+     "Wide distribution footprint across 21 states and union territories with an extensive retail network",
+     "Established market presence with a strong double-digit market share in the mainstream beer category",
+     "Backed by global brewing major Carlsberg A/S with nearly two centuries of industry heritage"
     ],
     "risks": [
-     "Strict and heavily regulated government policies governing the manufacture, distribution, and pricing of alcoholic beverages in India.",
-     "High dependence on state-owned corporations and regional distribution channels for product sales.",
-     "Fluctuations in raw material costs and supply chain constraints impacting brewing margins.",
-     "Inherent execution and regulatory risks associated with running manufacturing operations across multiple states and union territories."
+     "High regulatory oversight and state-controlled distribution channels typical of the Indian alcoholic beverage sector",
+     "Exposure to fluctuating raw material prices and state-level excise duty changes",
+     "Intense competition from established domestic and multinational brewing companies",
+     "Working capital intensity and logistics complexities associated with manufacturing and supply chains"
     ],
     "price_band": [
      404,
@@ -661,16 +661,16 @@
      "qib": null,
      "nii": null,
      "retail": null,
-     "as_of": null
+     "as_of": "2026-12-21"
     },
     "anchor": null,
-    "listing_outlook": "The current grey market premium of ₹100 indicates an estimated listing gain of around 23.53% over the upper price band of ₹425. Final listing performance will ultimately depend on broader market sentiment and subscription demand leading up to the close date.",
-    "long_term_outlook": "Carlsberg India benefits from strong brand equity, a solid nationwide distribution network, and a substantial market share in the beer segment. Long-term performance will depend on the company's ability to navigate complex state regulations and expand margins amidst competitive pressures.",
+    "listing_outlook": "The grey market premium indicates moderate positive sentiment heading into the listing. Actual listing gains will depend on broader market conditions and final exchange demand on debut.",
+    "long_term_outlook": "Carlsberg India benefits from strong brand equity and an established operating footprint in a growing consumption market. Long-term performance will depend on regulatory navigation, volume growth in the beer segment, and margin expansion.",
     "scores": {
-     "listing": 75,
+     "listing": 65,
      "long_term": 70
     },
-    "summary": "Carlsberg India is a leading beer manufacturer in the country, offering popular international brands through a well-established production and distribution network. The mainboard IPO is open for bidding from December 17 to December 21, 2026, with a price band of ₹404 to ₹425 per share. Early grey market indicators show moderate positive sentiment with a GMP of ₹100, though comprehensive financial metrics remain to be detailed."
+    "summary": "Carlsberg India is a prominent beer manufacturer in the domestic market, offering well-known international brands through an extensive distribution network. The mainboard IPO operates within a tightly regulated sector characterized by robust demand and significant multinational backing. While grey market indicators point to a favorable listing sentiment, prospective participants should review detailed financial disclosures and regulatory risk factors."
    },
    "src": [
     {
@@ -682,32 +682,40 @@
   },
   "hotel-polo-towers": {
    "name": "Hotel Polo Towers",
-   "ts": 1797652559147,
+   "ts": 1797962407489,
    "a": {
-    "about": "Hotel Polo Towers operates in the Indian hospitality sector, developing and managing hotels and resorts. The company is launching a mainboard IPO to raise approximately ₹300 crore through a combination of a fresh issue and an offer for sale (OFS).",
-    "sector": "Hospitality & Tourism",
+    "about": "Hotel Polo Towers operates in the hospitality sector, offering hotel accommodations and related services, and is raising approximately ₹300 crore via a mainboard initial public offering comprising a fresh issue and an offer for sale.",
+    "sector": "Hospitality / Hotels",
     "promoters": null,
     "objects": [
-     "Funding business growth",
-     "General corporate purposes"
+     "To be updated from the official Red Herring Prospectus (RHP)."
     ],
-    "financials": [],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": 0,
+      "pat_cr": 0,
+      "ebitda_margin_pct": 0,
+      "ronw_pct": 0,
+      "debt_cr": 0
+     }
+    ],
     "valuation": {
      "pe_post_issue": 0,
      "peer_median_pe": 0,
      "mcap_cr": 0,
-     "comment": "Valuation metrics are pending final updates from the company's financial disclosures."
+     "comment": "Valuation metrics will be clearer once comprehensive financial and share capital details are officially published."
     },
     "peers": [],
     "strengths": [
-     "Positioned in the growing Indian hospitality and tourism market",
-     "Mainboard listing on both BSE and NSE providing high liquidity",
-     "Established brand presence in hotel operations"
+     "Presence in the hospitality and hotel segment with established properties",
+     "Mainboard listing on major exchanges (BSE and NSE) providing broader market liquidity",
+     "Participation options across retail, HNI, and institutional investor categories"
     ],
     "risks": [
-     "Hospitality sector is cyclical and sensitive to economic downturns and travel disruptions",
-     "Grey market premium is currently nil, indicating muted short-term sentiment",
-     "Detailed financial and valuation metrics are yet to be fully updated in public filings"
+     "Hospitality sector performance is highly cyclical and sensitive to economic downturns and travel trends",
+     "Grey market premium currently stands at ₹0, indicating subdued short-term speculative sentiment",
+     "Detailed financial statements and specific objects of the issue are pending final documentation updates"
     ],
     "price_band": [
      255,
@@ -724,23 +732,23 @@
     "registrar": "MUFG Intime India Pvt. Ltd.",
     "gmp": {
      "value": 0,
-     "as_of": "2026-12-19"
+     "as_of": "2026-12-11"
     },
     "subscription": {
-     "total": null,
-     "qib": null,
-     "nii": null,
-     "retail": null,
-     "as_of": "2026-12-19"
+     "total": 0,
+     "qib": 0,
+     "nii": 0,
+     "retail": 0,
+     "as_of": "2026-12-22"
     },
     "anchor": null,
-    "listing_outlook": "The current grey market premium of ₹0 suggests a subdued debut with minimal immediate listing gains expected. Final listing performance will depend on broader market sentiment and subscription momentum closer to the close date.",
-    "long_term_outlook": "The company operates in a sector with structural tailwinds from domestic tourism growth, though investors should closely examine detailed financial performance and debt levels from the RHP. Long-term value creation will depend on efficient property management and sustainable revenue expansion.",
+    "listing_outlook": "The initial listing outlook is muted, given a current grey market premium (GMP) of ₹0 suggesting a flat debut near the upper price band of ₹268. Actual listing performance will depend on final subscription figures and broader market conditions on the listing date.",
+    "long_term_outlook": "The long-term outlook depends on the company's ability to scale its hospitality operations, improve occupancy rates, and maintain disciplined capital allocation. Investors should review the final RHP financials and peer valuations for a comprehensive assessment.",
     "scores": {
-     "listing": 45,
+     "listing": 40,
      "long_term": 50
     },
-    "summary": "Hotel Polo Towers is a mainboard hospitality issue aiming to raise around ₹300 crore via a fresh issue and OFS. The IPO is open for bidding from December 17 to December 21, 2026, with a price band of ₹255 to ₹268 per share. Current grey market indicators are flat, and comprehensive financial details remain to be updated."
+    "summary": "Hotel Polo Towers is a mainboard hospitality IPO seeking to raise around ₹300 crore through a mix of fresh issue and offer for sale. The bidding window closed on December 21, 2026, with share allotment slated for December 22 and listing on December 24, 2026. With a price band of ₹255 to ₹268 per share and a lot size of 55 shares, the issue currently records a neutral grey market sentiment at ₹0 GMP."
    },
    "src": [
     {
@@ -752,42 +760,40 @@
   },
   "ujin-pharma": {
    "name": "Ujin Pharma",
-   "ts": 1797652567609,
+   "ts": 1797962423382,
    "a": {
-    "about": "Ujin Pharma is a pharmaceutical company that operates in the healthcare and life sciences sector, focusing on the development, manufacturing, or distribution of pharmaceutical products. The company is raising capital via a mainboard initial public offering to support its business operations and corporate initiatives. Detailed operational metrics will be updated as per the official Red Herring Prospectus (RHP).",
-    "sector": "Pharmaceuticals",
+    "about": "Ujin Pharma is a pharmaceutical company that operates within the healthcare and life sciences sector, focusing on pharmaceutical products and related formulations. The company has accessed the primary capital markets via a mainboard initial public offering to support its business operations. Public bidding for its shares took place between December 17 and December 21, 2026, ahead of its scheduled stock exchange listing.",
+    "sector": "Pharmaceuticals & Healthcare",
     "promoters": null,
     "objects": [
-     "Funding working capital requirements",
-     "General corporate purposes",
-     "Enhancing brand visibility and listing benefits"
+     "To be updated as per the company's Red Herring Prospectus (RHP)"
     ],
     "financials": [
      {
       "fy": "FY25",
-      "revenue_cr": null,
-      "pat_cr": null,
-      "ebitda_margin_pct": null,
-      "ronw_pct": null,
-      "debt_cr": null
+      "revenue_cr": 0,
+      "pat_cr": 0,
+      "ebitda_margin_pct": 0,
+      "ronw_pct": 0,
+      "debt_cr": 0
      }
     ],
     "valuation": {
-     "pe_post_issue": null,
-     "peer_median_pe": null,
-     "mcap_cr": null,
-     "comment": "Valuation metrics based on FY26 earnings will become clearer upon full disclosure of financial statements in the final RHP."
+     "pe_post_issue": 0,
+     "peer_median_pe": 0,
+     "mcap_cr": 0,
+     "comment": "Valuation metrics are currently awaiting detailed updates from the final company filings."
     },
     "peers": [],
     "strengths": [
-     "Operates in the resilient and growing pharmaceutical sector",
-     "Mainboard listing providing better liquidity and wider investor participation",
-     "Structured bidding process with clear retail and institutional allocation quotas"
+     "Mainboard listing on major stock exchanges (BSE and NSE), ensuring broader liquidity and institutional participation.",
+     "Established structured bidding timeline with transparent retail application lots starting at ₹13,770.",
+     "Operating in the defensive and structurally growing pharmaceutical sector."
     ],
     "risks": [
-     "Grey market premium and subscription data are currently awaited, indicating lack of early sentiment cues",
-     "Regulatory risks inherent to the pharmaceutical manufacturing and compliance sector",
-     "Dependence on key product lines and raw material pricing fluctuations"
+     "Grey Market Premium (GMP) data and grey market trends remain unconfirmed or awaiting updates.",
+     "Detailed financial statements, debt obligations, and specific objects of the issue were unavailable at the time of closure.",
+     "Inherent regulatory, pricing, and competitive pressures common to the pharmaceutical and healthcare industry."
     ],
     "price_band": [
      145,
@@ -798,29 +804,29 @@
     "dates": {
      "open": "2026-12-17",
      "close": "2026-12-21",
-     "allot": "2022-12-22",
+     "allot": "2026-12-22",
      "list": "2026-12-24"
     },
     "registrar": null,
     "gmp": {
-     "value": null,
-     "as_of": "2026-12-19"
+     "value": 0,
+     "as_of": "2026-12-22"
     },
     "subscription": {
-     "total": null,
-     "qib": null,
-     "nii": null,
-     "retail": null,
-     "as_of": "2026-12-19"
+     "total": 0,
+     "qib": 0,
+     "nii": 0,
+     "retail": 0,
+     "as_of": "2026-12-22"
     },
     "anchor": null,
-    "listing_outlook": "Listing sentiment is currently neutral to awaited as grey market premium data and subscription figures are yet to develop. Investors are closely monitoring broader market trends ahead of the 24 Dec 2026 listing date.",
-    "long_term_outlook": "The company operates in a structurally growing healthcare industry, though long-term value creation depends heavily on margin expansion and financial performance disclosures. Prudent investors should review the final RHP financials thoroughly once available.",
+    "listing_outlook": "Listing sentiment remains neutral to unquantifiable given that grey market premium updates are awaited and subscription figures have not yet been published. The stock is scheduled to list on BSE and NSE on December 24, 2026.",
+    "long_term_outlook": "A comprehensive long-term evaluation depends on the release of audited financials, return ratios, and debt profiles from the RHP. The underlying pharmaceutical sector enjoys structural tailwinds, though individual execution remains key.",
     "scores": {
      "listing": 50,
      "long_term": 50
     },
-    "summary": "Ujin Pharma is a mainboard pharmaceutical IPO currently open for public subscription between December 17 and December 21, 2026, with a price band of ₹145 to ₹153 per share. The issue offers a retail lot size of 90 shares requiring a minimum investment of ₹13,770, with shares scheduled to list on NSE and BSE on December 24, 2026. Detailed financial numbers and objects of the issue are currently pending update from the official RHP filings. Market participants are advised to observe subscription momentum and review fundamental disclosures before making investment decisions."
+    "summary": "Ujin Pharma completed its mainboard IPO bidding window between December 17 and December 21, 2026, within a price band of ₹145 to ₹153 per share. The minimum retail investment requirement was set at ₹13,770 for a lot size of 90 shares. Allotment is expected on December 22, 2026, ahead of the official listing on BSE and NSE on December 24, 2026. Detailed financial metrics, subscription totals, and grey market premium data remain to be updated."
    },
    "src": [
     {
