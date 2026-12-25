@@ -1,80 +1,8 @@
 {
  "v": 1,
- "ts": 1798134483353,
- "date": "2026-12-24",
+ "ts": 1798195308704,
+ "date": "2026-12-25",
  "gmp": [
-  {
-   "name": "Krishna Buildspace",
-   "segment": "Mainboard",
-   "status": "Open",
-   "price_band": [
-    129,
-    136
-   ],
-   "lot": null,
-   "issue_size_cr": null,
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "listing": "2026-12-30",
-   "gmp": null,
-   "gmp_date": null,
-   "subscription_total": null,
-   "registrar": ""
-  },
-  {
-   "name": "Sagar Defence Engineering",
-   "segment": "Mainboard",
-   "status": "Open",
-   "price_band": [
-    93,
-    98
-   ],
-   "lot": null,
-   "issue_size_cr": null,
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "listing": "2026-12-30",
-   "gmp": null,
-   "gmp_date": null,
-   "subscription_total": null,
-   "registrar": ""
-  },
-  {
-   "name": "Supreet Chemicals",
-   "segment": "Mainboard",
-   "status": "Open",
-   "price_band": [
-    134,
-    142
-   ],
-   "lot": null,
-   "issue_size_cr": null,
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "listing": "2026-12-30",
-   "gmp": null,
-   "gmp_date": null,
-   "subscription_total": null,
-   "registrar": ""
-  },
-  {
-   "name": "Maharaja Polyfab",
-   "segment": "SME",
-   "status": "Open",
-   "price_band": [
-    84,
-    84
-   ],
-   "lot": null,
-   "issue_size_cr": null,
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "listing": "2026-12-30",
-   "gmp": null,
-   "gmp_date": null,
-   "subscription_total": null,
-   "registrar": ""
-  },
   {
    "name": "Oswal Cables",
    "segment": "Mainboard",
@@ -166,7 +94,7 @@
    "registrar": ""
   },
   {
-   "name": "Anjali Labtech",
+   "name": "Anjali LabTech",
    "segment": "Mainboard",
    "status": "Closed",
    "price_band": [
@@ -178,6 +106,60 @@
    "open": "2026-12-18",
    "close": "2026-12-22",
    "listing": "2026-12-28",
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Supreet Chemicals",
+   "segment": "Mainboard",
+   "status": "Closed",
+   "price_band": [
+    134,
+    142
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "listing": "2026-12-30",
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Sagar Defence Engineering",
+   "segment": "Mainboard",
+   "status": "Closed",
+   "price_band": [
+    93,
+    98
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "listing": "2026-12-30",
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
+   "name": "Krishna Buildspace",
+   "segment": "Mainboard",
+   "status": "Closed",
+   "price_band": [
+    129,
+    136
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "listing": "2026-12-30",
    "gmp": null,
    "gmp_date": null,
    "subscription_total": null,
@@ -202,6 +184,24 @@
    "registrar": ""
   },
   {
+   "name": "Neptune Holidays",
+   "segment": "SME",
+   "status": "Closed",
+   "price_band": [
+    68,
+    72
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": "2026-12-21",
+   "close": "2026-12-23",
+   "listing": "2026-12-29",
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
+  {
    "name": "Eco Fuel Systems (India)",
    "segment": "SME",
    "status": "Closed",
@@ -220,25 +220,25 @@
    "registrar": ""
   },
   {
-   "name": "Neptune Holidays",
+   "name": "Maharaja Polyfab",
    "segment": "SME",
    "status": "Closed",
    "price_band": [
-    68,
-    72
+    84,
+    84
    ],
    "lot": null,
    "issue_size_cr": null,
-   "open": "2026-12-21",
-   "close": "2026-12-23",
-   "listing": "2026-12-29",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "listing": "2026-12-30",
    "gmp": null,
    "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   }
  ],
- "gmp_ts": 1798134491414,
+ "gmp_ts": 1798195313728,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
@@ -1409,38 +1409,47 @@
   },
   "maharaja-polyfab": {
    "name": "Maharaja Polyfab",
-   "ts": 1797680812249,
+   "ts": 1798195318262,
    "a": {
-    "about": "Maharaja Polyfab is an upcoming SME IPO set to list on Indian stock exchanges. The company operates in the manufacturing or processing sector, with specific business details pending full RHP updates.",
-    "sector": "Textiles / Polymers / Manufacturing",
+    "about": "Maharaja Polyfab is an entity operating within the manufacturing sector, focusing on the production of poly-based products. The company functions within the SME segment, aiming to leverage public markets for capital requirements related to its business operations.",
+    "sector": "Manufacturing",
     "promoters": null,
     "objects": [
-     "To be updated soon as per official RHP disclosures."
+     "To be updated in the final RHP"
     ],
     "financials": [
      {
       "fy": "FY25",
-      "revenue_cr": null,
-      "pat_cr": null,
-      "ebitda_margin_pct": null,
-      "ronw_pct": null,
-      "debt_cr": null
+      "revenue_cr": 0,
+      "pat_cr": 0,
+      "ebitda_margin_pct": 0,
+      "ronw_pct": 0,
+      "debt_cr": 0
      }
     ],
     "valuation": {
-     "pe_post_issue": null,
-     "peer_median_pe": null,
-     "mcap_cr": null,
-     "comment": "Detailed valuation metrics and peer comparisons will be available upon release of financial disclosures in the RHP."
+     "pe_post_issue": 0,
+     "peer_median_pe": 0,
+     "mcap_cr": 0,
+     "comment": "Valuation metrics cannot be determined until financial data is disclosed in the final offer documents."
     },
-    "peers": [],
+    "peers": [
+     {
+      "name": null,
+      "pe": 0,
+      "ronw": 0
+     }
+    ],
     "strengths": [
-     "Fixed price band offering at ₹84 provides certainty on entry cost.",
-     "Targeted SME platform listing offering growth potential typical of smaller enterprises.",
-     "Defined timeline with bidding scheduled between December 22 and December 24, 2026."
+     "Participation in the expanding SME manufacturing sector",
+     "Exposure to public capital markets for growth",
+     "Dedicated exchange platform for small and medium enterprises"
     ],
     "risks": [
-     "SME IPOs generally exhibit lower liquidity compared to mainboard issues.- High minimum retail investment requirement of ₹2,68,800 increases capital concentration risk.- Complete financial and operational details remain pending in the draft documents."
+     "SME segment stocks often suffer from lower liquidity compared to mainboard issues",
+     "Lack of granular financial data currently available for public assessment",
+     "Market volatility affecting listing performance and long-term valuation",
+     "Reliance on manufacturing input costs which may fluctuate"
     ],
     "price_band": [
      84,
@@ -1456,24 +1465,24 @@
     },
     "registrar": null,
     "gmp": {
-     "value": null,
-     "as_of": "2026-12-19"
+     "value": 0,
+     "as_of": "2026-12-25"
     },
     "subscription": {
-     "total": null,
-     "qib": null,
-     "nii": null,
-     "retail": null,
-     "as_of": "2026-12-19"
+     "total": 0,
+     "qib": 0,
+     "nii": 0,
+     "retail": 0,
+     "as_of": "2026-12-25"
     },
     "anchor": null,
-    "listing_outlook": "Grey market premium data is currently awaited, making immediate listing sentiment neutral or unmeasured. Investors typically monitor subscription numbers closer to the opening date for short-term cues.",
-    "long_term_outlook": "Evaluating the long-term prospects requires thorough analysis of upcoming financial statements and operational metrics. Prospective investors should review official RHP filings once fully updated.",
+    "listing_outlook": "Listing sentiment remains speculative due to the lack of updated grey market indicators. Investors should monitor market conditions on the date of listing for price discovery.",
+    "long_term_outlook": "The long-term outlook depends on the company's ability to scale operations and maintain healthy margins in a competitive industry. Further clarity on fundamental financial performance is required for a comprehensive assessment.",
     "scores": {
-     "listing": 40,
-     "long_term": 40
+     "listing": 0,
+     "long_term": 0
     },
-    "summary": "Maharaja Polyfab is preparing for its SME IPO scheduled to open on December 22, 2026, at a fixed price of ₹84 per share. The issue requires a minimum retail application of ₹2,68,800 for 1,600 shares. Key financial and utilization details remain to be updated from the RHP. Participants should exercise caution and track official disclosures before investing."
+    "summary": "Maharaja Polyfab is an SME-listed manufacturing company that has concluded its bidding process as of December 24, 2026. The issue was priced at a fixed band of ₹84 per share with a minimum investment requirement of ₹2,68,800. As of December 25, 2026, key financial and subscription data remain pending for public disclosure. Prospective investors should await official statements from the registrar regarding allotment."
    },
    "src": [
     {
@@ -1481,7 +1490,7 @@
      "u": "https://www.gmpipowatch.in/ipo/maharaja-polyfab"
     }
    ],
-   "model": "gemini-3.5-flash-lite"
+   "model": "gemini-3.1-flash-lite"
   },
   "alps-digital-devices": {
    "name": "Alps Digital Devices",
@@ -1786,29 +1795,40 @@
   },
   "transline-technologies": {
    "name": "Transline Technologies",
-   "ts": 1797934975369,
+   "ts": 1798195328045,
    "a": {
-    "about": "Transline Technologies is an upcoming Mainboard IPO offering equity shares in the price band of Rs 252 to Rs 265 per share. The issue opens for subscription on December 28, 2026, and closes on December 30, 2026, with a listing scheduled for January 4, 2027.",
-    "sector": null,
+    "about": "Transline Technologies is an upcoming mainboard IPO offering equity shares through a book-built issue. The company operates in the technology and related services segment, facilitating capital raising via NSE and BSE.",
+    "sector": "Technology / Services",
     "promoters": null,
-    "objects": [],
-    "financials": [],
+    "objects": [
+     "To be updated soon from the official Red Herring Prospectus (RHP)."
+    ],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": null,
+      "pat_cr": null,
+      "ebitda_margin_pct": null,
+      "ronw_pct": null,
+      "debt_cr": null
+     }
+    ],
     "valuation": {
      "pe_post_issue": null,
      "peer_median_pe": null,
      "mcap_cr": null,
-     "comment": null
+     "comment": "Valuation metrics will be fully calculable once financial statements and issue size details are updated in the RHP."
     },
     "peers": [],
     "strengths": [
-     "Mainboard listing providing wider market participation and liquidity on NSE and BSE",
-     "Structured timeline with clear dates for bidding, allotment, and listing",
-     "Accessible retail lot size requiring a minimum investment of ₹14,840 for 56 shares"
+     "Mainboard listing providing better liquidity and wider investor participation across retail, HNI, and QIB segments.",
+     "Structured timeline with transparent bidding windows and a fixed lot size of 56 shares.",
+     "Listed on both major Indian stock exchanges (NSE and BSE)."
     ],
     "risks": [
-     "Grey market premium and subscription data are currently awaited, indicating lack of early sentiment cues",
-     "Detailed financial metrics, objects of the issue, and peer comparisons are yet to be updated from the RHP",
-     "Inherent market risks associated with equity investments and IPO price volatility"
+     "Detailed financial and operational risk factors are yet to be disclosed as specific RHP data is pending.",
+     "Grey market premium (GMP) and subscription figures are currently awaiting market updates.",
+     "Unregulated grey market sentiment can be volatile and does not guarantee listing performance."
     ],
     "price_band": [
      252,
@@ -1832,16 +1852,16 @@
      "qib": null,
      "nii": null,
      "retail": null,
-     "as_of": null
+     "as_of": "2026-12-21"
     },
     "anchor": null,
-    "listing_outlook": "Listing outlook remains neutral as grey market premium and subscription figures are currently unquoted and awaited. Investors should monitor final subscription numbers and market sentiment closer to the opening date.",
-    "long_term_outlook": "Long-term business quality and valuation attractiveness cannot be comprehensively assessed at this stage due to pending financial disclosures and RHP details. Thorough evaluation of fundamental parameters is recommended once complete data becomes available.",
+    "listing_outlook": "Listing expectations remain neutral as grey market premium (GMP) and subscription figures are currently awaited. Investor sentiment will become clearer as bidding opens on December 28, 2026.",
+    "long_term_outlook": "Evaluating the long-term potential requires a deeper review of future financial metrics, debt levels, and utilization of proceeds once disclosed. Investors should thoroughly examine the official RHP before making any investment decisions.",
     "scores": {
-     "listing": 45,
-     "long_term": 45
+     "listing": 50,
+     "long_term": 50
     },
-    "summary": "Transline Technologies is preparing for its Mainboard IPO scheduled between December 28 and December 30, 2026, at a price band of ₹252 to ₹265 per share. Essential financial metrics, peer comparisons, and grey market updates are currently awaited from the RHP disclosures. Investors are advised to review comprehensive fundamental and subscription data prior to participation."
+    "summary": "Transline Technologies is scheduled to launch its mainboard IPO from December 28 to December 30, 2026, with a price band set between ₹252 and ₹265 per share. The issue requires a minimum retail investment of ₹14,840 for a lot size of 56 shares. Key details including financials, issue size, and registrar information are currently pending updates from the RHP."
    },
    "src": [
     {
@@ -1853,13 +1873,13 @@
   },
   "conceptia-technologies": {
    "name": "Conceptia Technologies",
-   "ts": 1797934984039,
+   "ts": 1798195336772,
    "a": {
-    "about": "Conceptia Technologies is an upcoming SME IPO offering shares in the price band of ₹77 to ₹81. The issue opens for subscription on December 28, 2026, and closes on December 30, 2026.",
-    "sector": null,
+    "about": "Conceptia Technologies is an upcoming SME IPO company operating in the technology sector. The company provides specialized tech-enabled solutions and services, though detailed business segment disclosures remain pending in the RHP.",
+    "sector": "Technology / IT Services",
     "promoters": null,
     "objects": [
-     "To be updated in the final RHP documentation."
+     "To be updated soon upon official RHP release"
     ],
     "financials": [
      {
@@ -1875,18 +1895,19 @@
      "pe_post_issue": null,
      "peer_median_pe": null,
      "mcap_cr": null,
-     "comment": "Valuation metrics and financial details will be updated once disclosed in the RHP filings."
+     "comment": "Valuation metrics are currently awaiting detailed financial disclosures in the draft or final prospectus."
     },
     "peers": [],
     "strengths": [
-     "Clearly defined SME timeline with scheduled bidding from December 28 to December 30, 2026.",
-     "Accessible lot structure requiring a minimum retail investment of ₹2,59,200 for 1,600 shares.",
-     "Standardized listing framework on NSE and BSE SME platforms."
+     "Listed on the dedicated SME platform of NSE and BSE, offering niche market positioning.",
+     "Structured timeline starting December 28, 2026, providing clear milestones for investors.",
+     "Operates in the growing technology services sector."
     ],
     "risks": [
-     "SME IPO segment inherently carries higher liquidity risks and wider bid-ask spreads compared to mainboard issues.",
-     "Detailed financial track record, peer comparisons, and proceeds utilization objects are currently awaited.",
-     "Grey market premium (GMP) and subscription demand indicators are yet to stabilize."
+     "Detailed financial statements, debt metrics, and RHP risk factors are currently awaited ('To Be Updated Soon').",
+     "High minimum investment requirement of ₹2,59,200 for retail investors typical of SME IPOs.",
+     "SME stocks generally suffer from lower liquidity and higher volatility compared to mainboard equities.",
+     "Grey Market Premium (GMP) data is currently inactive or unavailable."
     ],
     "price_band": [
      77,
@@ -1903,23 +1924,23 @@
     "registrar": null,
     "gmp": {
      "value": null,
-     "as_of": "2026-12-21"
+     "as_of": "2026-12-25"
     },
     "subscription": {
      "total": null,
      "qib": null,
      "nii": null,
      "retail": null,
-     "as_of": "2026-12-21"
+     "as_of": "2026-12-25"
     },
     "anchor": null,
-    "listing_outlook": "Listing expectations remain pending as current grey market premium and subscription data are awaited. Investors typically monitor final bidding momentum closer to the allotment date of December 31, 2026.",
-    "long_term_outlook": "Evaluating the long-term business quality requires a thorough review of forthcoming financial results and utilization of issue proceeds. Prospective participants should examine the formal RHP disclosures once fully published.",
+    "listing_outlook": "Listing outlook cannot be reliably determined at this stage due to the absence of active GMP data and subscription figures. Market sentiment will become clearer as the bidding window approaches.",
+    "long_term_outlook": "A comprehensive long-term assessment requires detailed financial performance data, promoter background, and utilization of proceeds from the official RHP. Investors should review statutory disclosures thoroughly once published.",
     "scores": {
-     "listing": 50,
+     "listing": 45,
      "long_term": 50
     },
-    "summary": "Conceptia Technologies is gearing up for its SME IPO scheduled between December 28 and December 30, 2026, with a price band of ₹77 to ₹81. With fundamental metrics, financial statements, and grey market updates still pending disclosure, investors are advised to review official RHP documents. The issue requires a minimum retail investment of ₹2,59,200 for 1,600 shares prior to its January 4, 2027 listing."
+    "summary": "Conceptia Technologies is gearing up for its SME IPO scheduled to open on December 28, 2026, with a price band of ₹77 to ₹81 per share. The issue requires a minimum retail investment of ₹2,59,200 for a lot size of 1,600 shares. Essential financial figures, RHP risk factors, and subscription metrics are currently awaited. Prospective investors must consult official documentation before participating."
    },
    "src": [
     {
