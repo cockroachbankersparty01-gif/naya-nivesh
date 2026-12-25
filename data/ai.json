@@ -1,6 +1,6 @@
 {
  "v": 1,
- "ts": 1798195308704,
+ "ts": 1798220950396,
  "date": "2026-12-25",
  "gmp": [
   {
@@ -112,12 +112,12 @@
    "registrar": ""
   },
   {
-   "name": "Supreet Chemicals",
+   "name": "Krishna Buildspace",
    "segment": "Mainboard",
    "status": "Closed",
    "price_band": [
-    134,
-    142
+    129,
+    136
    ],
    "lot": null,
    "issue_size_cr": null,
@@ -148,12 +148,12 @@
    "registrar": ""
   },
   {
-   "name": "Krishna Buildspace",
+   "name": "Supreet Chemicals",
    "segment": "Mainboard",
    "status": "Closed",
    "price_band": [
-    129,
-    136
+    134,
+    142
    ],
    "lot": null,
    "issue_size_cr": null,
@@ -184,12 +184,12 @@
    "registrar": ""
   },
   {
-   "name": "Neptune Holidays",
+   "name": "Eco Fuel Systems (India)",
    "segment": "SME",
    "status": "Closed",
    "price_band": [
-    68,
-    72
+    102,
+    108
    ],
    "lot": null,
    "issue_size_cr": null,
@@ -202,12 +202,12 @@
    "registrar": ""
   },
   {
-   "name": "Eco Fuel Systems (India)",
+   "name": "Neptune Holidays",
    "segment": "SME",
    "status": "Closed",
    "price_band": [
-    102,
-    108
+    68,
+    72
    ],
    "lot": null,
    "issue_size_cr": null,
@@ -238,7 +238,7 @@
    "registrar": ""
   }
  ],
- "gmp_ts": 1798195313728,
+ "gmp_ts": 1798220955746,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
