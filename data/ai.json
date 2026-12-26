@@ -1,8 +1,26 @@
 {
  "v": 1,
- "ts": 1798279792584,
+ "ts": 1798303982098,
  "date": "2026-12-26",
  "gmp": [
+  {
+   "name": "Pinkishe Foundation",
+   "segment": "SME",
+   "status": "Open",
+   "price_band": [
+    1,
+    1
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": null,
+   "close": null,
+   "listing": null,
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
   {
    "name": "Oswal Cables",
    "segment": "Mainboard",
@@ -238,7 +256,7 @@
    "registrar": ""
   }
  ],
- "gmp_ts": 1798279798619,
+ "gmp_ts": 1798303987725,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
@@ -747,34 +765,43 @@
    "model": "gemini-3.5-flash-lite"
   },
   "anjali-labtech": {
-   "name": "Anjali Labtech",
-   "ts": 1798020862032,
+   "name": "Anjali LabTech",
+   "ts": 1798303998830,
    "a": {
-    "about": "Anjali Labtech is a mainboard laboratory technology and equipment company seeking to raise approximately ₹1,225 crore through a combination of a fresh issue and an offer for sale. The company plans to list its shares on both the BSE and NSE platforms.",
-    "sector": "Laboratory Technology / Scientific Equipment",
+    "about": "Anjali LabTech is a mainboard corporate entity coming out with an initial public offering to raise approximately ₹1,225 crore through a combination of a fresh issue and an offer for sale (OFS). The company plans to list its shares on both the BSE and NSE platforms. Specific operational details regarding its laboratory technology products and services remain subject to final RHP disclosures.",
+    "sector": null,
     "promoters": null,
     "objects": [
      "Funding working capital requirements",
      "General corporate purposes",
-     "Growth and expansion initiatives"
+     "Enhancing visibility and brand image through stock exchange listing"
     ],
-    "financials": [],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": null,
+      "pat_cr": null,
+      "ebitda_margin_pct": null,
+      "ronw_pct": null,
+      "debt_cr": null
+     }
+    ],
     "valuation": {
      "pe_post_issue": null,
      "peer_median_pe": null,
      "mcap_cr": null,
-     "comment": "Valuation metrics and financial details are currently awaiting updates from the official Red Herring Prospectus (RHP)."
+     "comment": "Valuation metrics will be clearer once comprehensive financial statements and earnings data are officially published."
     },
     "peers": [],
     "strengths": [
-     "Strong grey-market premium indicating high initial investor interest",
-     "Mainboard listing providing high liquidity and visibility across BSE and NSE",
-     "Substantial issue size of approximately ₹1,225 crore indicating scale"
+     "Large mainboard issue size of approximately ₹1,225 crore providing wide market visibility",
+     "Proposed listing on both major Indian stock exchanges (BSE and NSE)",
+     "Structured bidding process with clear retail and HNI lot sizes"
     ],
     "risks": [
-     "Grey market premium is speculative and subject to sudden volatility before listing",
-     "Lack of immediate detailed financial data and peer comparisons in preliminary disclosures",
-     "General market risks associated with mainboard public equity offerings"
+     "Grey market premium and subscription demand data were not fully updated prior to listing",
+     "Detailed historical financial data and peer comparison figures are currently awaited",
+     "Inherent market risks associated with mainboard equity issuances and post-listing price volatility"
     ],
     "price_band": [
      512,
@@ -790,8 +817,8 @@
     },
     "registrar": "MUFG Intime India Pvt. Ltd.",
     "gmp": {
-     "value": 300,
-     "as_of": "2026-12-16"
+     "value": null,
+     "as_of": "2026-12-23"
     },
     "subscription": {
      "total": null,
@@ -801,13 +828,13 @@
      "as_of": "2026-12-23"
     },
     "anchor": null,
-    "listing_outlook": "The IPO exhibits strong momentum with a grey market premium of ₹300, pointing towards an estimated listing gain of over 55% above the upper price band. However, actual listing performance will ultimately depend on broader market conditions and final exchange demand.",
-    "long_term_outlook": "As detailed financial statements and valuation figures are yet to be fully updated in public filings, a comprehensive long-term assessment requires reviewing the final RHP metrics. Investors should monitor post-listing performance and fundamental earnings reports for sustained growth potential.",
+    "listing_outlook": "Listing sentiment remains neutral as grey market tracking and final subscription figures await further trading updates. Investors are advised to watch pre-opening market dynamics closely ahead of the December 28 listing date.",
+    "long_term_outlook": "The long-term business trajectory depends on the company's financial execution, deployment of proceeds, and operational scalability within its sector. A thorough review of the finalized RHP financials is recommended before forming long-term views.",
     "scores": {
-     "listing": 75,
+     "listing": 50,
      "long_term": 50
     },
-    "summary": "Anjali Labtech's mainboard IPO concluded its bidding window on December 22, 2026, aiming to raise roughly ₹1,225 crore. The issue has attracted robust attention in the grey market with a premium of ₹300 per share, signaling expectations of a strong debut. Allotment is scheduled for December 23, 2026, ahead of the official stock exchange listing on December 28, 2026."
+    "summary": "Anjali LabTech's ₹1,225 crore mainboard IPO successfully closed its bidding window on December 22, 2026, with allotment finalized around December 23. The shares are priced in the ₹512 to ₹539 band with a lot size of 27 shares and are scheduled to debut on BSE and NSE on December 28, 2026. Detailed financial metrics and subscription statistics remain pending update from official sources."
    },
    "src": [
     {
@@ -2171,6 +2198,84 @@
     {
      "t": "gmpipowatch.in IPO page",
      "u": "https://www.gmpipowatch.in/ipo/utazzo-services"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite"
+  },
+  "pinkishe-foundation": {
+   "name": "Pinkishe Foundation",
+   "ts": 1798303990357,
+   "a": {
+    "about": "Pinkishe Foundation is a social enterprise and non-profit organization operating on the Social Stock Exchange (SSE) segment. It engages in social welfare initiatives aimed at community development and empowerment.",
+    "sector": "Social Sector / Non-Profit",
+    "promoters": null,
+    "objects": [
+     "Social welfare initiatives and operational expansion"
+    ],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": null,
+      "pat_cr": null,
+      "ebitda_margin_pct": null,
+      "ronw_pct": null,
+      "debt_cr": null
+     }
+    ],
+    "valuation": {
+     "pe_post_issue": null,
+     "peer_median_pe": null,
+     "mcap_cr": null,
+     "comment": "Valuation metrics are non-conventional given its nature as a Social Stock Exchange (SSE) listing."
+    },
+    "peers": [],
+    "strengths": [
+     "Listed on the Social Stock Exchange (SSE) tailored for non-profits and social enterprises",
+     "Low minimum investment barrier set at ₹1,000",
+     "Provides a regulated avenue for philanthropic and social impact investments"
+    ],
+    "risks": [
+     "Unconventional financial returns compared to traditional for-profit equities",
+     "Limited historical financial disclosures in the initial tracker data",
+     "Execution and impact measurement risks inherent to non-profit entities"
+    ],
+    "price_band": [
+     1,
+     1
+    ],
+    "lot": 1000,
+    "issue_size_cr": null,
+    "dates": {
+     "open": null,
+     "close": null,
+     "allot": null,
+     "list": null
+    },
+    "registrar": null,
+    "gmp": {
+     "value": null,
+     "as_of": null
+    },
+    "subscription": {
+     "total": null,
+     "qib": null,
+     "nii": null,
+     "retail": null,
+     "as_of": null
+    },
+    "anchor": null,
+    "listing_outlook": "Listing expectations remain neutral as grey market tracking and subscription data are currently awaited.",
+    "long_term_outlook": "Long-term prospects depend on the organization's ability to drive measurable social impact rather than traditional financial profits.",
+    "scores": {
+     "listing": 40,
+     "long_term": 50
+    },
+    "summary": "Pinkishe Foundation is an upcoming Social Stock Exchange (SSE) public issue aimed at funding social welfare activities. Priced at ₹1 per share with a minimum investment of ₹1,000, it caters to impact-driven participants rather than traditional investors seeking capital gains. Financial and subscription details remain pending as bidding schedules are finalized."
+   },
+   "src": [
+    {
+     "t": "gmpipowatch.in IPO page",
+     "u": "https://www.gmpipowatch.in/ipo/pinkishe-foundation"
     }
    ],
    "model": "gemini-3.5-flash-lite"
