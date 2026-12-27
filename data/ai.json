@@ -1,6 +1,6 @@
 {
  "v": 1,
- "ts": 1798367086406,
+ "ts": 1798392274068,
  "date": "2026-12-27",
  "gmp": [
   {
@@ -94,7 +94,7 @@
    "registrar": ""
   },
   {
-   "name": "Anjali Labtech",
+   "name": "Anjali LabTech",
    "segment": "Mainboard",
    "status": "Closed",
    "price_band": [
@@ -238,7 +238,7 @@
    "registrar": ""
   }
  ],
- "gmp_ts": 1798367091921,
+ "gmp_ts": 1798392280758,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
@@ -1953,40 +1953,31 @@
   },
   "oswal-cables": {
    "name": "Oswal Cables",
-   "ts": 1798108253112,
+   "ts": 1798392282982,
    "a": {
-    "about": "Oswal Cables is an upcoming Mainboard IPO specializing in the manufacturing and distribution of various cable products. The company offers its shares in a price band of ₹100 to ₹106 per share with a minimum retail investment of ₹14,946.",
-    "sector": "Cables & Electricals",
+    "about": "Oswal Cables is an upcoming mainboard IPO that manufactures and supplies various types of cables and electrical infrastructure products. The company caters to diverse industrial and power sector requirements through its specialized manufacturing operations.",
+    "sector": "Electrical Equipment / Cables",
     "promoters": null,
     "objects": [
-     "To be updated soon as per the official Red Herring Prospectus (RHP)."
+     "To be updated from the RHP document."
     ],
-    "financials": [
-     {
-      "fy": "FY25",
-      "revenue_cr": null,
-      "pat_cr": null,
-      "ebitda_margin_pct": null,
-      "ronw_pct": null,
-      "debt_cr": null
-     }
-    ],
+    "financials": [],
     "valuation": {
      "pe_post_issue": null,
      "peer_median_pe": null,
      "mcap_cr": null,
-     "comment": "Valuation metrics will be updated once complete financial data from the RHP is available."
+     "comment": "Valuation metrics will become clear once detailed financial disclosures and issue size parameters are updated."
     },
     "peers": [],
     "strengths": [
-     "Mainboard listed entity providing broader institutional and retail liquidity.",
-     "Operating in a growing electrical and infrastructure component sector.",
-     "Defined timeline with transparent bidding and listing schedule."
+     "Mainboard listing on both BSE and NSE providing strong liquidity",
+     "Established presence in the cables and electrical manufacturing sector",
+     "Clearly structured retail and HNI application lots with defined investment thresholds"
     ],
     "risks": [
-     "Financial details and specific objects of the issue are currently awaited in the RHP.",
-     "Grey market premium (GMP) trends and subscription figures are yet to be established.",
-     "Subject to regulatory, raw material price, and execution risks typical of the cable manufacturing industry."
+     "Financial and valuation details are currently awaited, limiting thorough fundamental analysis",
+     "Unregulated grey market premium data is currently unavailable and speculative",
+     "Subject to raw material price volatility typical of the cable manufacturing industry"
     ],
     "price_band": [
      100,
@@ -2000,7 +1991,7 @@
      "allot": "2026-12-31",
      "list": "2027-01-04"
     },
-    "registrar": null,
+    "registrar": "TBA",
     "gmp": {
      "value": null,
      "as_of": "2026-12-23"
@@ -2013,13 +2004,13 @@
      "as_of": "2026-12-23"
     },
     "anchor": null,
-    "listing_outlook": "Listing expectations remain neutral as current grey market premium (GMP) and subscription data are awaited. Investors should monitor pre-listing market sentiment closely.",
-    "long_term_outlook": "The long-term business quality depends on future financial performance, margin expansion, and demand from infrastructure sectors. Detailed evaluation requires review of complete RHP metrics once published.",
+    "listing_outlook": "Listing expectations remain neutral as grey market premium and subscription figures are yet to be established ahead of the opening date.",
+    "long_term_outlook": "Long-term prospects depend on future financial disclosures, execution capabilities in the electrical infrastructure space, and valuation discipline.",
     "scores": {
      "listing": 50,
      "long_term": 50
     },
-    "summary": "Oswal Cables is preparing to launch its Mainboard IPO from December 28 to December 30, 2026, at a price band of ₹100 to ₹106 per share. With a lot size of 141 shares, the issue offers a standard mainstream participation structure ahead of its January 4, 2027 listing. Detailed financials, valuation metrics, and proceeds utilization objects are currently pending official disclosures."
+    "summary": "Oswal Cables is preparing to launch its mainboard IPO between December 28 and December 30, 2026, within a price band of ₹100 to ₹106 per share. The issue requires a minimum retail investment of ₹14,946 for a lot of 141 shares, with listing scheduled for January 4, 2027 on the BSE and NSE. Comprehensive financial data, issue size, and subscription details are currently awaited for a complete assessment."
    },
    "src": [
     {
@@ -2031,13 +2022,13 @@
   },
   "shriram-food-industry": {
    "name": "Shriram Food Industry",
-   "ts": 1798108262161,
+   "ts": 1798392291399,
    "a": {
-    "about": "Shriram Food Industry is an upcoming mainboard public issue operating within the food industry sector. The company's initial public offering provides shares within a set price band to raise capital from public investors. Detailed operational segments and exact business offerings will be outlined upon final RHP disclosures.",
-    "sector": "Food Processing / FMCG",
+    "about": "Shriram Food Industry is an upcoming mainboard IPO operating within the food processing and industry sector. The company offers its shares to the public through a mainstream exchange-listed initial public offering. Specific operational details and product lines are subject to further disclosures in the RHP.",
+    "sector": "Food Industry / Processing",
     "promoters": null,
     "objects": [
-     "To be updated from the official RHP document"
+     "To be updated soon as per the official RHP disclosures."
     ],
     "financials": [
      {
@@ -2053,18 +2044,18 @@
      "pe_post_issue": null,
      "peer_median_pe": null,
      "mcap_cr": null,
-     "comment": "Valuation metrics and P/E ratios will become available closer to the issue opening date upon release of full financial data."
+     "comment": "Valuation metrics will be ascertainable upon complete financial disclosure in the final prospectus."
     },
     "peers": [],
     "strengths": [
-     "Mainboard listing providing high liquidity and broad market participation across retail, HNI, and institutional investor segments.",
-     "Structured timeline with transparent allotment and listing schedule on BSE and NSE.",
-     "Accessible retail lot size requiring a minimum investment of ₹14,820 for 260 shares."
+     "Mainboard listing providing better liquidity and wider market participation across retail, HNI, and institutional investor categories.",
+     "Structured bidding timeline with clear dates for allotment and exchange listing.",
+     "Accessible minimum retail investment size of ₹14,820 for 260 shares."
     ],
     "risks": [
-     "Financial details and specific objects of the issue are currently awaited from the RHP.",
-     "Grey Market Premium (GMP) is currently awaiting trading updates, indicating uncertain initial sentiment.",
-     "General industry risks including raw material price volatility, regulatory changes, and competitive pressures within the food sector."
+     "Financial details, valuation multiples, and objects of the issue are currently awaiting full disclosure in the RHP.",
+     "Grey market premium and subscription data are unverified and subject to speculative market sentiment.",
+     "Inherent business and regulatory risks associated with the food industry sector."
     ],
     "price_band": [
      52,
@@ -2081,23 +2072,23 @@
     "registrar": null,
     "gmp": {
      "value": null,
-     "as_of": "2026-12-23"
+     "as_of": "2026-12-27"
     },
     "subscription": {
      "total": null,
      "qib": null,
      "nii": null,
      "retail": null,
-     "as_of": "2026-12-23"
+     "as_of": "2026-12-27"
     },
     "anchor": null,
-    "listing_outlook": "Listing expectations remain neutral as current grey market premium data is awaited. Final listing performance will depend heavily on broader market conditions and subscription demand during the bidding window.",
-    "long_term_outlook": "Long-term prospects rely on the company's financial health, efficiency in utilizing IPO proceeds, and growth capacity within the food industry. Investors should review the final Red Herring Prospectus for comprehensive metrics before forming a long-term view.",
+    "listing_outlook": "Listing sentiment remains to be evaluated as grey market quotes and subscription data are currently awaited. Market participants typically await final subscription numbers and broader market trends prior to listing.",
+    "long_term_outlook": "Evaluating the long-term business quality requires detailed scrutiny of forthcoming financial results, operational margins, and utilization of issue proceeds. Investors are advised to consult the official RHP once fully updated.",
     "scores": {
-     "listing": 50,
-     "long_term": 50
+     "listing": 40,
+     "long_term": 40
     },
-    "summary": "Shriram Food Industry is preparing for a mainboard IPO scheduled to open on December 28, 2026, and close on December 30, 2026, with a price band of ₹52 to ₹57 per share. The issue offers shares in lots of 260 units, targeting a minimum retail investment of ₹14,820. Detailed financial statements and objects of the issue are currently awaited from company disclosures. Investors should closely monitor upcoming updates regarding subscription figures and grey market sentiment."
+    "summary": "Shriram Food Industry is preparing for its mainboard IPO scheduled between December 28 and December 30, 2026, within a price band of ₹52 to ₹57 per share. The issue requires a minimum retail application amount of ₹14,820 for a lot size of 260 shares. Key financial metrics, object details, and subscription data are pending updates from official filings. Prospective investors should review the comprehensive RHP documents prior to participating."
    },
    "src": [
     {
@@ -2109,31 +2100,40 @@
   },
   "utazzo-services": {
    "name": "Utazzo Services",
-   "ts": 1798108271737,
+   "ts": 1798392299775,
    "a": {
-    "about": "Utazzo Services is an upcoming SME IPO offering shares in the fixed price band of ₹63.00, scheduled to open for public subscription on December 28, 2026. The company plans to list its shares on the NSE and BSE SME platforms following the completion of its allotment and refund cycle in early January 2027.",
+    "about": "Utazzo Services is an upcoming SME IPO offering shares at a fixed price band of ₹63.00 per share. The issue is scheduled to open for bidding on December 28, 2026, and close on December 30, 2026.",
     "sector": null,
     "promoters": null,
     "objects": [
-     "To be updated from the official RHP document"
+     "To be updated soon as per the official RHP."
     ],
-    "financials": [],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": null,
+      "pat_cr": null,
+      "ebitda_margin_pct": null,
+      "ronw_pct": null,
+      "debt_cr": null
+     }
+    ],
     "valuation": {
      "pe_post_issue": null,
      "peer_median_pe": null,
      "mcap_cr": null,
-     "comment": "Valuation metrics and financial details are currently awaited pending updates from the RHP."
+     "comment": "Valuation metrics will be updated upon availability of detailed financial data from the RHP."
     },
     "peers": [],
     "strengths": [
-     "Fixed price band of ₹63 providing clarity on entry cost",
-     "Listed on dedicated SME platforms of NSE and BSE for public trading visibility",
-     "Structured timeline with clear bidding and listing dates starting late December 2026"
+     "Fixed price band of ₹63.00 offering clarity for retail participants.",
+     "Structured SME platform listing on BSE and NSE.",
+     "Defined timeline with bidding from December 28 to December 30, 2026."
     ],
     "risks": [
-     "SME segment investments carry inherent liquidity risks compared to mainboard equities",
-     "Detailed financial history and key ratios are currently unreleased, limiting fundamental visibility",
-     "Grey market premium and subscription details remain unquoted prior to issue opening"
+     "SME IPO segment inherently carries lower liquidity and higher volatility compared to mainboard issues.",
+     "High minimum retail investment requirement of ₹2,52,000 for 2,000 shares.",
+     "Financial and operational details in the RHP are currently pending update."
     ],
     "price_band": [
      63,
@@ -2150,23 +2150,23 @@
     "registrar": null,
     "gmp": {
      "value": null,
-     "as_of": "2026-12-23"
+     "as_of": "2026-12-27"
     },
     "subscription": {
      "total": null,
      "qib": null,
      "nii": null,
      "retail": null,
-     "as_of": "2026-12-23"
+     "as_of": "2026-12-27"
     },
     "anchor": null,
-    "listing_outlook": "Listing sentiment cannot be determined at this stage as grey market premium and subscription data are currently awaited. Investors should monitor real-time demand closer to the opening date.",
-    "long_term_outlook": "Long-term evaluation is constrained by the absence of detailed financial statements and operational metrics in the current RHP disclosures. A thorough review of fundamental data is recommended once published.",
+    "listing_outlook": "Listing outlook cannot be reliably determined yet as grey market premium (GMP) and subscription figures are currently awaiting market updates.",
+    "long_term_outlook": "A comprehensive long-term view requires detailed scrutiny of the company's financials, debt profile, and peer comparisons once fully disclosed.",
     "scores": {
-     "listing": 40,
-     "long_term": 40
+     "listing": 50,
+     "long_term": 50
     },
-    "summary": "Utazzo Services is preparing to launch its SME IPO from December 28 to December 30, 2026, at a fixed price of ₹63 per share requiring a minimum retail investment of ₹2,52,000. Comprehensive financial figures, object details, and valuation metrics are currently awaited from the company's regulatory filings. Participants should review official RHP documents and track live subscription updates before engaging with the issue."
+    "summary": "Utazzo Services is preparing for its SME IPO scheduled between December 28 and December 30, 2026, at a fixed price of ₹63 per share. Investors are required to apply for a minimum lot size of 2,000 shares, translating to an investment of ₹2,52,000. Key financial figures, object details, and subscription data are currently awaited."
    },
    "src": [
     {
