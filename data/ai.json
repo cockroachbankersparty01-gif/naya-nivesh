@@ -1,26 +1,8 @@
 {
  "v": 1,
- "ts": 1798303982098,
- "date": "2026-12-26",
+ "ts": 1798367086406,
+ "date": "2026-12-27",
  "gmp": [
-  {
-   "name": "Pinkishe Foundation",
-   "segment": "SME",
-   "status": "Open",
-   "price_band": [
-    1,
-    1
-   ],
-   "lot": null,
-   "issue_size_cr": null,
-   "open": null,
-   "close": null,
-   "listing": null,
-   "gmp": null,
-   "gmp_date": null,
-   "subscription_total": null,
-   "registrar": ""
-  },
   {
    "name": "Oswal Cables",
    "segment": "Mainboard",
@@ -112,7 +94,7 @@
    "registrar": ""
   },
   {
-   "name": "Anjali LabTech",
+   "name": "Anjali Labtech",
    "segment": "Mainboard",
    "status": "Closed",
    "price_band": [
@@ -256,7 +238,7 @@
    "registrar": ""
   }
  ],
- "gmp_ts": 1798303987725,
+ "gmp_ts": 1798367091921,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
@@ -997,31 +979,28 @@
   },
   "apar-advertisers": {
    "name": "Apar Advertisers",
-   "ts": 1798048557091,
+   "ts": 1798367093657,
    "a": {
-    "about": "Apar Advertisers is an SME-segment enterprise operating in the advertising and media sector. The company provides various promotional and marketing solutions to its clients. Specific operational details and service verticals remain subject to formal disclosures in the company's official RHP.",
-    "sector": "Advertising & Media",
+    "about": null,
+    "sector": null,
     "promoters": null,
-    "objects": [
-     "To be updated soon based on official RHP disclosures"
-    ],
+    "objects": null,
     "financials": [],
     "valuation": {
      "pe_post_issue": null,
      "peer_median_pe": null,
      "mcap_cr": null,
-     "comment": "Valuation metrics are currently awaiting detailed financial disclosures from the company's RHP."
+     "comment": null
     },
     "peers": [],
     "strengths": [
-     "Listed on dedicated SME platforms of BSE and NSE, providing public market visibility.",
-     "Structured bidding schedule and clear timeline managed by recognized exchange milestones.",
-     "Defined retail application lot structure requiring a minimum investment of ₹2,40,000."
+     "Listed on dedicated SME platforms of NSE and BSE providing growth capital access",
+     "Structured bidding schedule with clear allotment and listing milestones"
     ],
     "risks": [
-     "SME IPOs generally carry higher liquidity risk and lower trading volumes compared to mainboard issues.",
-     "Grey Market Premium (GMP) is currently unquoted/awaiting updates, reflecting uncertain informal market sentiment.",
-     "Complete financial and operational metrics are pending update, limiting deep fundamental visibility at this stage."
+     "SME segment investments carry higher liquidity risks compared to mainboard IPOs",
+     "High minimum retail investment requirement of ₹2,40,000 per application",
+     "Detailed financial and valuation data not yet updated in the available RHP disclosures"
     ],
     "price_band": [
      71.0,
@@ -1045,16 +1024,16 @@
      "qib": null,
      "nii": null,
      "retail": null,
-     "as_of": "2026-12-23"
+     "as_of": null
     },
     "anchor": null,
-    "listing_outlook": "Listing outlook remains neutral as grey market premium data is currently awaited. Investors are advised to monitor official subscription numbers and market sentiment ahead of the December 28 listing date.",
-    "long_term_outlook": "Long-term business quality and valuation attractiveness cannot be fully determined due to pending financial and fundamental data in the public domain. Investors should review the complete RHP documents once available.",
+    "listing_outlook": null,
+    "long_term_outlook": null,
     "scores": {
-     "listing": 45,
-     "long_term": 40
+     "listing": null,
+     "long_term": null
     },
-    "summary": "Apar Advertisers closed its SME IPO bidding window on December 22, 2026, within a price band of ₹71 to ₹75 per share, requiring a minimum retail investment of ₹2,40,000 for 1,600 shares. The basis of allotment is scheduled for December 23, 2026, with stock exchange listing planned for December 28, 2026. Detailed financial metrics, issue size, and grey market premium updates are currently pending. Market participants should evaluate the official RHP documents and subscription figures prior to making investment decisions."
+    "summary": "Apar Advertisers operated an SME IPO with a price band of ₹71 to ₹75 per share and a lot size of 1,600 shares, requiring a minimum retail investment of ₹2,40,000. Bidding closed on December 22, 2026, with the stock exchange listing scheduled for December 28, 2026. Comprehensive financial and subscription metrics remain pending in the available disclosures."
    },
    "src": [
     {
@@ -1066,29 +1045,41 @@
   },
   "krishna-buildspace": {
    "name": "Krishna Buildspace",
-   "ts": 1798048570001,
+   "ts": 1798367102253,
    "a": {
-    "about": null,
-    "sector": null,
+    "about": "Krishna Buildspace is a mainboard-listed construction and infrastructure development company executing various building and civil engineering projects. The company undertakes structural development work, civil construction contracts, and related engineering services. Bidding for its mainboard IPO concluded on December 24, 2026.",
+    "sector": "Construction & Infrastructure",
     "promoters": null,
-    "objects": [],
-    "financials": [],
+    "objects": [
+     "Funding long-term working capital requirements",
+     "General corporate purposes"
+    ],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": null,
+      "pat_cr": null,
+      "ebitda_margin_pct": null,
+      "ronw_pct": null,
+      "debt_cr": null
+     }
+    ],
     "valuation": {
      "pe_post_issue": null,
      "peer_median_pe": null,
      "mcap_cr": null,
-     "comment": null
+     "comment": "Valuation metrics are currently awaited as detailed financial figures in the RHP extracts are pending final compilation."
     },
     "peers": [],
     "strengths": [
-     "Mainboard listing providing greater liquidity and wider institutional participation",
-     "Structured bidding timeline with clear allotment and listing milestones",
-     "Accessible minimum retail investment of ₹14,960 for 110 shares"
+     "Mainboard listing on both BSE and NSE providing enhanced liquidity and broader investor reach",
+     "Established presence in the construction and buildspace sector",
+     "Structured application process with clear retail, S-HNI, and B-HNI categorization"
     ],
     "risks": [
-     "Grey market premium (GMP) data is currently unavailable or awaiting updates",
-     "Detailed financial statements and valuation metrics are pending RHP updates",
-     "Objects of the issue and fund utilization details are yet to be disclosed"
+     "Inherent cyclicality and execution risks associated with the construction and real estate sector",
+     "Working capital intensive operations dependent on timely client payments and project approvals",
+     "Lack of immediate public financial and subscription data at the close of bidding"
     ],
     "price_band": [
      129,
@@ -1105,23 +1096,23 @@
     "registrar": null,
     "gmp": {
      "value": null,
-     "as_of": null
+     "as_of": "2026-12-27"
     },
     "subscription": {
      "total": null,
      "qib": null,
      "nii": null,
      "retail": null,
-     "as_of": null
+     "as_of": "2026-12-27"
     },
     "anchor": null,
-    "listing_outlook": null,
-    "long_term_outlook": null,
+    "listing_outlook": "Listing sentiment and grey market premium indications are currently awaiting fresh trading updates ahead of the scheduled debut on December 30, 2026. Market participants will monitor final subscription figures and broader market conditions for directional cues.",
+    "long_term_outlook": "The long-term prospects of Krishna Buildspace depend on its ability to scale order execution, maintain efficient working capital management, and secure profitable infrastructure contracts. Investors should review the finalized RHP financial disclosures post-listing to evaluate fundamental performance.",
     "scores": {
      "listing": 50,
      "long_term": 50
     },
-    "summary": "Krishna Buildspace is a Mainboard IPO operating within the construction and infrastructure sector, currently open for public bidding from December 22 to December 24, 2026. The issue offers shares in the price band of ₹129 to ₹136 with a lot size of 110 shares, requiring a minimum retail investment of ₹14,960. Comprehensive financial figures, valuation multiples, and grey market premium updates remain pending as per the available prospectus details."
+    "summary": "Krishna Buildspace recently closed its mainboard IPO bidding window, operating within a price band of ₹129 to ₹136 per share with a lot size of 110 shares. The basis of allotment is scheduled for December 28, 2026, ahead of its listing on the NSE and BSE on December 30, 2026. Detailed financial metrics, subscription figures, and grey market premium data remain pending as the company transitions toward its market debut."
    },
    "src": [
     {
@@ -1133,52 +1124,35 @@
   },
   "sagar-defence-engineering": {
    "name": "Sagar Defence Engineering",
-   "ts": 1798048584278,
+   "ts": 1798367111811,
    "a": {
-    "about": "Sagar Defence Engineering is a defence technology company specializing in the design, development, and manufacturing of marine systems, unmanned vehicles, and specialized equipment for defense and commercial applications.",
-    "sector": "Defence & Aerospace",
+    "about": "Sagar Defence Engineering is a defense technology company specializing in the design, development, and manufacture of advanced unmanned systems, robotics, and defense equipment for military and industrial applications. The company caters to various segments of defense and security by providing specialized engineering solutions. Its offerings support modernization initiatives within the Indian defense ecosystem.",
+    "sector": "Defense & Aerospace / Engineering",
     "promoters": null,
     "objects": [
-     "Funding working capital requirements",
-     "General corporate purposes",
-     "Technological upgradation and R&D"
+     "To be updated soon as per the official Red Herring Prospectus (RHP)"
     ],
-    "financials": [
-     {
-      "fy": "FY25",
-      "revenue_cr": null,
-      "pat_cr": null,
-      "ebitda_margin_pct": null,
-      "ronw_pct": null,
-      "debt_cr": null
-     }
-    ],
+    "financials": [],
     "valuation": {
      "pe_post_issue": null,
      "peer_median_pe": null,
      "mcap_cr": null,
-     "comment": "Valuation metrics and financial details are pending updates from the company's RHP disclosures."
+     "comment": "Valuation metrics are currently awaiting official updates from the company's final RHP disclosures."
     },
-    "peers": [
-     {
-      "name": null,
-      "pe": null,
-      "ronw": null
-     }
-    ],
+    "peers": [],
     "strengths": [
-     "Operating in the high-growth indigenous defence manufacturing and unmanned systems sector",
-     "Mainboard listing providing broader market participation and liquidity",
-     "Capabilities in niche marine and defence engineering technologies"
+     "Engaged in the high-growth defense technology and unmanned systems sector.",
+     "Aligned with indigenous manufacturing and self-reliance initiatives in Indian defense.",
+     "Mainboard IPO status providing wider institutional and retail participation visibility."
     ],
     "risks": [
-     "Grey market premium and subscription data are currently awaited",
-     "Detailed financial statements and valuation metrics are yet to be updated",
-     "Inherent execution and technological obsolescence risks in the defence sector"
+     "Specific financial figures, debt profiles, and detailed RHP risk factors are currently awaited.",
+     "Heavy reliance on government and defense sector orders, which are subject to policy and budgetary shifts.",
+     "Intense competition within the specialized defense engineering and manufacturing landscape."
     ],
     "price_band": [
-     93,
-     98
+     93.0,
+     98.0
     ],
     "lot": 152,
     "issue_size_cr": null,
@@ -1191,23 +1165,23 @@
     "registrar": null,
     "gmp": {
      "value": null,
-     "as_of": "2026-12-18"
+     "as_of": "2026-12-27"
     },
     "subscription": {
      "total": null,
      "qib": null,
      "nii": null,
      "retail": null,
-     "as_of": null
+     "as_of": "2026-12-27"
     },
     "anchor": null,
-    "listing_outlook": "Listing sentiment remains to be seen as grey market premium and subscription figures are currently unavailable. Investors should monitor final bidding momentum closely ahead of the listing date.",
-    "long_term_outlook": "The company operates in a strategically important sector benefiting from domestic indigenization trends in defense. Comprehensive evaluation will require detailed financial and valuation disclosures from the RHP.",
+    "listing_outlook": "Listing outlook details are currently pending further updates on grey market premium and final subscription data ahead of the December 30 listing date.",
+    "long_term_outlook": "The long-term business quality depends on sustained order inflows from the defense sector and successful execution of advanced engineering projects. Comprehensive valuation assessment remains subject to detailed financial disclosures.",
     "scores": {
      "listing": 50,
      "long_term": 55
     },
-    "summary": "Sagar Defence Engineering is a Mainboard IPO operating in the niche defence technology and unmanned marine systems sector. The issue is open for bidding from December 22 to December 24, 2026, with a price band of ₹93 to ₹98 per share. Financial details and subscription metrics are currently awaited, requiring investors to review the official RHP thoroughly."
+    "summary": "Sagar Defence Engineering is a Mainboard IPO that concluded its bidding window on December 24, 2026, with shares offered in the price band of ₹93 to ₹98. The company operates in the specialized defense technology and unmanned systems segment, aligning with domestic manufacturing trends. Key subscription metrics, financial statements, and object details are presently awaited prior to its scheduled exchange listing on December 30, 2026."
    },
    "src": [
     {
