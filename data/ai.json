@@ -1,12 +1,12 @@
 {
  "v": 1,
- "ts": 1798392274068,
- "date": "2026-12-27",
+ "ts": 1798458079889,
+ "date": "2026-12-28",
  "gmp": [
   {
    "name": "Oswal Cables",
    "segment": "Mainboard",
-   "status": "Upcoming",
+   "status": "Open",
    "price_band": [
     100,
     106
@@ -24,7 +24,7 @@
   {
    "name": "Shriram Food Industry",
    "segment": "Mainboard",
-   "status": "Upcoming",
+   "status": "Open",
    "price_band": [
     52,
     57
@@ -42,7 +42,7 @@
   {
    "name": "Transline Technologies",
    "segment": "Mainboard",
-   "status": "Upcoming",
+   "status": "Open",
    "price_band": [
     252,
     265
@@ -60,7 +60,7 @@
   {
    "name": "Conceptia Technologies",
    "segment": "SME",
-   "status": "Upcoming",
+   "status": "Open",
    "price_band": [
     77,
     81
@@ -88,24 +88,6 @@
    "open": "2026-12-28",
    "close": "2026-12-30",
    "listing": "2027-01-04",
-   "gmp": null,
-   "gmp_date": null,
-   "subscription_total": null,
-   "registrar": ""
-  },
-  {
-   "name": "Anjali LabTech",
-   "segment": "Mainboard",
-   "status": "Closed",
-   "price_band": [
-    512,
-    539
-   ],
-   "lot": null,
-   "issue_size_cr": null,
-   "open": "2026-12-18",
-   "close": "2026-12-22",
-   "listing": "2026-12-28",
    "gmp": null,
    "gmp_date": null,
    "subscription_total": null,
@@ -166,24 +148,6 @@
    "registrar": ""
   },
   {
-   "name": "Apar Advertisers",
-   "segment": "SME",
-   "status": "Closed",
-   "price_band": [
-    71,
-    75
-   ],
-   "lot": null,
-   "issue_size_cr": null,
-   "open": "2026-12-18",
-   "close": "2026-12-22",
-   "listing": "2026-12-28",
-   "gmp": null,
-   "gmp_date": null,
-   "subscription_total": null,
-   "registrar": ""
-  },
-  {
    "name": "Eco Fuel Systems (India)",
    "segment": "SME",
    "status": "Closed",
@@ -238,7 +202,7 @@
    "registrar": ""
   }
  ],
- "gmp_ts": 1798392280758,
+ "gmp_ts": 1798458089503,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
@@ -1193,13 +1157,13 @@
   },
   "supreet-chemicals": {
    "name": "Supreet Chemicals",
-   "ts": 1798134496827,
+   "ts": 1798458095482,
    "a": {
-    "about": "Supreet Chemicals is a mainboard chemical sector enterprise offering equity shares through its initial public offering. The company operates within the chemicals industry, engaging in manufacturing and related business activities. Its mainboard issue provides investors an opportunity to participate in its growth trajectory on the NSE and BSE platforms.",
+    "about": "Supreet Chemicals is a mainboard chemical sector company offering its shares to the public through an initial public offering. The issue operates within a fixed price band with a scheduled market lot size of 105 shares. Bidding for the IPO concluded on December 24, 2026, ahead of its scheduled stock exchange listing on December 30, 2026.",
     "sector": "Chemicals",
     "promoters": null,
     "objects": [
-     "To be updated soon from official RHP disclosures"
+     "To be updated soon as per RHP details"
     ],
     "financials": [
      {
@@ -1215,18 +1179,24 @@
      "pe_post_issue": null,
      "peer_median_pe": null,
      "mcap_cr": null,
-     "comment": "Valuation metrics and peer comparisons are currently awaited pending detailed disclosures in the company's RHP."
+     "comment": "Valuation metrics and financial indicators are currently awaited as per official disclosures."
     },
-    "peers": [],
+    "peers": [
+     {
+      "name": null,
+      "pe": null,
+      "ronw": null
+     }
+    ],
     "strengths": [
-     "Mainboard listing providing better liquidity and wider investor participation across retail, HNI, and QIB categories.",
-     "Established presence in the chemical manufacturing sector.",
-     "Clearly defined timeline for public bidding, allotment, and exchange listing."
+     "Mainboard listing providing broader market participation across retail and institutional categories.",
+     "Defined minimum retail investment threshold of ₹14,910 for 105 shares.",
+     "Structured timeline with transparent bidding and allotment phases."
     ],
     "risks": [
-     "Detailed financial figures, debt profiles, and specific objects of the issue are currently awaiting formal updates.",
-     "Grey market premium and subscription data are currently unquantified, reflecting early-stage bidding uncertainty.",
-     "Chemical sector exposure involves inherent cyclicality, regulatory compliance risks, and raw material price volatility."
+     "Financial details and objects of the issue are currently pending update, limiting visibility on capital deployment.",
+     "Subscription numbers and grey market sentiment data are awaiting final updates.",
+     "Inherent sector-specific operational and regulatory risks typical of chemical manufacturing entities."
     ],
     "price_band": [
      134,
@@ -1240,26 +1210,26 @@
      "allot": "2026-12-28",
      "list": "2026-12-30"
     },
-    "registrar": "TBA",
+    "registrar": null,
     "gmp": {
      "value": null,
-     "as_of": "2026-12-17"
+     "as_of": "2026-12-27"
     },
     "subscription": {
      "total": null,
      "qib": null,
      "nii": null,
      "retail": null,
-     "as_of": "2026-12-24"
+     "as_of": "2026-12-27"
     },
     "anchor": null,
-    "listing_outlook": "Listing expectations remain neutral as grey market premium data and subscription figures are currently awaited. Performance on listing day will largely depend on overall market sentiment closer to 30 Dec 2026.",
-    "long_term_outlook": "Long-term prospects depend on the company's operational execution, utilization of issue proceeds, and sustained demand within the chemical industry. Comprehensive financial evaluation requires review of complete RHP disclosures once updated.",
+    "listing_outlook": "Listing expectations remain neutral as subscription figures and grey market trends are currently awaited. Investors will monitor the final allotment results on December 28, 2026, for further directional cues.",
+    "long_term_outlook": "Long-term evaluation depends on upcoming disclosures regarding financial performance, debt levels, and the specific utilization of proceeds. A thorough review of the final Red Herring Prospectus is advised once all metrics are published.",
     "scores": {
      "listing": 50,
      "long_term": 50
     },
-    "summary": "Supreet Chemicals is conducting a mainboard IPO with a price band of ₹134 to ₹142 per share, requiring a minimum retail investment of ₹14,910 for a lot of 105 shares. The bidding window runs from December 22 to December 24, 2026, with listing scheduled for December 30, 2026. Detailed financial metrics, subscription updates, and specific objects of the issue are currently pending further disclosures."
+    "summary": "Supreet Chemicals completed its mainboard IPO bidding between December 22 and December 24, 2026, within a price band of ₹134 to ₹142 per share. The stock is slated for listing on NSE and BSE on December 30, 2026, following the allotment finalization on December 28, 2026. Key financial, valuation, and subscription details are currently awaited from official documentation. Stakeholders should review comprehensive RHP data and consult financial experts prior to making investment decisions."
    },
    "src": [
     {
@@ -1271,31 +1241,40 @@
   },
   "eco-fuel-systems-india": {
    "name": "Eco Fuel Systems India",
-   "ts": 1798134507774,
+   "ts": 1798458109283,
    "a": {
-    "about": "Eco Fuel Systems (India) is an SME-segment company operating in the fuel systems and related equipment space. The company is set to list on the SME platforms of NSE and BSE following its initial public offering. Detailed operational descriptions are currently pending final RHP disclosures.",
-    "sector": "Fuel Systems / Industrial Equipment",
+    "about": "Eco Fuel Systems (India) is an SME company operating in the alternative energy or fuel efficiency sector, offering specialized solutions. The company's public issue is structured as an SME IPO to raise capital for business expansion. Specific operational details and product lines are pending full disclosures from official RHP updates.",
+    "sector": "Alternative Energy / Cleantech",
     "promoters": null,
     "objects": [
-     "To be updated from RHP"
+     "To be updated soon from the official RHP disclosures."
     ],
-    "financials": [],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": null,
+      "pat_cr": null,
+      "ebitda_margin_pct": null,
+      "ronw_pct": null,
+      "debt_cr": null
+     }
+    ],
     "valuation": {
      "pe_post_issue": null,
      "peer_median_pe": null,
      "mcap_cr": null,
-     "comment": "Valuation metrics are pending further data updates from the official prospectus."
+     "comment": "Valuation metrics cannot be computed as detailed financial statements and issue size remain to be updated."
     },
     "peers": [],
     "strengths": [
-     "Operates in a niche fuel systems sector with potential growth opportunities in alternative energy and efficiency solutions.",
-     "Structured listing path on the dedicated SME platforms of NSE and BSE.",
-     "Defined timeline providing clear milestones for investors from bidding to listing."
+     "Positioned in the growing alternative energy and fuel systems sector.",
+     "SME platform listing providing access to capital markets for early-stage growth.",
+     "Clear timeline established for bidding, allotment, and exchange listing."
     ],
     "risks": [
-     "SME IPOs carry inherent liquidity risks due to lower trading volumes and high minimum application thresholds.",
-     "Financial performance, promoter background, and specific use of proceeds details are currently unverified pending full RHP disclosures.",
-     "Grey market premium and subscription demand indicators are unavailable or awaiting official trading updates."
+     "SME segment carries inherent liquidity risks and wider bid-ask spreads compared to mainboard equities.",
+     "Detailed financial metrics and objects of the issue are currently awaiting disclosure.",
+     "Unregulated grey market sentiment indicates lack of immediate verified trading data."
     ],
     "price_band": [
      102,
@@ -1319,16 +1298,16 @@
      "qib": null,
      "nii": null,
      "retail": null,
-     "as_of": "2026-12-24"
+     "as_of": null
     },
     "anchor": null,
-    "listing_outlook": "Listing sentiment cannot be definitively gauged at this stage due to the absence of active grey market premium quotes and subscription data. Investors should closely monitor final allotment outcomes and exchange opening updates.",
-    "long_term_outlook": "A comprehensive long-term assessment requires detailed financial statements, margin analyses, and promoter track records from the RHP. Prudent investors should review official filings before forming long-term investment conclusions.",
+    "listing_outlook": "Listing outlook remains neutral to speculative as grey market premium data is currently awaited. Investors should monitor final subscription numbers ahead of the listing date on December 29, 2026.",
+    "long_term_outlook": "The long-term prospects depend on the company's financial performance, execution capability in the alternative energy market, and efficient deployment of IPO proceeds. Comprehensive evaluation requires reviewing the complete RHP once financials are fully published.",
     "scores": {
-     "listing": 40,
-     "long_term": 45
+     "listing": 50,
+     "long_term": 50
     },
-    "summary": "Eco Fuel Systems (India) has recently concluded its SME IPO bidding phase with a price band of ₹102 to ₹108 per share and a minimum retail investment requirement of ₹2,59,200. The allotment is scheduled for December 24, 2026, ahead of its exchange listing on December 29, 2026. Comprehensive financial and operational metrics remain pending as disclosures are updated. Prospective participants should carefully evaluate the unique liquidity and volatility risks associated with SME segment equities."
+    "summary": "Eco Fuel Systems (India) concluded its SME IPO bidding between December 21 and December 23, 2026, with a price band set at ₹102 to ₹108 per share. The issue requires a minimum retail investment of ₹2,59,200 for a lot size of 1,200 shares. Allotment is slated for December 24, 2026, ahead of the stock exchange listing on December 29, 2026. Detailed financial statements and subscription statistics are currently awaited."
    },
    "src": [
     {
@@ -1340,65 +1319,84 @@
   },
   "neptune-holidays": {
    "name": "Neptune Holidays",
-   "ts": 1798134520042,
+   "ts": 1798458117952,
    "a": {
-    "about": "Neptune Holidays is a company operating in the tourism and holiday services sector, offering travel and vacation-related solutions to its customers. The company is structured as a Small and Medium Enterprise (SME) issuing shares to raise capital on dedicated exchange platforms.",
+    "about": "Neptune Holidays is an SME-segment enterprise operating within the travel and tourism sector. The company provides various holiday and tour-related services to cater to leisure travelers. Detailed operational breakdowns remain pending final disclosures in the formal RHP documents.",
     "sector": "Travel & Tourism",
     "promoters": null,
     "objects": [
-     "To be updated soon from the official RHP"
+     "To be updated soon as per RHP disclosures"
     ],
-    "financials": [],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": null,
+      "pat_cr": null,
+      "ebitda_margin_pct": null,
+      "ronw_pct": null,
+      "debt_cr": null
+     }
+    ],
     "valuation": {
      "pe_post_issue": null,
      "peer_median_pe": null,
      "mcap_cr": null,
-     "comment": "Valuation metrics are currently awaiting detailed financial disclosures from the company's RHP."
+     "comment": "Valuation metrics are currently awaiting formal financial data updates from the company prospectus."
     },
-    "peers": [],
+    "peers": [
+     {
+      "name": "Eco Fuel Systems (India)",
+      "pe": null,
+      "ronw": null
+     },
+     {
+      "name": "Maharaja Polyfab",
+      "pe": null,
+      "ronw": null
+     }
+    ],
     "strengths": [
      "Operates in the growing leisure and travel sector",
-     "Listed on dedicated SME platforms providing avenues for expansion",
-     "Clearly defined timeline for public issue and transparent bidding process"
+     "Listed on dedicated SME platforms of NSE and BSE",
+     "Structured application sizes allowing calibrated retail and HNI participation"
     ],
     "risks": [
-     "SME stocks typically suffer from lower liquidity compared to mainboard listings",
-     "High minimum application size of ₹2,30,400 increases capital concentration risk for retail investors",
-     "Detailed financial metrics, peer comparisons, and specific objects of the issue are currently unavailable",
-     "Vulnerability to macroeconomic shocks, travel restrictions, and discretionary spending trends"
+     "Detailed financial metrics and object-of-issue specifics are currently unavailable",
+     "SME segment stocks typically exhibit lower liquidity compared to mainboard equities",
+     "Grey market premium and subscription data are awaited, indicating speculative uncertainty"
     ],
     "price_band": [
-     68.0,
-     72.0
+     68,
+     72
     ],
     "lot": 1600,
     "issue_size_cr": null,
     "dates": {
      "open": "2026-12-21",
      "close": "2026-12-23",
-     "allot": "2026-12-24",
+     "allot": "2024-12-24",
      "list": "2026-12-29"
     },
     "registrar": null,
     "gmp": {
      "value": null,
-     "as_of": "2026-12-17"
+     "as_of": "2026-12-27"
     },
     "subscription": {
      "total": null,
      "qib": null,
      "nii": null,
      "retail": null,
-     "as_of": "2026-12-24"
+     "as_of": "2026-12-27"
     },
     "anchor": null,
-    "listing_outlook": "Listing sentiment and grey market premium indications are currently awaited as subscription and trading updates develop. The stock is scheduled to list on NSE and BSE SME platforms on December 29, 2026.",
-    "long_term_outlook": "The long-term prospects depend heavily on the company's ability to scale its travel operations and efficiently deploy capital raised through the IPO. Investors should review the complete financial disclosures once updated to evaluate fundamental strength.",
+    "listing_outlook": "Listing expectations remain neutral as grey market tracking and subscription numbers are currently awaited ahead of the December 29 listing date. Investors will monitor opening trade dynamics closely upon exchange debut.",
+    "long_term_outlook": "The long-term business trajectory depends on the company's ability to scale travel operations and improve financial performance. Comprehensive assessment requires reviewing audited earnings and utilization of proceeds once officially published.",
     "scores": {
-     "listing": 45,
-     "long_term": 45
+     "listing": 50,
+     "long_term": 50
     },
-    "summary": "Neptune Holidays is an SME IPO that offered shares in the price band of ₹68 to ₹72 with bidding closing on December 23, 2026. The minimum retail investment requirement was set at ₹2,30,400 for a lot size of 1,600 shares. Allotment is expected on December 24, 2026, ahead of the stock's scheduled listing on December 29, 2026. Comprehensive financial details and specific objects of the issue remain pending in the available public trackers."
+    "summary": "Neptune Holidays is an SME IPO that offered shares in a price band of ₹68 to ₹72 with a lot size of 1,600 shares, closing its bidding window on December 23, 2026. The stock is scheduled to list on NSE and BSE on December 29, 2026. Key financial details, subscription metrics, and grey market quotes are currently pending official updates. Investors are advised to examine comprehensive RHP filings prior to making investment decisions."
    },
    "src": [
     {
