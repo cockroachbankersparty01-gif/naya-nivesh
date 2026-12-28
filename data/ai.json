@@ -1,7 +1,7 @@
 {
  "v": 1,
- "ts": 1798458079889,
- "date": "2026-12-28",
+ "ts": 1798500269894,
+ "date": "2026-12-29",
  "gmp": [
   {
    "name": "Oswal Cables",
@@ -76,18 +76,18 @@
    "registrar": ""
   },
   {
-   "name": "Utazzo Services",
+   "name": "Ecofuel Systems India",
    "segment": "SME",
    "status": "Upcoming",
    "price_band": [
-    63,
-    63
+    102,
+    108
    ],
    "lot": null,
    "issue_size_cr": null,
-   "open": "2026-12-28",
-   "close": "2026-12-30",
-   "listing": "2027-01-04",
+   "open": "2026-12-21",
+   "close": "2026-12-23",
+   "listing": "2026-12-29",
    "gmp": null,
    "gmp_date": null,
    "subscription_total": null,
@@ -202,7 +202,7 @@
    "registrar": ""
   }
  ],
- "gmp_ts": 1798458089503,
+ "gmp_ts": 1798500275101,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
@@ -1408,47 +1408,51 @@
   },
   "maharaja-polyfab": {
    "name": "Maharaja Polyfab",
-   "ts": 1798195318262,
+   "ts": 1798500285734,
    "a": {
-    "about": "Maharaja Polyfab is an entity operating within the manufacturing sector, focusing on the production of poly-based products. The company functions within the SME segment, aiming to leverage public markets for capital requirements related to its business operations.",
-    "sector": "Manufacturing",
+    "about": "Maharaja Polyfab is a company operating in the manufacturing and poly-fabric sector, offering products tailored to industrial and commercial applications. The company is issuing shares through an SME IPO to tap into public capital markets for its business operations. Detailed operational specifics remain subject to updates from official company filings.",
+    "sector": "Manufacturing / Polyfab",
     "promoters": null,
     "objects": [
-     "To be updated in the final RHP"
+     "To be updated from official RHP documents."
     ],
     "financials": [
      {
       "fy": "FY25",
-      "revenue_cr": 0,
-      "pat_cr": 0,
-      "ebitda_margin_pct": 0,
-      "ronw_pct": 0,
-      "debt_cr": 0
+      "revenue_cr": null,
+      "pat_cr": null,
+      "ebitda_margin_pct": null,
+      "ronw_pct": null,
+      "debt_cr": null
      }
     ],
     "valuation": {
-     "pe_post_issue": 0,
-     "peer_median_pe": 0,
-     "mcap_cr": 0,
-     "comment": "Valuation metrics cannot be determined until financial data is disclosed in the final offer documents."
+     "pe_post_issue": null,
+     "peer_median_pe": null,
+     "mcap_cr": null,
+     "comment": "Valuation metrics are currently awaiting detailed financial disclosures and post-issue capitalisation data."
     },
     "peers": [
      {
-      "name": null,
-      "pe": 0,
-      "ronw": 0
+      "name": "Eco Fuel Systems (India)",
+      "pe": null,
+      "ronw": null
+     },
+     {
+      "name": "Neptune Holidays",
+      "pe": null,
+      "ronw": null
      }
     ],
     "strengths": [
-     "Participation in the expanding SME manufacturing sector",
-     "Exposure to public capital markets for growth",
-     "Dedicated exchange platform for small and medium enterprises"
+     "Fixed price band of ₹84 providing clarity on investment cost per share.",
+     "Clear timeline established for bidding, allotment, and exchange listing on BSE and NSE SME platforms.",
+     "Participation in the growing SME segment offering expansion potential."
     ],
     "risks": [
-     "SME segment stocks often suffer from lower liquidity compared to mainboard issues",
-     "Lack of granular financial data currently available for public assessment",
-     "Market volatility affecting listing performance and long-term valuation",
-     "Reliance on manufacturing input costs which may fluctuate"
+     "SME segment stocks typically exhibit lower liquidity compared to mainboard equities.",
+     "High minimum investment threshold of ₹2,68,800 for retail investors increases concentration risk.",
+     "Absence of detailed financial and operational data in early disclosures makes independent assessment difficult."
     ],
     "price_band": [
      84,
@@ -1464,24 +1468,24 @@
     },
     "registrar": null,
     "gmp": {
-     "value": 0,
-     "as_of": "2026-12-25"
+     "value": null,
+     "as_of": "2026-12-27"
     },
     "subscription": {
-     "total": 0,
-     "qib": 0,
-     "nii": 0,
-     "retail": 0,
-     "as_of": "2026-12-25"
+     "total": null,
+     "qib": null,
+     "nii": null,
+     "retail": null,
+     "as_of": null
     },
     "anchor": null,
-    "listing_outlook": "Listing sentiment remains speculative due to the lack of updated grey market indicators. Investors should monitor market conditions on the date of listing for price discovery.",
-    "long_term_outlook": "The long-term outlook depends on the company's ability to scale operations and maintain healthy margins in a competitive industry. Further clarity on fundamental financial performance is required for a comprehensive assessment.",
+    "listing_outlook": "Listing expectations remain neutral as grey market premium updates and subscription figures are currently awaited. Investors will monitor the market sentiment closely ahead of the December 30 listing date.",
+    "long_term_outlook": "The long-term prospects depend on the company's financial performance, execution of its business objectives, and industry demand trends. Comprehensive evaluation requires reviewing detailed figures once officially published.",
     "scores": {
-     "listing": 0,
-     "long_term": 0
+     "listing": 50,
+     "long_term": 50
     },
-    "summary": "Maharaja Polyfab is an SME-listed manufacturing company that has concluded its bidding process as of December 24, 2026. The issue was priced at a fixed band of ₹84 per share with a minimum investment requirement of ₹2,68,800. As of December 25, 2026, key financial and subscription data remain pending for public disclosure. Prospective investors should await official statements from the registrar regarding allotment."
+    "summary": "Maharaja Polyfab concluded its SME IPO bidding period between December 22 and December 24, 2026, with a fixed price band of ₹84 per share. The issue requires a minimum retail application of ₹2,68,800 for a lot size of 1,600 shares, targeting a listing on the NSE and BSE SME platforms on December 30, 2026. Key financial, valuation, and subscription details remain awaited from official filings. Investors should consult the RHP and professional advisors before making investment decisions."
    },
    "src": [
     {
@@ -1489,7 +1493,7 @@
      "u": "https://www.gmpipowatch.in/ipo/maharaja-polyfab"
     }
    ],
-   "model": "gemini-3.1-flash-lite"
+   "model": "gemini-3.5-flash-lite"
   },
   "alps-digital-devices": {
    "name": "Alps Digital Devices",
@@ -1794,13 +1798,13 @@
   },
   "transline-technologies": {
    "name": "Transline Technologies",
-   "ts": 1798195328045,
+   "ts": 1798500294023,
    "a": {
-    "about": "Transline Technologies is an upcoming mainboard IPO offering equity shares through a book-built issue. The company operates in the technology and related services segment, facilitating capital raising via NSE and BSE.",
-    "sector": "Technology / Services",
+    "about": "Transline Technologies is a Mainboard-listed company operating in technology and related services. Specific details regarding its primary product and service verticals are currently pending further updates from the company's RHP documents.",
+    "sector": "Technology / IT Services",
     "promoters": null,
     "objects": [
-     "To be updated soon from the official Red Herring Prospectus (RHP)."
+     "To be updated from RHP documents"
     ],
     "financials": [
      {
@@ -1816,18 +1820,18 @@
      "pe_post_issue": null,
      "peer_median_pe": null,
      "mcap_cr": null,
-     "comment": "Valuation metrics will be fully calculable once financial statements and issue size details are updated in the RHP."
+     "comment": "Valuation metrics and peer comparisons will be available once financial details and RHP data are fully updated."
     },
     "peers": [],
     "strengths": [
-     "Mainboard listing providing better liquidity and wider investor participation across retail, HNI, and QIB segments.",
-     "Structured timeline with transparent bidding windows and a fixed lot size of 56 shares.",
-     "Listed on both major Indian stock exchanges (NSE and BSE)."
+     "Mainboard listing providing higher liquidity and broader investor participation across retail, HNI, and QIB categories.",
+     "Structured bidding process with clear timelines for retail, S-HNI, and B-HNI application categories.",
+     "Standardized lot size and transparent price band of ₹252 to ₹265 per share."
     ],
     "risks": [
-     "Detailed financial and operational risk factors are yet to be disclosed as specific RHP data is pending.",
-     "Grey market premium (GMP) and subscription figures are currently awaiting market updates.",
-     "Unregulated grey market sentiment can be volatile and does not guarantee listing performance."
+     "Detailed financial data, specific risk factors, and objects of the issue are currently awaited from the RHP.",
+     "Grey Market Premium (GMP) is currently awaiting trading updates, indicating uncertain near-term sentiment.",
+     "Subscription figures and institutional demand are currently TBA, pending ongoing bidding updates."
     ],
     "price_band": [
      252,
@@ -1841,7 +1845,7 @@
      "allot": "2026-12-31",
      "list": "2027-01-04"
     },
-    "registrar": null,
+    "registrar": "TBA",
     "gmp": {
      "value": null,
      "as_of": "2026-12-21"
@@ -1851,16 +1855,16 @@
      "qib": null,
      "nii": null,
      "retail": null,
-     "as_of": "2026-12-21"
+     "as_of": "2026-12-29"
     },
     "anchor": null,
-    "listing_outlook": "Listing expectations remain neutral as grey market premium (GMP) and subscription figures are currently awaited. Investor sentiment will become clearer as bidding opens on December 28, 2026.",
-    "long_term_outlook": "Evaluating the long-term potential requires a deeper review of future financial metrics, debt levels, and utilization of proceeds once disclosed. Investors should thoroughly examine the official RHP before making any investment decisions.",
+    "listing_outlook": "Listing sentiment remains speculative as current GMP updates are awaited and subscription data is yet to be published. Investors should monitor final subscription figures leading up to the listing date of January 4, 2027.",
+    "long_term_outlook": "Long-term evaluation requires a review of audited financials, margin profiles, and utilization of proceeds once disclosed in the RHP. Monitoring ongoing operational performance post-listing will be crucial for assessing business quality.",
     "scores": {
-     "listing": 50,
-     "long_term": 50
+     "listing": 45,
+     "long_term": 45
     },
-    "summary": "Transline Technologies is scheduled to launch its mainboard IPO from December 28 to December 30, 2026, with a price band set between ₹252 and ₹265 per share. The issue requires a minimum retail investment of ₹14,840 for a lot size of 56 shares. Key details including financials, issue size, and registrar information are currently pending updates from the RHP."
+    "summary": "Transline Technologies is a Mainboard IPO operating within the technology sector, offering shares in the price band of ₹252 to ₹265 with a lot size of 56 shares. The bidding window remains open from December 28 to December 30, 2026, ahead of its scheduled listing on January 4, 2027. Comprehensive financial metrics, peer comparisons, and RHP details are currently awaited. Market participants should review formal disclosures and subscription data prior to making investment decisions."
    },
    "src": [
     {
@@ -2248,6 +2252,85 @@
     {
      "t": "gmpipowatch.in IPO page",
      "u": "https://www.gmpipowatch.in/ipo/pinkishe-foundation"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite"
+  },
+  "ecofuel-systems-india": {
+   "name": "Ecofuel Systems India",
+   "ts": 1798500277390,
+   "a": {
+    "about": "Ecofuel Systems India trades, distributes, integrates, retrofits, and tests alternative fuel systems, specializing in LPG, CNG, and LNG conversion kits for three-, four-, and heavy-duty vehicles. The company also holds exclusive Indian marketing rights for a major international conversion-kit brand.",
+    "sector": "Automotive / Alternative Fuel Systems",
+    "promoters": null,
+    "objects": [
+     "Funding working capital requirements",
+     "General corporate purposes"
+    ],
+    "financials": [
+     {
+      "fy": "FY25",
+      "revenue_cr": null,
+      "pat_cr": null,
+      "ebitda_margin_pct": null,
+      "ronw_pct": null,
+      "debt_cr": null
+     }
+    ],
+    "valuation": {
+     "pe_post_issue": null,
+     "peer_median_pe": null,
+     "mcap_cr": null,
+     "comment": "Valuation metrics are pending final disclosures from the company's official financial filings."
+    },
+    "peers": [],
+    "strengths": [
+     "Operates in the niche and growing alternative and clean-fuel automotive systems segment.",
+     "Holds exclusive Indian marketing rights for a major conversion-kit brand.",
+     "Provides comprehensive services spanning distribution, integration, retrofitting, and testing."
+    ],
+    "risks": [
+     "Regulatory risks associated with automotive emission standards and alternative fuel policies in India.",
+     "Dependence on exclusive distribution and marketing rights for key branded products.",
+     "Inherent liquidity and high investment risks typical of SME segment public issues."
+    ],
+    "price_band": [
+     102,
+     108
+    ],
+    "lot": 1200,
+    "issue_size_cr": null,
+    "dates": {
+     "open": "2026-12-21",
+     "close": "2026-12-23",
+     "allot": "2024-12-24",
+     "list": "2026-12-29"
+    },
+    "registrar": "Skyline Financial Services Pvt. Ltd.",
+    "gmp": {
+     "value": null,
+     "as_of": "2026-12-25"
+    },
+    "subscription": {
+     "total": null,
+     "qib": null,
+     "nii": null,
+     "retail": null,
+     "as_of": "2026-12-25"
+    },
+    "anchor": null,
+    "listing_outlook": "Listing sentiment remains speculative due to awaited grey market updates and subscription data. The stock is scheduled to debut on the NSE SME platform.",
+    "long_term_outlook": "The business benefits from secular trends toward cleaner automotive fuels and alternative vehicle conversion technologies. Long-term performance will depend on sustained demand for retrofitted commercial and passenger vehicles.",
+    "scores": {
+     "listing": 50,
+     "long_term": 55
+    },
+    "summary": "Ecofuel Systems India is an SME IPO focusing on alternative fuel conversion kits such as LPG, CNG, and LNG systems for various vehicle categories. The issue is priced between ₹102 and ₹108 per share with a minimum retail investment requirement of ₹2,59,200. Investors should review official RHP details carefully given the SME segment characteristics."
+   },
+   "src": [
+    {
+     "t": "gmpipowatch.in IPO page",
+     "u": "https://www.gmpipowatch.in/ipo/ecofuel-systems-india"
     }
    ],
    "model": "gemini-3.5-flash-lite"
