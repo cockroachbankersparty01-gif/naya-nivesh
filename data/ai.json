@@ -1,7 +1,7 @@
 {
  "v": 1,
- "ts": 1798542638338,
- "date": "2026-12-29",
+ "ts": 1798570451418,
+ "date": "2026-12-30",
  "gmp": [
   {
    "name": "Oswal Cables",
@@ -76,60 +76,6 @@
    "registrar": ""
   },
   {
-   "name": "Krishna Buildspace",
-   "segment": "Mainboard",
-   "status": "Closed",
-   "price_band": [
-    129,
-    136
-   ],
-   "lot": null,
-   "issue_size_cr": null,
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "listing": "2026-12-30",
-   "gmp": null,
-   "gmp_date": null,
-   "subscription_total": null,
-   "registrar": ""
-  },
-  {
-   "name": "Sagar Defence Engineering",
-   "segment": "Mainboard",
-   "status": "Closed",
-   "price_band": [
-    93,
-    98
-   ],
-   "lot": null,
-   "issue_size_cr": null,
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "listing": "2026-12-30",
-   "gmp": null,
-   "gmp_date": null,
-   "subscription_total": null,
-   "registrar": ""
-  },
-  {
-   "name": "Supreet Chemicals",
-   "segment": "Mainboard",
-   "status": "Closed",
-   "price_band": [
-    134,
-    142
-   ],
-   "lot": null,
-   "issue_size_cr": null,
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "listing": "2026-12-30",
-   "gmp": null,
-   "gmp_date": null,
-   "subscription_total": null,
-   "registrar": ""
-  },
-  {
    "name": "Maharaja Polyfab",
    "segment": "SME",
    "status": "Closed",
@@ -148,7 +94,7 @@
    "registrar": ""
   }
  ],
- "gmp_ts": 1798542645682,
+ "gmp_ts": 1798570457614,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
