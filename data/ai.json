@@ -1,6 +1,6 @@
 {
  "v": 1,
- "ts": 1798570451418,
+ "ts": 1798627892173,
  "date": "2026-12-30",
  "gmp": [
   {
@@ -76,25 +76,25 @@
    "registrar": ""
   },
   {
-   "name": "Maharaja Polyfab",
-   "segment": "SME",
+   "name": "NDR InvIT Trust",
+   "segment": "Mainboard",
    "status": "Closed",
    "price_band": [
-    84,
-    84
+    144,
+    145
    ],
    "lot": null,
    "issue_size_cr": null,
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "listing": "2026-12-30",
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "listing": "2026-12-31",
    "gmp": null,
    "gmp_date": null,
    "subscription_total": null,
    "registrar": ""
   }
  ],
- "gmp_ts": 1798570457614,
+ "gmp_ts": 1798627930690,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
@@ -684,46 +684,58 @@
   },
   "ndr-invit-trust": {
    "name": "NDR InvIT Trust",
-   "ts": 1798020875999,
+   "ts": 1798627933535,
    "a": {
-    "about": "NDR InvIT Trust is an infrastructure investment trust focused on managing a portfolio of infrastructure assets. It utilizes the InvIT structure to provide investors with exposure to income-generating infrastructure projects.",
-    "sector": "Infrastructure Investment Trust",
-    "promoters": null,
+    "about": "NDR InvIT Trust is an infrastructure investment trust (InvIT) focused on warehousing and industrial park assets, aiming to raise approximately ₹750 crore through a combination of a fresh issue and an offer for sale (OFS). The trust provides investors with exposure to institutional-grade real estate infrastructure assets designed to generate regular cash distributions.",
+    "sector": "Infrastructure Investment Trust (InvIT) - Warehousing & Real Estate",
+    "promoters": "NDR Group",
     "objects": [
-     "Proceeds from the fresh issue are intended for debt repayment and general corporate purposes."
+     "Funding future acquisitions of warehousing assets",
+     "Repayment or prepayment of debt",
+     "General corporate purposes"
     ],
     "financials": [
      {
       "fy": "FY25",
-      "revenue_cr": 0,
-      "pat_cr": 0,
-      "ebitda_margin_pct": 0,
-      "ronw_pct": 0,
-      "debt_cr": 0
+      "revenue_cr": null,
+      "pat_cr": null,
+      "ebitda_margin_pct": null,
+      "ronw_pct": null,
+      "debt_cr": null
      }
     ],
     "valuation": {
-     "pe_post_issue": 0,
-     "peer_median_pe": 0,
-     "mcap_cr": 0,
-     "comment": "Valuation metrics are currently unavailable pending disclosure of detailed financial performance data."
+     "pe_post_issue": null,
+     "peer_median_pe": null,
+     "mcap_cr": null,
+     "comment": "Detailed valuation metrics are currently awaited pending final financial disclosures in the official RHP documents."
     },
     "peers": [
      {
-      "name": null,
-      "pe": 0,
-      "ronw": 0
+      "name": "Embassy Office Parks REIT",
+      "pe": null,
+      "ronw": null
+     },
+     {
+      "name": "Mindspace Business Parks REIT",
+      "pe": null,
+      "ronw": null
+     },
+     {
+      "name": "Brookfield India Real Estate Trust",
+      "pe": null,
+      "ronw": null
      }
     ],
     "strengths": [
-     "InvIT structure allows for potential steady dividend-like distributions from underlying assets.",
-     "Provides access to large-scale infrastructure projects that are typically capital intensive.",
-     "Listing on major exchanges offers liquidity for investors in the infrastructure sector."
+     "Backed by established warehousing and industrial park assets providing steady rental yield potential",
+     "InvIT structure mandated to distribute a significant portion of cash flows to unitholders",
+     "Listed on both major Indian stock exchanges (BSE and NSE) ensuring liquidity"
     ],
     "risks": [
-     "The GMP is currently ₹0, suggesting neutral market sentiment and potential for a flat listing.",
-     "Exposure to interest rate fluctuations which can impact the cost of debt and asset valuations.",
-     "Reliance on the performance of underlying infrastructure assets to generate sustainable cash flows."
+     "Dependence on occupancy rates and rental income from underlying tenants",
+     "Regulatory and tax policy changes governing InvITs in India",
+     "Interest rate sensitivity affecting borrowing costs and yield attractiveness"
     ],
     "price_band": [
      144,
@@ -739,24 +751,24 @@
     },
     "registrar": "MUFG Intime India Pvt. Ltd.",
     "gmp": {
-     "value": 0,
-     "as_of": "2026-12-23"
+     "value": null,
+     "as_of": "2026-12-30"
     },
     "subscription": {
-     "total": 0,
-     "qib": 0,
-     "nii": 0,
-     "retail": 0,
-     "as_of": "2026-12-23"
+     "total": null,
+     "qib": null,
+     "nii": null,
+     "retail": null,
+     "as_of": "2026-12-30"
     },
     "anchor": null,
-    "listing_outlook": "The neutral grey market premium indicates expectations of a subdued listing performance with limited gains. Investor sentiment appears cautious as they await the official allotment and subsequent market price discovery.",
-    "long_term_outlook": "The long-term appeal of the trust depends on the quality of its underlying infrastructure assets and its ability to maintain consistent cash distributions. Investors should carefully review the final prospectus regarding the portfolio's maturity and operational risks.",
+    "listing_outlook": "Listing expectations are neutral as grey market tracking data is currently awaiting updates following the close of the bidding window.",
+    "long_term_outlook": "The long-term outlook depends on the trust's ability to successfully acquire growth-accretive assets and maintain high occupancy across its warehousing portfolio.",
     "scores": {
-     "listing": 40,
-     "long_term": 50
+     "listing": 50,
+     "long_term": 60
     },
-    "summary": "NDR InvIT Trust is a Mainboard issue raising capital through a fresh issue and offer for sale. The IPO subscription window is closed, with the listing scheduled for December 31, 2026. The current lack of grey market premium highlights a wait-and-see approach from market participants."
+    "summary": "NDR InvIT Trust is an infrastructure investment trust aiming to raise around ₹750 crore through its mainboard public offering of units. Operating in the warehousing and industrial park sector, the trust offers investors regular income distribution potential backed by physical real estate assets. Bidding concluded on December 22, 2026, with listing scheduled on the BSE and NSE for December 31, 2026. Investors should evaluate underlying asset quality and regulatory risks typical of InvIT structures."
    },
    "src": [
     {
@@ -764,7 +776,7 @@
      "u": "https://www.gmpipowatch.in/ipo/ndr-invit-trust"
     }
    ],
-   "model": "gemini-3.1-flash-lite"
+   "model": "gemini-3.5-flash-lite"
   },
   "harit-industries": {
    "name": "Harit Industries",
