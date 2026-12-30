@@ -1,7 +1,7 @@
 {
  "v": 1,
- "ts": 1798627892173,
- "date": "2026-12-30",
+ "ts": 1798655419379,
+ "date": "2026-12-31",
  "gmp": [
   {
    "name": "Oswal Cables",
@@ -94,7 +94,7 @@
    "registrar": ""
   }
  ],
- "gmp_ts": 1798627930690,
+ "gmp_ts": 1798655428869,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
@@ -1858,31 +1858,31 @@
   },
   "oswal-cables": {
    "name": "Oswal Cables",
-   "ts": 1798392282982,
+   "ts": 1798655438645,
    "a": {
-    "about": "Oswal Cables is an upcoming mainboard IPO that manufactures and supplies various types of cables and electrical infrastructure products. The company caters to diverse industrial and power sector requirements through its specialized manufacturing operations.",
-    "sector": "Electrical Equipment / Cables",
+    "about": "Oswal Cables is a Mainboard-listed company operating within the cables and manufacturing sector, offering specialized wire and cable products for various industrial and commercial applications. The company is currently launching its initial public offering to raise capital through the Indian primary market. Detailed operational metrics will be updated upon finalization of the RHP disclosures.",
+    "sector": "Cables & Electricals",
     "promoters": null,
     "objects": [
-     "To be updated from the RHP document."
+     "To be updated soon as per official RHP filings"
     ],
     "financials": [],
     "valuation": {
      "pe_post_issue": null,
      "peer_median_pe": null,
      "mcap_cr": null,
-     "comment": "Valuation metrics will become clear once detailed financial disclosures and issue size parameters are updated."
+     "comment": "Valuation metrics and peer comparisons are pending official RHP financial updates."
     },
     "peers": [],
     "strengths": [
-     "Mainboard listing on both BSE and NSE providing strong liquidity",
-     "Established presence in the cables and electrical manufacturing sector",
-     "Clearly structured retail and HNI application lots with defined investment thresholds"
+     "Mainboard listing offering higher liquidity and broader investor participation across retail, HNI, and QIB categories.",
+     "Established presence in the cable and wiring manufacturing industry.",
+     "Structured bidding process with clear timelines for allotment and listing on NSE and BSE."
     ],
     "risks": [
-     "Financial and valuation details are currently awaited, limiting thorough fundamental analysis",
-     "Unregulated grey market premium data is currently unavailable and speculative",
-     "Subject to raw material price volatility typical of the cable manufacturing industry"
+     "Detailed risk factors from the Draft Red Herring Prospectus (DRHP) and Red Herring Prospectus (RHP) are currently awaiting official disclosure.",
+     "Subject to raw material price volatility, particularly copper, aluminium, and polymers.",
+     "Inherent regulatory, competitive, and macroeconomic risks typical of the Indian manufacturing sector."
     ],
     "price_band": [
      100,
@@ -1896,7 +1896,7 @@
      "allot": "2026-12-31",
      "list": "2027-01-04"
     },
-    "registrar": "TBA",
+    "registrar": null,
     "gmp": {
      "value": null,
      "as_of": "2026-12-23"
@@ -1909,13 +1909,13 @@
      "as_of": "2026-12-23"
     },
     "anchor": null,
-    "listing_outlook": "Listing expectations remain neutral as grey market premium and subscription figures are yet to be established ahead of the opening date.",
-    "long_term_outlook": "Long-term prospects depend on future financial disclosures, execution capabilities in the electrical infrastructure space, and valuation discipline.",
+    "listing_outlook": "Listing outlook is pending as grey market premium (GMP) and subscription data are currently awaited. Investors are advised to track final subscription figures closer to the close date.",
+    "long_term_outlook": "Long-term business quality and growth prospects depend on future financial disclosures and utilization of issue proceeds. Detailed evaluation will be possible once complete RHP financial parameters are published.",
     "scores": {
      "listing": 50,
      "long_term": 50
     },
-    "summary": "Oswal Cables is preparing to launch its mainboard IPO between December 28 and December 30, 2026, within a price band of ₹100 to ₹106 per share. The issue requires a minimum retail investment of ₹14,946 for a lot of 141 shares, with listing scheduled for January 4, 2027 on the BSE and NSE. Comprehensive financial data, issue size, and subscription details are currently awaited for a complete assessment."
+    "summary": "Oswal Cables is a Mainboard IPO operating in the cables sector, with bidding open from December 28 to December 30, 2026. The issue is offered in a price band of ₹100 to ₹106 per share with a minimum retail investment of ₹14,946 for 141 shares. Key financial data, valuation metrics, and object details are currently awaiting official RHP updates. Allotment is scheduled for December 31, 2026, followed by listing on NSE and BSE on January 4, 2027."
    },
    "src": [
     {
@@ -1927,13 +1927,13 @@
   },
   "shriram-food-industry": {
    "name": "Shriram Food Industry",
-   "ts": 1798392291399,
+   "ts": 1798655450785,
    "a": {
-    "about": "Shriram Food Industry is an upcoming mainboard IPO operating within the food processing and industry sector. The company offers its shares to the public through a mainstream exchange-listed initial public offering. Specific operational details and product lines are subject to further disclosures in the RHP.",
-    "sector": "Food Industry / Processing",
+    "about": "Shriram Food Industry operates within the Indian food processing and manufacturing sector. The company focuses on food-related industrial operations, though specific product lines and market positioning details remain limited pending further disclosure.",
+    "sector": "Food Processing / FMCG",
     "promoters": null,
     "objects": [
-     "To be updated soon as per the official RHP disclosures."
+     "To be updated upon formal disclosure in the Red Herring Prospectus (RHP)."
     ],
     "financials": [
      {
@@ -1949,18 +1949,19 @@
      "pe_post_issue": null,
      "peer_median_pe": null,
      "mcap_cr": null,
-     "comment": "Valuation metrics will be ascertainable upon complete financial disclosure in the final prospectus."
+     "comment": "Valuation metrics cannot be determined until the company discloses its final financial performance and total issue size."
     },
     "peers": [],
     "strengths": [
-     "Mainboard listing providing better liquidity and wider market participation across retail, HNI, and institutional investor categories.",
-     "Structured bidding timeline with clear dates for allotment and exchange listing.",
-     "Accessible minimum retail investment size of ₹14,820 for 260 shares."
+     "Operates as a Mainboard IPO, providing access to a wider pool of institutional and retail liquidity.",
+     "Mainboard classification ensures listing on major stock exchanges (NSE and BSE).",
+     "Participation in the expanding Indian processed food industry."
     ],
     "risks": [
-     "Financial details, valuation multiples, and objects of the issue are currently awaiting full disclosure in the RHP.",
-     "Grey market premium and subscription data are unverified and subject to speculative market sentiment.",
-     "Inherent business and regulatory risks associated with the food industry sector."
+     "Lack of publicly available financial statements complicates fundamental valuation.",
+     "Food industry companies are highly susceptible to fluctuations in raw material prices and supply chain volatility.",
+     "Regulatory risks related to food safety standards and government quality compliance.",
+     "Limited visibility regarding the end-use of IPO proceeds creates uncertainty for long-term capital deployment."
     ],
     "price_band": [
      52,
@@ -1977,23 +1978,23 @@
     "registrar": null,
     "gmp": {
      "value": null,
-     "as_of": "2026-12-27"
+     "as_of": "2026-12-31"
     },
     "subscription": {
      "total": null,
      "qib": null,
      "nii": null,
      "retail": null,
-     "as_of": "2026-12-27"
+     "as_of": "2026-12-31"
     },
     "anchor": null,
-    "listing_outlook": "Listing sentiment remains to be evaluated as grey market quotes and subscription data are currently awaited. Market participants typically await final subscription numbers and broader market trends prior to listing.",
-    "long_term_outlook": "Evaluating the long-term business quality requires detailed scrutiny of forthcoming financial results, operational margins, and utilization of issue proceeds. Investors are advised to consult the official RHP once fully updated.",
+    "listing_outlook": "Listing sentiment remains neutral as no grey market premium has been reported. Investors are likely awaiting further subscription trends and clearer financial disclosures before gauging potential listing gains.",
+    "long_term_outlook": "The long-term outlook depends on the company's ability to scale production and manage competitive pressures in the food industry. Future assessment will rely heavily on the utilization of proceeds and sustained profitability growth reported in subsequent quarters.",
     "scores": {
      "listing": 40,
      "long_term": 40
     },
-    "summary": "Shriram Food Industry is preparing for its mainboard IPO scheduled between December 28 and December 30, 2026, within a price band of ₹52 to ₹57 per share. The issue requires a minimum retail application amount of ₹14,820 for a lot size of 260 shares. Key financial metrics, object details, and subscription data are pending updates from official filings. Prospective investors should review the comprehensive RHP documents prior to participating."
+    "summary": "Shriram Food Industry is a Mainboard IPO currently in its bidding phase with a price band of ₹52-57 per share. As of December 31, 2026, crucial financial data and the exact issue size remain undisclosed, limiting the ability to perform a comprehensive fundamental analysis. Investors should note that the listing is scheduled for January 4, 2027, and are advised to monitor official RHP updates for definitive information."
    },
    "src": [
     {
@@ -2001,7 +2002,7 @@
      "u": "https://www.gmpipowatch.in/ipo/shriram-food-industry"
     }
    ],
-   "model": "gemini-3.5-flash-lite"
+   "model": "gemini-3.1-flash-lite"
   },
   "utazzo-services": {
    "name": "Utazzo Services",
