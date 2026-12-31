@@ -1,7 +1,7 @@
 {
  "v": 1,
- "ts": 1798715251244,
- "date": "2026-12-31",
+ "ts": 1798743050480,
+ "date": "2027-01-01",
  "gmp": [
   {
    "name": "Oswal Cables",
@@ -76,7 +76,7 @@
    "registrar": null
   }
  ],
- "gmp_ts": 1798715254608,
+ "gmp_ts": 1798743054546,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
