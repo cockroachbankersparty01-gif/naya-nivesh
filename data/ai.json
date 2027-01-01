@@ -1,8 +1,26 @@
 {
  "v": 1,
- "ts": 1798802068769,
- "date": "2027-01-01",
+ "ts": 1798829677202,
+ "date": "2027-01-02",
  "gmp": [
+  {
+   "name": "Pinkishe Foundation",
+   "segment": "SME",
+   "status": "Open",
+   "price_band": [
+    1,
+    1
+   ],
+   "lot": null,
+   "issue_size_cr": null,
+   "open": null,
+   "close": null,
+   "listing": null,
+   "gmp": null,
+   "gmp_date": null,
+   "subscription_total": null,
+   "registrar": ""
+  },
   {
    "name": "Oswal Cables",
    "segment": "Mainboard",
@@ -76,7 +94,7 @@
    "registrar": ""
   }
  ],
- "gmp_ts": 1798802072196,
+ "gmp_ts": 1798829680178,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
@@ -2055,40 +2073,31 @@
   },
   "pinkishe-foundation": {
    "name": "Pinkishe Foundation",
-   "ts": 1798303990357,
+   "ts": 1798829684430,
    "a": {
-    "about": "Pinkishe Foundation is a social enterprise and non-profit organization operating on the Social Stock Exchange (SSE) segment. It engages in social welfare initiatives aimed at community development and empowerment.",
-    "sector": "Social Sector / Non-Profit",
+    "about": "Pinkishe Foundation is structured as a Social Stock Exchange (SSE) offering, focusing on social enterprise and non-profit initiatives rather than traditional profit-driven commercial operations. The foundation aims to mobilize capital for social welfare projects in alignment with regulatory frameworks for the SSE segment in India.",
+    "sector": "Social Enterprise / Non-Profit",
     "promoters": null,
     "objects": [
-     "Social welfare initiatives and operational expansion"
+     "Funding social welfare initiatives and general operational requirements of the foundation."
     ],
-    "financials": [
-     {
-      "fy": "FY25",
-      "revenue_cr": null,
-      "pat_cr": null,
-      "ebitda_margin_pct": null,
-      "ronw_pct": null,
-      "debt_cr": null
-     }
-    ],
+    "financials": [],
     "valuation": {
      "pe_post_issue": null,
      "peer_median_pe": null,
      "mcap_cr": null,
-     "comment": "Valuation metrics are non-conventional given its nature as a Social Stock Exchange (SSE) listing."
+     "comment": "Valuation metrics like P/E and market capitalization are typically not applicable to social enterprise listings on the SSE given their non-profit nature."
     },
     "peers": [],
     "strengths": [
-     "Listed on the Social Stock Exchange (SSE) tailored for non-profits and social enterprises",
-     "Low minimum investment barrier set at ₹1,000",
-     "Provides a regulated avenue for philanthropic and social impact investments"
+     "Listed on the Social Stock Exchange (SSE), providing a transparent and regulated avenue for social impact funding.",
+     "Low minimum investment barrier set at ₹1,000 per lot.",
+     "Direct engagement with social development and community welfare objectives."
     ],
     "risks": [
-     "Unconventional financial returns compared to traditional for-profit equities",
-     "Limited historical financial disclosures in the initial tracker data",
-     "Execution and impact measurement risks inherent to non-profit entities"
+     "Non-profit business model means investors do not seek traditional financial returns or dividends.",
+     "Limited historical financial disclosures and liquidity compared to conventional mainstream or SME equities.",
+     "Regulatory uncertainties and evolving compliance norms specific to the Social Stock Exchange segment in India."
     ],
     "price_band": [
      1,
@@ -2105,23 +2114,23 @@
     "registrar": null,
     "gmp": {
      "value": null,
-     "as_of": null
+     "as_of": "2027-01-02"
     },
     "subscription": {
      "total": null,
      "qib": null,
      "nii": null,
      "retail": null,
-     "as_of": null
+     "as_of": "2027-01-02"
     },
     "anchor": null,
-    "listing_outlook": "Listing expectations remain neutral as grey market tracking and subscription data are currently awaited.",
-    "long_term_outlook": "Long-term prospects depend on the organization's ability to drive measurable social impact rather than traditional financial profits.",
+    "listing_outlook": "Listing performance for social enterprise issues on the SSE is typically driven by institutional or philanthropic interest rather than speculative grey market demand. Due to a lack of active GMP data, price behavior upon listing remains speculative.",
+    "long_term_outlook": "The long-term outlook depends heavily on the execution of social impact projects, transparency in fund utilization, and the broader growth of the Social Stock Exchange ecosystem in India. Investors participate primarily for social returns rather than capital appreciation.",
     "scores": {
      "listing": 40,
-     "long_term": 50
+     "long_term": 45
     },
-    "summary": "Pinkishe Foundation is an upcoming Social Stock Exchange (SSE) public issue aimed at funding social welfare activities. Priced at ₹1 per share with a minimum investment of ₹1,000, it caters to impact-driven participants rather than traditional investors seeking capital gains. Financial and subscription details remain pending as bidding schedules are finalized."
+    "summary": "Pinkishe Foundation's public offering is categorized under the Social Stock Exchange (SSE), making it unique compared to standard commercial SME or mainboard IPOs. Operating as a social enterprise, the issue invites participants interested in philanthropic impact rather than conventional financial dividends or capital gains. With a nominal price band of ₹1 per share and a minimum investment of ₹1,000, the offering provides an accessible entry point for social-conscious capital. However, prospective participants should evaluate the non-profit nature of the entity and the evolving regulatory framework governing SSE listings."
    },
    "src": [
     {
