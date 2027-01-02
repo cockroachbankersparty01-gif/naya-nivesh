@@ -1,6 +1,6 @@
 {
  "v": 1,
- "ts": 1798829677202,
+ "ts": 1798885784117,
  "date": "2027-01-02",
  "gmp": [
   {
@@ -11,7 +11,7 @@
     1,
     1
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": null,
    "close": null,
@@ -29,7 +29,7 @@
     100,
     106
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-28",
    "close": "2026-12-30",
@@ -47,7 +47,7 @@
     52,
     57
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-28",
    "close": "2026-12-30",
@@ -65,7 +65,7 @@
     252,
     265
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-28",
    "close": "2026-12-30",
@@ -83,7 +83,7 @@
     77,
     81
    ],
-   "lot": null,
+   "lot": 0,
    "issue_size_cr": null,
    "open": "2026-12-28",
    "close": "2026-12-30",
@@ -94,7 +94,7 @@
    "registrar": ""
   }
  ],
- "gmp_ts": 1798829680178,
+ "gmp_ts": 1798885788683,
  "gmp_src": [
   {
    "t": "gmpipowatch.in",
